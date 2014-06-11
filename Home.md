@@ -13,7 +13,11 @@ Technical details of the master-worker algorithm and Knowledge Engine data struc
 
 ## [[Installation]]
 
-MetaPathways v2.0 is distributed as two parts: (1) the [underlying python pipeline code]() and (2) the Graphical User Interface (GUI) binaries. More detailed instructions can be found on the [installation page].
+MetaPathways v2.0 is distributed as two parts: 
+1. the [underlying python pipeline code]() and
+2. the Graphical User Interface (GUI) binaries: [Mac OSX (64-bit)](), [Linux (64-bit)]()
+
+More detailed instructions can be found on the [installation page].
 
 ## Tutorials and Use Cases
 
