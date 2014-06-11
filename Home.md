@@ -2,7 +2,7 @@
 
 ![MetaPathways Logo](http://i.imgur.com/VnHb4Vy.jpg)
 
-MetaPathways v2.0 is a genomic analysis pipeline for the annotation and analysis for environmental sequence information. Version 2.0 has a number of improvements over our previous pipeline, including:
+*MetaPathways v2.0* is a genomic analysis pipeline for the annotation and analysis for environmental sequence information. Version 2.0 has a number of improvements over our previous pipeline, including:
 * a graphical user interface (GUI) for easier setup and process monitoring
 * interactive data visualization and sub-setting via a custom Knowledge Engine data structure
 * master-worker model is adopted for task management allowing users to scavenge computational results from a number of worker grids in an ad hoc, asynchronous, distributed network
