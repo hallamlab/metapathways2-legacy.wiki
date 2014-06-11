@@ -10,3 +10,17 @@
 
 Technical details of the master-worker algorithm and Knowledge Engine data structures can be found in its associated publication: 
 * Hanson _et al._, _MetaPathways v2.0: A master-worker model for environmental Pathway/Genome Database construction on grids and clouds_, Proceedings of the 2014 IEEE Conference on Computational Intelligence in Bioinformatics and Computational Biology (CIBCB 2014), Honolulu, HI, USA, May 21-24, 2014. In Press.
+
+## [[Installation]]
+
+MetaPathways v2.0 is distributed as two parts: (1) the [underlying python pipeline code]() and (2) the Graphical User Interface (GUI) binaries. More detailed instructions can be found on the [installation page].
+
+## Tutorials and Use Cases
+
+Here we will be putting some MetaPathways v2.0 cases and tutorials. These will focus on:
+* Different pathway patterns for different purposes
+* Using the Knowledge Engine data structure for data query
+* Data Export
+* Downstream Analysis
+
+Stay Tuned! In the meantime you may want to check out the repository [mp_tutorial](https://github.com/nielshanson/mp_tutorial/wiki), which contains lots of great information, tutorials, analysis scripts for downstream analysis, and information about environmental sequencing in general.
