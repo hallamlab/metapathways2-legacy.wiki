@@ -22,8 +22,9 @@ More detailed instructions can be found on the [installation page]().
 ## Tutorials and Use Cases
 
 Here we will be putting some MetaPathways v2.0 cases and tutorials. These will focus on:
-* Different pathway patterns for different purposes
-* Using the Knowledge Engine data structure for data query
+* Obtaining different protein sequence databases
+* Setting up multiple grids
+* Using the Knowledge Engine data structure for annotation query
 * Data Export
 * Downstream Analysis
 
