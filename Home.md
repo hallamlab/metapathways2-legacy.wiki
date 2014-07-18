@@ -9,7 +9,7 @@
 * **refinements and bug fixes** to the underlying Python code
 
 Technical details of the master-worker algorithm and Knowledge Engine data structures can be found in its associated publication: 
-* Hanson _et al._, _MetaPathways v2.0: A master-worker model for environmental Pathway/Genome Database construction on grids and clouds_, Proceedings of the 2014 IEEE Conference on Computational Intelligence in Bioinformatics and Computational Biology (CIBCB 2014), Honolulu, HI, USA, May 21-24, 2014. In Press.
+* [Hanson _et al._, _MetaPathways v2.0: A master-worker model for environmental Pathway/Genome Database construction on grids and clouds_, Proceedings of the 2014 IEEE Conference on Computational Intelligence in Bioinformatics and Computational Biology (CIBCB 2014), Honolulu, HI, USA, May 21-24, 2014.](http://ieeexplore.ieee.org/xpl/articleDetails.jsp?arnumber=6845516)
 
 ## [[Installation]]
 
