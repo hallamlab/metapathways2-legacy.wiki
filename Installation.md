@@ -12,7 +12,7 @@ MetaPathways v2.0 is distributed in two fairly independent parts which can be ob
 
 ## Installing Files
 
-The Python code folder contains all the libraries and reference resources for the pipeline for function properties, and can be install in any directory. In this guide we will default to the user's home directory (~) on typical systems. Protein databases are **not** included in this download due to their *ever growing size*, but advice and details on obtaining databases for this pipeline can be found at [this guide]().
+The Python code folder contains all the libraries and reference resources for the pipeline for function properties, and can be install in any directory. In this guide we will default to the user's home directory (~) on typical systems. Reference protein or RNA databases are **not** included in this download due to their *ever growing size*, but advice and details on obtaining databases for this pipeline can be found at [this guide]().
 
 The GUI Code on most OSX distributions can be installed by simply double-clicking on the `MetaPathways.dmg` file and dragging the `MetaPathways.app` application file to the `Applications` directory. 
 
