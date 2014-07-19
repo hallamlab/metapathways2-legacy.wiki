@@ -40,3 +40,7 @@ $ which perl
 * If you are looking for the `Terminal` app on OSX, is it usually found in : Applications > Utilities > Terminal.app.
 * You should create a folder to store your reference protein databases. In this tutorial we'll use `~/sequenceDB` See the section on Obtaining Reference Sequence Databases for more information.
 * The [Pathway Tools software](http://bioinformatics.ai.sri.com/ptools/) by default installs itself in `~/pathway-tools/`, and by default the executable to launch the program is `/Users/[myusername]/pathway-tools/pathway-tools`.
+
+## Pathway Tools Installation
+
+Pathway Tools provides an environment
