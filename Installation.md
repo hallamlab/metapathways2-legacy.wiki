@@ -23,5 +23,7 @@ TODO Unix instructions
 To begin configuration, click on the `MetaPathways.app` application file. The GUI should launch and show a few warning messages about the configuration not being setup. Here you will have to provide the locations of a few resources on your system in order for MetaPathways to function properly:
 
 * Python (>v2.5)
+* Perl (v5)
+* Location of the MetaPathways python code
 * 
 
