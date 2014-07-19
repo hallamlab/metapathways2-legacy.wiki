@@ -38,3 +38,4 @@ $ which perl
 /usr/bin/perl
 ```
 * If you are looking for the `Terminal` app on OSX, is it usually found in : Applications > Utilities > Terminal.app.
+* You should create a folder to store your reference protein databases. In this tutorial we'll use `~/sequenceDB` See the section on Obtaining Reference Sequence Databases for more information.
