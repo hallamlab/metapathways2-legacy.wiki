@@ -24,17 +24,17 @@ To begin configuration, click on the `MetaPathways.app` application file. The GU
 
 * Python (>v2.5) (e.g., `/usr/bin/python`)
 * Perl (v5) (e.g., `/usr/bin/perl`)
-  - On most systems the locations of `python` and `perl` are locatable in the `$PATH` variable. The command `which` can be used on most systems to locate them:
-```{bash}
-$ which python
-/usr/local/bin/python
-$ which perl
-/usr/bin/perl
-```
 * Location of the MetaPathways Python code (e.g., `/Users/[myusername]/MetaPathways_Python`)
 * Location of the BLAST/LAST database directory (e.g., `/Users/[myusername]/sequenceDB`)
 * Pathway Tools Executable (e.g., `/Users/[myusername]/pathway-tools/pathway-tools`)
 
 ### Tips and Tricks
 
-* 
+* On most systems the locations of `python` and `perl` are locatable in the `$PATH` variable. The command `which` can be used on most systems to locate them:
+```{bash}
+$ which python
+/usr/local/bin/python
+$ which perl
+/usr/bin/perl
+```
+* If you are looking for the `Terminal` app on OSX, is it usually found in : Applications > Utilities > Terminal.app.
