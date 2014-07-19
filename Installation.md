@@ -18,3 +18,10 @@ The GUI Code on most OSX distributions can be installed by simply double-clickin
 
 TODO Unix instructions 
 
+## Configuration
+
+To begin configuration, click on the `MetaPathways.app` application file. The GUI should launch and show a few warning messages about the configuration not being setup. Here you will have to provide the locations of a few resources on your system in order for MetaPathways to function properly:
+
+* Python (>v2.5)
+* 
+
