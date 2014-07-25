@@ -22,6 +22,10 @@ Technical details of the master-worker algorithm and Knowledge Engine data struc
 ###### [Obtaining MetaPathways](#### Obtaining MetaPathways)
 ###### [Installing Files](#### Installing Files)
 ###### [Configuration](#### Configuration)
+###### [Tips and Tricks](#### Tips and Tricks)
+###### [Dependencies](####  Dependencies)
+###### [Upgrading](#### Upgrading)
+###### [Reference Databases](#### Reference Databases)
 
 MetaPathways v2.0 is distributed as two parts:
 1. the [underlying python pipeline code]()
@@ -71,10 +75,10 @@ $ which perl
 * You should create a folder to store your reference protein databases. In this tutorial we'll use `~/sequenceDB` See the section on Obtaining Reference Sequence Databases for more information.
 * The [Pathway Tools software](http://bioinformatics.ai.sri.com/ptools/) by default installs itself in `~/pathway-tools/`, and by default the executable to launch the program is `/Users/[myusername]/pathway-tools/pathway-tools`.
 
-####  Dependencies :
+####  Dependencies
 All versions require Python 2.7, a version of the Perl interpreter, and the latest version of Pathway Tools to be installed on the system in order for the pipeline to function as intended.
 
-#### Upgrading?
+#### Upgrading
 If you have previously ran MetaPathways2 on your system, you must purge your settings to start fresh on the first time the program is executed for an updated installation. You can do so by running MetaPathways from the command line with the additional parameter of "purge". On linux, this looks like `./MetaPathways2 purge`, and on MacOSX, you will have to navigate to `/Applications/MetaPathways2/MetaPathways2.app/Contents/MacOS/` and then similarly, execute `./MetaPathways2 purge`. On Windows, you will have to do so through the command prompt, simply navigate to the folder with MetaPathways2.exe, and execute `MetaPathways2.exe purge`. You do not have to repeat this step after the initial upgrade.
 
 ####  For Mac OS/X
@@ -86,8 +90,7 @@ If you have previously ran MetaPathways2 on your system, you must purge your set
 4. Launch the MetaPathways2 application through finder to begin. 
 
 #### For Linux-based systems :
-#### Download : 
-
+##### Download : 
 **LINUX VERSIONS UPDATED WITH PROPER LIBRARIES**
 
 1. [Click here for an archive.](https://dl.dropboxusercontent.com/u/165423087/MetaPathways2/linux/linux_v1.1.tar)
@@ -95,16 +98,15 @@ If you have previously ran MetaPathways2 on your system, you must purge your set
 3. If you have run MetaPathways2 before on the system, and are upgrading, you must run execute the bash script with the parameter of purge, like './MetaPathways2.sh purge' to force settings to be cleared and reset.
 3. Otherwise, run `./MetaPathways2.sh` to begin. The libraries required for MetaPathways2 will not load if you attempt to launch via the executable 'MetaPathways2' directly. The bash script is required.
 
-## For Windows-based systems :
+#### For Windows-based systems 
 *NOTE* : There is a bug on the windows version of the executable which does not allow the GUI start runs with the pipeline. However, results can still be visualized using the GUI. Therefore, the pipeline must be run through the command line, and results can be subsequently viewed with the GUI. See section below [Running the Pipeline By Hand](#wiki-running-the-pipeline-by-hand), and '[Visualization of Results](#wiki-visualization-of-results)'.
 
-#### Download : 
+##### Download : 
 **UPDATED WINDOWS PACKAGE WITH THE PROPER LIBRARIES.**
-
 1. [Click here.](https://dl.dropboxusercontent.com/u/165423087/MetaPathways2/win/win_v2.rar)
 2. Unzip to a folder of your choosing and execute `MetaPathways2.exe` to begin using.
 
-# Reference Databases
+#### Reference Databases
 There is a folder named 'blastDB' within the top level of the python codebase. It should be set up with the following example structure :
 
 ![Imgur](http://i.imgur.com/o31yQ4R.png)
