@@ -3,7 +3,7 @@
 
 ## Table of Contents
 ###### [Overview](#a-overview)
-###### [Installation](## Installation)
+###### [Setup, Installation, and Maintenance](## Setup, Installation, and Maintenance)
 ###### [Examples](## Examples)
 ###### [Known Issues and Support](## Known Issues and Support)
 ###### [References](## References)
@@ -18,17 +18,14 @@
 Technical details of the master-worker algorithm and Knowledge Engine data structures can be found in its associated publication: 
 * [Hanson _et al._, _MetaPathways v2.0: A master-worker model for environmental Pathway/Genome Database construction on grids and clouds_, Proceedings of the 2014 IEEE Conference on Computational Intelligence in Bioinformatics and Computational Biology (CIBCB 2014), Honolulu, HI, USA, May 21-24, 2014.](http://ieeexplore.ieee.org/xpl/articleDetails.jsp?arnumber=6845516)
 
-## [[Installation]]
+## [[Setup, Installation, and Maintenance]]
 ###### [Obtaining MetaPathways](#### Obtaining MetaPathways)
 ###### [Installing Files](#### Installing Files)
 ###### [Configuration](#### Configuration)
 
-
 MetaPathways v2.0 is distributed as two parts:
-
 1. the [underlying python pipeline code]()
 2. the Graphical User Interface (GUI) binaries: [Mac OSX (64-bit)](), [Linux (64-bit)]()
-
 More detailed instructions can be found on the [installation page]().
 
 Here the installation process and dependencies are outlined. Below, usage notes and further installation steps universal to all operating systems are described. Note that MetaPathways2 is comprised of two components - a graphical user interface in C++, and separate Python code. In many ways, the MetaPathways2 application is a driver for the underlying Python libraries which compose the pipeline.
