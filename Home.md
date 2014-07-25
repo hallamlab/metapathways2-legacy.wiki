@@ -33,11 +33,8 @@ Technical details of the master-worker algorithm and Knowledge Engine data struc
 MetaPathways v2.0 is distributed as two parts:
 1. the [underlying python pipeline code]()
 2. the Graphical User Interface (GUI) binaries: [Mac OSX (64-bit)](), [Linux (64-bit)]()
-More detailed instructions can be found on the [installation page]().
 
 Here the installation process and dependencies are outlined. Below, usage notes and further installation steps universal to all operating systems are described. Note that MetaPathways2 is comprised of two components - a graphical user interface in C++, and separate Python code. In many ways, the MetaPathways2 application is a driver for the underlying Python libraries which compose the pipeline.
-
-This document details the installation of MetaPathways v2.0
 
 #### Obtaining MetaPathways
 
@@ -122,6 +119,10 @@ To use a database for rRNA Annotation, it must be placed within the `taxonomic` 
 
 ## Running the Pipeline With the GUI
 
+###### [Visualization of Results](#### Visualization of Results)
+###### [Functional and Taxonomic Annotation Table](#### Functional and Taxonomic Annotation Table)
+###### [KEGG, COG, METACYC, and SEED Tables](#### KEGG, COG, METACYC, and SEED Tables)
+###### [Comparative Analysis](#### Comparative Analysis)
 ![Initial Startup (with a less messy desktop)](http://i.imgur.com/Wt3NFMz.png?1)
 
 On your first time using the application, you will be prompted to provide the paths to the binaries of Python, Perl, and Pathway Tools. On most unix-based systems, the locations of these executables can be discovered by typing `which python`, and `which perl` into your terminal. The results of these commands can be pasted directly into the relevant fields. 
@@ -161,14 +162,7 @@ Note that there is a drop down menu at the top right - this allows you to switch
 
 Once all pipeline stages have finished to desired to completion, you may proceed to the `Results` page.
 
-## Running the Pipeline By Hand
-MetaPathways does not explicitly require the GUI to run the underlying code. You may run the pipeline directly by configuring your template_config.txt and template_param.txt files with desired parameters, and then issue the following commands at the folder where MetaPathways.py sits : 
-
-`python MetaPathways.py -c template_config.txt -p template_param.txt -i /path/to/input/folder -o /path/to/output/folder -v -r overlay/overwrite`
-
-Veterans of MetaPathways may be familiar with this format, as it hasn't changed at all. If this all seems rather abstract, please visit [this document](https://github.com/hallamlab/MetaPathways/wiki/MetaPathways-v1.0-Installation#wiki-5-configuring-the-template_configtxt).
-
-# Visualization of Results
+#### Visualization of Results
 Note : Samples which already have their data pre-computed, either by hand, or by the GUI in a previous run can directly be visualized. You do not need to specify anything except the `file input` and `file output` directories as shown below.
 
 ![Imgur](http://i.imgur.com/Q9eKI61.png)
@@ -179,8 +173,7 @@ If you have just completed a run, you can also proceed to the `Results` page. Cl
 
 Once a sample has been selected, there will be five tables presented - `KEGG`, `COG`, `METACYC`, `SEED`, and `FUNCTIONAL AND TAXONOMIC`. We'll begin by examining the `FUNCTIONAL AND TAXONOMIC` table.
 
-## Functional and Taxonomic Annotation Table
-
+#### Functional and Taxonomic Annotation Table
 ![Imgur](http://i.imgur.com/FC1Zfzc.png?1)
 
 This table displays all the functional and taxonomic annotations that were made for this sample. Note that all columns can be sorted in any particular order. 
@@ -194,7 +187,7 @@ Clicking the `contig_name` for any given sample will bring up the reads that are
 ![Imgur](http://i.imgur.com/PZ9ctH7.png)
 ![Imgur](http://i.imgur.com/qDZRYG0.png)
 
-## KEGG, COG, METACYC, and SEED Tables
+#### KEGG, COG, METACYC, and SEED Tables
 
 These tables all display results by their respective `function`, `categories`, and `pathways/reactions`. You can browse the subsections by double clicking any cell on a particular row. 
 
@@ -208,7 +201,7 @@ Alternatively, you can simply manipulate the `level` ticker on the bottom to dis
 
 ![Imgur](http://i.imgur.com/8YUoKTp.png)
 
-## Comparative Analysis
+#### Comparative Analysis
 
 But we didn't just stop there. The real slick thing about this GUI is the 'comparative' part. Remember everything that was mentioned in [KEGG, COG, METACYC, and SEED Tables]([Imgur](http://i.imgur.com/8YUoKTp.png))?
 
@@ -230,6 +223,13 @@ Furthermore, all functionality that exists for one table still exists for multip
 This essentially enables the user to delve as deep as they wish into the information that each reference database can provide - on a sample-by-sample, or level-by-level basis.
 
 These features described concludes a basic description of some of the abilities of this pipeline. Many features, such as a MEGAN-like tree viewer are currently still being ironed out and tested, and may make their way into future releases.
+
+## Running the Pipeline By Hand
+MetaPathways does not explicitly require the GUI to run the underlying code. You may run the pipeline directly by configuring your template_config.txt and template_param.txt files with desired parameters, and then issue the following commands at the folder where MetaPathways.py sits : 
+
+`python MetaPathways.py -c template_config.txt -p template_param.txt -i /path/to/input/folder -o /path/to/output/folder -v -r overlay/overwrite`
+
+Veterans of MetaPathways may be familiar with this format, as it hasn't changed at all. If this all seems rather abstract, please visit [this document](https://github.com/hallamlab/MetaPathways/wiki/MetaPathways-v1.0-Installation#wiki-5-configuring-the-template_configtxt).
 
 ## Examples
 ###### [Sample Input/Output](#### Sample Input/Output)
