@@ -27,7 +27,7 @@ MetaPathways v2.0 is distributed as two parts:
 
 More detailed instructions can be found on the [installation page]().
 
-## Tutorials and Use Cases
+## <a name="a-overview"></a>Tutorials and Use Cases
 
 Here we will be putting some MetaPathways v2.0 cases and tutorials. These will focus on:
 * Obtaining different protein sequence databases
@@ -35,5 +35,5 @@ Here we will be putting some MetaPathways v2.0 cases and tutorials. These will f
 * Using the Knowledge Engine data structure for annotation query
 * Data Export
 * Downstream Analysis
-<a id="a-overview"></a>
 Stay Tuned! In the meantime you may want to check out the repository [mp_tutorial](https://github.com/nielshanson/mp_tutorial/wiki), which contains lots of great information, tutorials, analysis scripts for downstream analysis, and information about environmental sequencing in general.
+
