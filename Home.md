@@ -30,7 +30,7 @@ Here the installation process and dependencies are outlined. Below, usage notes 
 
 This document details the installation of MetaPathways v2.0
 
-## Obtaining MetaPathways
+#### Obtaining MetaPathways
 
 MetaPathways v2.0 is distributed in two fairly independent parts which can be obtained from the links below:
 
@@ -38,7 +38,7 @@ MetaPathways v2.0 is distributed in two fairly independent parts which can be ob
 2. **Graphical User Interface (GUI)** - used to configure and drive pipeline runs, and visualize results.
    - [MetaPathways2.dmg]() (Mac OSX)
 
-## Installing Files
+#### Installing Files
 
 The Python code folder contains all the libraries and reference resources for the pipeline for function properties, and can be install in any directory. In this guide we will default to the user's home directory (~) on typical systems. Reference protein or RNA databases **are not** included in this download due to their *ever growing size*, but advice and details on obtaining databases for this pipeline can be found at [this guide]().
 
@@ -46,7 +46,7 @@ The GUI Code on most OSX distributions can be installed by simply double-clickin
 
 TODO Unix instructions 
 
-## Configuration
+#### Configuration
 
 To begin configuration, click on the `MetaPathways.app` application file. The GUI should launch and show a few warning messages about the configuration not being setup. Here you will have to provide the locations of a few resources on your system in order for MetaPathways to function properly:
 
@@ -56,7 +56,7 @@ To begin configuration, click on the `MetaPathways.app` application file. The GU
 * Location of the BLAST/LAST database directory (e.g., `/Users/[myusername]/sequenceDB`)
 * Pathway Tools Executable (e.g., `/Users/[myusername]/pathway-tools/pathway-tools`)
 
-## Tips and Tricks
+#### Tips and Tricks
 
 * On most systems the locations of `python` and `perl` are locatable in the `$PATH` variable. The command `which` can be used on most systems to locate them:
 ```{bash}
@@ -69,28 +69,28 @@ $ which perl
 * You should create a folder to store your reference protein databases. In this tutorial we'll use `~/sequenceDB` See the section on Obtaining Reference Sequence Databases for more information.
 * The [Pathway Tools software](http://bioinformatics.ai.sri.com/ptools/) by default installs itself in `~/pathway-tools/`, and by default the executable to launch the program is `/Users/[myusername]/pathway-tools/pathway-tools`.
 
-## Pathway Tools Installation
+#### Pathway Tools Installation
 
 Pathway Tools provides an environment
 # Sample Input/Output
 You may find sample input and output files at [here](https://www.dropbox.com/home/Public/MetaPathways2/demo) .
 
-##  Dependencies :
+####  Dependencies :
 All versions require Python 2.7, a version of the Perl interpreter, and the latest version of Pathway Tools to be installed on the system in order for the pipeline to function as intended.
 
-## Upgrading?
+#### Upgrading?
 If you have previously ran MetaPathways2 on your system, you must purge your settings to start fresh on the first time the program is executed for an updated installation. You can do so by running MetaPathways from the command line with the additional parameter of "purge". On linux, this looks like `./MetaPathways2 purge`, and on MacOSX, you will have to navigate to `/Applications/MetaPathways2/MetaPathways2.app/Contents/MacOS/` and then similarly, execute `./MetaPathways2 purge`. On Windows, you will have to do so through the command prompt, simply navigate to the folder with MetaPathways2.exe, and execute `MetaPathways2.exe purge`. You do not have to repeat this step after the initial upgrade.
 
-##  For Mac OS/X
+####  For Mac OS/X
 
-### Download : 
+#### Download : 
 1. [Click here for an archive](https://dl.dropboxusercontent.com/u/165423087/MetaPathways2/mac/mac.zip).
 2. Mount the MetaPathways2.dmg file and drag and drop the MetaPathways2 app to your Applications to install it. 
 3. Move the contents of the extracted archive, which contains the Python codebase, to a location of your choice (eg ~/MetaPathways2)
 4. Launch the MetaPathways2 application through finder to begin. 
 
-## For Linux-based systems :
-### Download : 
+#### For Linux-based systems :
+#### Download : 
 
 **LINUX VERSIONS UPDATED WITH PROPER LIBRARIES**
 
@@ -102,7 +102,7 @@ If you have previously ran MetaPathways2 on your system, you must purge your set
 ## For Windows-based systems :
 *NOTE* : There is a bug on the windows version of the executable which does not allow the GUI start runs with the pipeline. However, results can still be visualized using the GUI. Therefore, the pipeline must be run through the command line, and results can be subsequently viewed with the GUI. See section below [Running the Pipeline By Hand](#wiki-running-the-pipeline-by-hand), and '[Visualization of Results](#wiki-visualization-of-results)'.
 
-### Download : 
+#### Download : 
 **UPDATED WINDOWS PACKAGE WITH THE PROPER LIBRARIES.**
 
 1. [Click here.](https://dl.dropboxusercontent.com/u/165423087/MetaPathways2/win/win_v2.rar)
