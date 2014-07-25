@@ -1,12 +1,11 @@
 # MetaPathways v2.0 Wiki
-
 ![MetaPathways Logo](http://i.imgur.com/VnHb4Vy.jpg)
 
 ## Table of Contents
-### [Overview](#a-overview)
-###  [Installation](# Installation)
-### [References](## References)
-### [Examples](## Examples)
+###### [Overview](#a-overview)
+######  [Installation](## Installation)
+###### [References](## References)
+###### [Examples](## Examples)
 
 ## <a name="a-overview"></a>Overview
 **MetaPathways v2.0** is a genomic analysis pipeline for the annotation and analysis for environmental sequence information. Version 2.0 has a number of improvements over our previous pipeline, including:
@@ -30,8 +29,6 @@ More detailed instructions can be found on the [installation page]().
 ##  Installation
 
 Here the installation process and dependencies are outlined. Below, usage notes and further installation steps universal to all operating systems are described. Note that MetaPathways2 is comprised of two components - a graphical user interface in C++, and separate Python code. In many ways, the MetaPathways2 application is a driver for the underlying Python libraries which compose the pipeline.
-
-# MetaPathways v2.0 Installation
 
 This document details the installation of MetaPathways v2.0
 
@@ -240,7 +237,7 @@ These features described concludes a basic description of some of the abilities 
 * The Windows version is unable to drive the Python codebase.
 * It is not recommended that the users attempt to use MLTreeMap with this version of MetaPathways released. A better revision is currently in development, and pipeline stages that involve it in this version may be broken.
 
-# Support
+## Support
 Please file bug reports under the [issues](https://github.com/nielshanson/mp_tutorial/issues) section of the github page.
 
 ## Tutorials and Use Cases
