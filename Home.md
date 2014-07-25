@@ -4,8 +4,7 @@
 ## Table of Contents
 ###### [Overview](#a-overview)
 ###### [Setup, Installation, and Maintenance](## Setup, Installation, and Maintenance)
-###### [Running the Pipeline With the GUI](## Running the Pipeline With the GUI)
-###### [Running the Pipeline By Hand](## Running the Pipeline By Hand)
+###### [Running the Pipeline](## Running the Pipeline)
 ###### [Examples](## Examples)
 ###### [Known Issues and Support](## Known Issues and Support)
 ###### [References](## References)
@@ -98,7 +97,13 @@ $ which perl
 * You should create a folder to store your reference protein databases. In this tutorial we'll use `~/sequenceDB` See the section on Obtaining Reference Sequence Databases for more information.
 * The [Pathway Tools software](http://bioinformatics.ai.sri.com/ptools/) by default installs itself in `~/pathway-tools/`, and by default the executable to launch the program is `/Users/[myusername]/pathway-tools/pathway-tools`.
 
-## Running the Pipeline With the GUI
+## Running the Pipeline
+
+MetaPathways does not explicitly require the GUI to run the underlying code. You may run the pipeline directly by configuring your template_config.txt and template_param.txt files with desired parameters, and then issue the following commands at the folder where MetaPathways.py sits : 
+
+`python MetaPathways.py -c template_config.txt -p template_param.txt -i /path/to/input/folder -o /path/to/output/folder -v -r overlay/overwrite`
+
+Veterans of MetaPathways may be familiar with this format, as it hasn't changed at all. If this all seems rather abstract, please visit [this document](https://github.com/hallamlab/MetaPathways/wiki/MetaPathways-v1.0-Installation#wiki-5-configuring-the-template_configtxt).
 
 ###### [Visualization of Results](#### Visualization of Results)
 ###### [Functional and Taxonomic Annotation Table](#### Functional and Taxonomic Annotation Table)
@@ -204,13 +209,6 @@ Furthermore, all functionality that exists for one table still exists for multip
 This essentially enables the user to delve as deep as they wish into the information that each reference database can provide - on a sample-by-sample, or level-by-level basis.
 
 These features described concludes a basic description of some of the abilities of this pipeline. Many features, such as a MEGAN-like tree viewer are currently still being ironed out and tested, and may make their way into future releases.
-
-## Running the Pipeline By Hand
-MetaPathways does not explicitly require the GUI to run the underlying code. You may run the pipeline directly by configuring your template_config.txt and template_param.txt files with desired parameters, and then issue the following commands at the folder where MetaPathways.py sits : 
-
-`python MetaPathways.py -c template_config.txt -p template_param.txt -i /path/to/input/folder -o /path/to/output/folder -v -r overlay/overwrite`
-
-Veterans of MetaPathways may be familiar with this format, as it hasn't changed at all. If this all seems rather abstract, please visit [this document](https://github.com/hallamlab/MetaPathways/wiki/MetaPathways-v1.0-Installation#wiki-5-configuring-the-template_configtxt).
 
 ## Examples
 ###### [Sample Input/Output](#### Sample Input/Output)
