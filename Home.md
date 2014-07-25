@@ -2,6 +2,13 @@
 
 ![MetaPathways Logo](http://i.imgur.com/VnHb4Vy.jpg)
 
+## Table of Contents
+
+* [Overview](#a-overview)
+* 
+
+## Overview
+
 **MetaPathways v2.0** is a genomic analysis pipeline for the annotation and analysis for environmental sequence information. Version 2.0 has a number of improvements over our previous pipeline, including:
 * a **graphical user interface (GUI)** for easier setup and process monitoring
 * interactive data **visualization and sub-setting** via a **custom Knowledge Engine data** structure
@@ -10,11 +17,6 @@
 
 Technical details of the master-worker algorithm and Knowledge Engine data structures can be found in its associated publication: 
 * [Hanson _et al._, _MetaPathways v2.0: A master-worker model for environmental Pathway/Genome Database construction on grids and clouds_, Proceedings of the 2014 IEEE Conference on Computational Intelligence in Bioinformatics and Computational Biology (CIBCB 2014), Honolulu, HI, USA, May 21-24, 2014.](http://ieeexplore.ieee.org/xpl/articleDetails.jsp?arnumber=6845516)
-
-## Table of Contents
-
-* [create an anchor](#anchors-in-markdown) 
-
 
 ## [[Installation]]
 
