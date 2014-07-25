@@ -4,9 +4,9 @@
 
 ## Table of Contents
 
-* [Overview](#a-overview)
+##### [Overview](#a-overview)
 
-## [Overview](#a-overview)
+## <a name="a-overview"></a>[Overview](#a-overview)
 
 
 **MetaPathways v2.0** is a genomic analysis pipeline for the annotation and analysis for environmental sequence information. Version 2.0 has a number of improvements over our previous pipeline, including:
@@ -27,7 +27,7 @@ MetaPathways v2.0 is distributed as two parts:
 
 More detailed instructions can be found on the [installation page]().
 
-## <a name="a-overview"></a>Tutorials and Use Cases
+## Tutorials and Use Cases
 
 Here we will be putting some MetaPathways v2.0 cases and tutorials. These will focus on:
 * Obtaining different protein sequence databases
