@@ -13,7 +13,7 @@ Technical details of the master-worker algorithm and Knowledge Engine data struc
 
 ## Table of Contents
 
-*[create an anchor](#anchors-in-markdown) 
+* [create an anchor](#anchors-in-markdown) 
 
 
 ## [[Installation]]
