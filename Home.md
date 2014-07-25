@@ -41,8 +41,16 @@ MetaPathways v2.0 is distributed as two parts:
 
 Here the installation process and dependencies are outlined. Below, usage notes and further installation steps universal to all operating systems are described. Note that MetaPathways2 is comprised of two components - a graphical user interface in C++, and separate Python code. In many ways, the MetaPathways2 application is a driver for the underlying Python libraries which compose the pipeline.
 
-#### Obtaining MetaPathways
+#### Configuration
+All versions require Python 2.7, a version of the Perl interpreter, and the latest version of Pathway Tools to be installed on the system in order for the pipeline to function as intended.
+To begin configuration, click on the `MetaPathways.app` application file. The GUI should launch and show a few warning messages about the configuration not being setup. Here you will have to provide the locations of a few resources on your system in order for MetaPathways to function properly:
+* Python (>v2.5) (e.g., `/usr/bin/python`)
+* Perl (v5) (e.g., `/usr/bin/perl`)
+* Location of the MetaPathways Python code (e.g., `/Users/[myusername]/MetaPathways_Python`)
+* Location of the BLAST/LAST database directory (e.g., `/Users/[myusername]/sequenceDB`)
+* Pathway Tools Executable (e.g., `/Users/[myusername]/pathway-tools/pathway-tools`)
 
+#### Obtaining MetaPathways
 MetaPathways v2.0 is distributed in two fairly independent parts which can be obtained from the links below:
 
 1. **Python Code** - the latest release can be found on the version pages used to perform the pipeline stages.
@@ -65,15 +73,6 @@ MetaPathways v2.0 is distributed in two fairly independent parts which can be ob
 *NOTE* : There is a bug on the Windows version of the executable which does not allow the GUI start runs with the pipeline. However, results can still be visualized using the GUI. Therefore, the pipeline must be run through the command line, and results can be subsequently viewed with the GUI. See section below [Running the Pipeline By Hand](#wiki-running-the-pipeline-by-hand), and '[Visualization of Results](#wiki-visualization-of-results)'.
 1. [Click here.](https://dl.dropboxusercontent.com/u/165423087/MetaPathways2/win/win_v2.rar)
 2. Unzip to a folder of your choosing and execute `MetaPathways2.exe` to begin using.
-
-#### Configuration
-All versions require Python 2.7, a version of the Perl interpreter, and the latest version of Pathway Tools to be installed on the system in order for the pipeline to function as intended.
-To begin configuration, click on the `MetaPathways.app` application file. The GUI should launch and show a few warning messages about the configuration not being setup. Here you will have to provide the locations of a few resources on your system in order for MetaPathways to function properly:
-* Python (>v2.5) (e.g., `/usr/bin/python`)
-* Perl (v5) (e.g., `/usr/bin/perl`)
-* Location of the MetaPathways Python code (e.g., `/Users/[myusername]/MetaPathways_Python`)
-* Location of the BLAST/LAST database directory (e.g., `/Users/[myusername]/sequenceDB`)
-* Pathway Tools Executable (e.g., `/Users/[myusername]/pathway-tools/pathway-tools`)
 
 #### Upgrading
 If you have previously ran MetaPathways2 on your system, you must purge your settings to start fresh on the first time the program is executed for an updated installation. You can do so by running MetaPathways from the command line with the additional parameter of "purge". On linux, this looks like `./MetaPathways2 purge`, and on MacOSX, you will have to navigate to `/Applications/MetaPathways2/MetaPathways2.app/Contents/MacOS/` and then similarly, execute `./MetaPathways2 purge`. On Windows, you will have to do so through the command prompt, simply navigate to the folder with MetaPathways2.exe, and execute `MetaPathways2.exe purge`. You do not have to repeat this step after the initial upgrade.
