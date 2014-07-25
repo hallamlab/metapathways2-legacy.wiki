@@ -47,19 +47,16 @@ MetaPathways v2.0 is distributed in two fairly independent parts which can be ob
 
 1. **Python Code** - the latest release can be found on the version pages used to perform the pipeline stages.
 2. **Graphical User Interface (GUI)** - used to configure and drive pipeline runs, and visualize results.
-For Max OS/X
 
 ####  For Mac OS/X
-#### Download : 
 1. [Click here for an archive](https://dl.dropboxusercontent.com/u/165423087/MetaPathways2/mac/mac.zip).
 2. Mount the MetaPathways2.dmg file and drag and drop the MetaPathways2 app to your Applications to install it. 
 3. Move the contents of the extracted archive, which contains the Python codebase, to a location of your choice (eg ~/MetaPathways2)
 4. Launch the MetaPathways2 application through finder to begin. 
    - [MetaPathways2.dmg]() (Mac OSX)
-#### For Linux-based systems :
-##### Download : 
-**LINUX VERSIONS UPDATED WITH PROPER LIBRARIES**
 
+#### For Linux-based systems
+**LINUX VERSIONS UPDATED WITH PROPER LIBRARIES**
 1. [Click here for an archive.](https://dl.dropboxusercontent.com/u/165423087/MetaPathways2/linux/linux_v1.1.tar)
 2. Uncompress to a location of choice.
 3. If you have run MetaPathways2 before on the system, and are upgrading, you must run execute the bash script with the parameter of purge, like './MetaPathways2.sh purge' to force settings to be cleared and reset.
@@ -67,16 +64,12 @@ For Max OS/X
 
 #### For Windows-based systems 
 *NOTE* : There is a bug on the windows version of the executable which does not allow the GUI start runs with the pipeline. However, results can still be visualized using the GUI. Therefore, the pipeline must be run through the command line, and results can be subsequently viewed with the GUI. See section below [Running the Pipeline By Hand](#wiki-running-the-pipeline-by-hand), and '[Visualization of Results](#wiki-visualization-of-results)'.
-
-##### Download : 
 **UPDATED WINDOWS PACKAGE WITH THE PROPER LIBRARIES.**
 1. [Click here.](https://dl.dropboxusercontent.com/u/165423087/MetaPathways2/win/win_v2.rar)
 2. Unzip to a folder of your choosing and execute `MetaPathways2.exe` to begin using.
 
 #### Configuration
-
 To begin configuration, click on the `MetaPathways.app` application file. The GUI should launch and show a few warning messages about the configuration not being setup. Here you will have to provide the locations of a few resources on your system in order for MetaPathways to function properly:
-
 * Python (>v2.5) (e.g., `/usr/bin/python`)
 * Perl (v5) (e.g., `/usr/bin/perl`)
 * Location of the MetaPathways Python code (e.g., `/Users/[myusername]/MetaPathways_Python`)
@@ -84,7 +77,6 @@ To begin configuration, click on the `MetaPathways.app` application file. The GU
 * Pathway Tools Executable (e.g., `/Users/[myusername]/pathway-tools/pathway-tools`)
 
 #### Tips and Tricks
-
 * On most systems the locations of `python` and `perl` are locatable in the `$PATH` variable. The command `which` can be used on most systems to locate them:
 ```{bash}
 $ which python
