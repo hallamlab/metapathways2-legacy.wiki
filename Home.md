@@ -21,13 +21,10 @@ Technical details of the master-worker algorithm and Knowledge Engine data struc
 
 ![MP_image](http://i.imgur.com/V3t51jn.jpg)
 ## Setup, Installation, and Maintenance
-###### [Obtaining MetaPathways](#### Obtaining MetaPathways)
 ###### [Installing Files](#### Installing Files)
 ###### [Configuration](#### Configuration)
-###### [Tips and Tricks](#### Tips and Tricks)
-###### [Dependencies](####  Dependencies)
-###### [Upgrading](#### Upgrading)
 ###### [Reference Databases](#### Reference Databases)
+###### [Tips and Tricks](#### Tips and Tricks)
 
 #### Installing Files
 MetaPathways v2.0 is distributed in two fairly independent parts which can be obtained from the links below:
