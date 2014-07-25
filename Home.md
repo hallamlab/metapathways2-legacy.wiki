@@ -3,18 +3,10 @@
 ![MetaPathways Logo](http://i.imgur.com/VnHb4Vy.jpg)
 
 ## Table of Contents
-##### [Overview](#a-overview)
-#####  [Installation](# Installation)
-##### [References](## References)
-##### [Examples](## Examples)
-
-# 1
-## 1
-### 1
-#### 1
-##### 1 
-###### 1
-####### 1
+### [Overview](#a-overview)
+###  [Installation](# Installation)
+### [References](## References)
+### [Examples](## Examples)
 
 ## <a name="a-overview"></a>Overview
 **MetaPathways v2.0** is a genomic analysis pipeline for the annotation and analysis for environmental sequence information. Version 2.0 has a number of improvements over our previous pipeline, including:
@@ -35,7 +27,7 @@ MetaPathways v2.0 is distributed as two parts:
 
 More detailed instructions can be found on the [installation page]().
 
-# Installation
+##  Installation
 
 Here the installation process and dependencies are outlined. Below, usage notes and further installation steps universal to all operating systems are described. Note that MetaPathways2 is comprised of two components - a graphical user interface in C++, and separate Python code. In many ways, the MetaPathways2 application is a driver for the underlying Python libraries which compose the pipeline.
 
@@ -69,7 +61,7 @@ To begin configuration, click on the `MetaPathways.app` application file. The GU
 * Location of the BLAST/LAST database directory (e.g., `/Users/[myusername]/sequenceDB`)
 * Pathway Tools Executable (e.g., `/Users/[myusername]/pathway-tools/pathway-tools`)
 
-### Tips and Tricks
+## Tips and Tricks
 
 * On most systems the locations of `python` and `perl` are locatable in the `$PATH` variable. The command `which` can be used on most systems to locate them:
 ```{bash}
