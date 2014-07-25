@@ -3,9 +3,9 @@
 
 ## Table of Contents
 ###### [Overview](#a-overview)
-######  [Installation](## Installation)
-###### [References](## References)
+###### [Installation](## Installation)
 ###### [Examples](## Examples)
+###### [References](## References)
 
 ## <a name="a-overview"></a>Overview
 **MetaPathways v2.0** is a genomic analysis pipeline for the annotation and analysis for environmental sequence information. Version 2.0 has a number of improvements over our previous pipeline, including:
@@ -18,6 +18,10 @@ Technical details of the master-worker algorithm and Knowledge Engine data struc
 * [Hanson _et al._, _MetaPathways v2.0: A master-worker model for environmental Pathway/Genome Database construction on grids and clouds_, Proceedings of the 2014 IEEE Conference on Computational Intelligence in Bioinformatics and Computational Biology (CIBCB 2014), Honolulu, HI, USA, May 21-24, 2014.](http://ieeexplore.ieee.org/xpl/articleDetails.jsp?arnumber=6845516)
 
 ## [[Installation]]
+###### [Obtaining MetaPathways](#### Obtaining MetaPathways)
+###### [Installing Files](#### Installing Files)
+###### [Configuration](#### Configuration)
+
 
 MetaPathways v2.0 is distributed as two parts:
 
@@ -68,12 +72,6 @@ $ which perl
 * If you are looking for the `Terminal` app on OSX, is it usually found in : Applications > Utilities > Terminal.app.
 * You should create a folder to store your reference protein databases. In this tutorial we'll use `~/sequenceDB` See the section on Obtaining Reference Sequence Databases for more information.
 * The [Pathway Tools software](http://bioinformatics.ai.sri.com/ptools/) by default installs itself in `~/pathway-tools/`, and by default the executable to launch the program is `/Users/[myusername]/pathway-tools/pathway-tools`.
-
-#### Pathway Tools Installation
-
-Pathway Tools provides an environment
-# Sample Input/Output
-You may find sample input and output files at [here](https://www.dropbox.com/home/Public/MetaPathways2/demo) .
 
 ####  Dependencies :
 All versions require Python 2.7, a version of the Perl interpreter, and the latest version of Pathway Tools to be installed on the system in order for the pipeline to function as intended.
@@ -247,6 +245,11 @@ Here we will be putting some MetaPathways v2.0 cases and tutorials. These will f
 * Data Export
 * Downstream Analysis
 Stay Tuned! In the meantime you may want to check out the repository [mp_tutorial](https://github.com/nielshanson/mp_tutorial/wiki), which contains lots of great information, tutorials, analysis scripts for downstream analysis, and information about environmental sequencing in general.
+
+###### [Examples]
+
+#### Sample Input/Output
+You may find sample input and output files at [here](https://www.dropbox.com/home/Public/MetaPathways2/demo) .
 
 ## References
 > references will begin here
