@@ -26,7 +26,7 @@ MetaPathways v2.0 is distributed as two parts:
 More detailed instructions can be found on the [installation page]().
 
 # Installation
-##### [Installation](#b-Installation)
+##### [Installation](#b-installation)
 ##### [Overview](#a-overview)
 Here the installation process and dependencies are outlined. Below, usage notes and further installation steps universal to all operating systems are described. Note that MetaPathways2 is comprised of two components - a graphical user interface in C++, and separate Python code. In many ways, the MetaPathways2 application is a driver for the underlying Python libraries which compose the pipeline.
 
