@@ -30,6 +30,11 @@ Technical details of the master-worker algorithm and Knowledge Engine data struc
 ###### [Upgrading](#### Upgrading)
 ###### [Reference Databases](#### Reference Databases)
 
+#### Installing Files
+The Python code folder contains all the libraries and reference resources for the pipeline for function properties, and can be install in any directory. In this guide we will default to the user's home directory (~) on typical systems. Reference protein or RNA databases **are not** included in this download due to their *ever growing size*, but advice and details on obtaining databases for this pipeline can be found at [this guide]().
+The GUI Code on most OSX distributions can be installed by simply double-clicking on the `MetaPathways.dmg` file and dragging the `MetaPathways.app` application file to the `Applications` directory. 
+TODO Unix instructions 
+
 MetaPathways v2.0 is distributed as two parts:
 1. the [underlying python pipeline code]()
 2. the Graphical User Interface (GUI) binaries: [Mac OSX (64-bit)](), [Linux (64-bit)]()
@@ -40,17 +45,33 @@ Here the installation process and dependencies are outlined. Below, usage notes 
 
 MetaPathways v2.0 is distributed in two fairly independent parts which can be obtained from the links below:
 
-1. **Python Code** - latest release can be found on the version pages used to perform the pipeline stages.
+1. **Python Code** - the latest release can be found on the version pages used to perform the pipeline stages.
 2. **Graphical User Interface (GUI)** - used to configure and drive pipeline runs, and visualize results.
+For Max OS/X
+
+####  For Mac OS/X
+#### Download : 
+1. [Click here for an archive](https://dl.dropboxusercontent.com/u/165423087/MetaPathways2/mac/mac.zip).
+2. Mount the MetaPathways2.dmg file and drag and drop the MetaPathways2 app to your Applications to install it. 
+3. Move the contents of the extracted archive, which contains the Python codebase, to a location of your choice (eg ~/MetaPathways2)
+4. Launch the MetaPathways2 application through finder to begin. 
    - [MetaPathways2.dmg]() (Mac OSX)
+#### For Linux-based systems :
+##### Download : 
+**LINUX VERSIONS UPDATED WITH PROPER LIBRARIES**
 
-#### Installing Files
+1. [Click here for an archive.](https://dl.dropboxusercontent.com/u/165423087/MetaPathways2/linux/linux_v1.1.tar)
+2. Uncompress to a location of choice.
+3. If you have run MetaPathways2 before on the system, and are upgrading, you must run execute the bash script with the parameter of purge, like './MetaPathways2.sh purge' to force settings to be cleared and reset.
+3. Otherwise, run `./MetaPathways2.sh` to begin. The libraries required for MetaPathways2 will not load if you attempt to launch via the executable 'MetaPathways2' directly. The bash script is required.
 
-The Python code folder contains all the libraries and reference resources for the pipeline for function properties, and can be install in any directory. In this guide we will default to the user's home directory (~) on typical systems. Reference protein or RNA databases **are not** included in this download due to their *ever growing size*, but advice and details on obtaining databases for this pipeline can be found at [this guide]().
+#### For Windows-based systems 
+*NOTE* : There is a bug on the windows version of the executable which does not allow the GUI start runs with the pipeline. However, results can still be visualized using the GUI. Therefore, the pipeline must be run through the command line, and results can be subsequently viewed with the GUI. See section below [Running the Pipeline By Hand](#wiki-running-the-pipeline-by-hand), and '[Visualization of Results](#wiki-visualization-of-results)'.
 
-The GUI Code on most OSX distributions can be installed by simply double-clicking on the `MetaPathways.dmg` file and dragging the `MetaPathways.app` application file to the `Applications` directory. 
-
-TODO Unix instructions 
+##### Download : 
+**UPDATED WINDOWS PACKAGE WITH THE PROPER LIBRARIES.**
+1. [Click here.](https://dl.dropboxusercontent.com/u/165423087/MetaPathways2/win/win_v2.rar)
+2. Unzip to a folder of your choosing and execute `MetaPathways2.exe` to begin using.
 
 #### Configuration
 
@@ -80,31 +101,6 @@ All versions require Python 2.7, a version of the Perl interpreter, and the late
 
 #### Upgrading
 If you have previously ran MetaPathways2 on your system, you must purge your settings to start fresh on the first time the program is executed for an updated installation. You can do so by running MetaPathways from the command line with the additional parameter of "purge". On linux, this looks like `./MetaPathways2 purge`, and on MacOSX, you will have to navigate to `/Applications/MetaPathways2/MetaPathways2.app/Contents/MacOS/` and then similarly, execute `./MetaPathways2 purge`. On Windows, you will have to do so through the command prompt, simply navigate to the folder with MetaPathways2.exe, and execute `MetaPathways2.exe purge`. You do not have to repeat this step after the initial upgrade.
-
-####  For Mac OS/X
-
-#### Download : 
-1. [Click here for an archive](https://dl.dropboxusercontent.com/u/165423087/MetaPathways2/mac/mac.zip).
-2. Mount the MetaPathways2.dmg file and drag and drop the MetaPathways2 app to your Applications to install it. 
-3. Move the contents of the extracted archive, which contains the Python codebase, to a location of your choice (eg ~/MetaPathways2)
-4. Launch the MetaPathways2 application through finder to begin. 
-
-#### For Linux-based systems :
-##### Download : 
-**LINUX VERSIONS UPDATED WITH PROPER LIBRARIES**
-
-1. [Click here for an archive.](https://dl.dropboxusercontent.com/u/165423087/MetaPathways2/linux/linux_v1.1.tar)
-2. Uncompress to a location of choice.
-3. If you have run MetaPathways2 before on the system, and are upgrading, you must run execute the bash script with the parameter of purge, like './MetaPathways2.sh purge' to force settings to be cleared and reset.
-3. Otherwise, run `./MetaPathways2.sh` to begin. The libraries required for MetaPathways2 will not load if you attempt to launch via the executable 'MetaPathways2' directly. The bash script is required.
-
-#### For Windows-based systems 
-*NOTE* : There is a bug on the windows version of the executable which does not allow the GUI start runs with the pipeline. However, results can still be visualized using the GUI. Therefore, the pipeline must be run through the command line, and results can be subsequently viewed with the GUI. See section below [Running the Pipeline By Hand](#wiki-running-the-pipeline-by-hand), and '[Visualization of Results](#wiki-visualization-of-results)'.
-
-##### Download : 
-**UPDATED WINDOWS PACKAGE WITH THE PROPER LIBRARIES.**
-1. [Click here.](https://dl.dropboxusercontent.com/u/165423087/MetaPathways2/win/win_v2.rar)
-2. Unzip to a folder of your choosing and execute `MetaPathways2.exe` to begin using.
 
 #### Reference Databases
 There is a folder named 'blastDB' within the top level of the python codebase. It should be set up with the following example structure :
