@@ -31,6 +31,10 @@ Technical details of the master-worker algorithm and Knowledge Engine data struc
 ###### [Reference Databases](#### Reference Databases)
 
 #### Installing Files
+MetaPathways v2.0 is distributed in two fairly independent parts which can be obtained from the links below:
+
+1. **Python Code** - the latest release can be found on the version pages used to perform the pipeline stages.
+2. **Graphical User Interface (GUI)** - used to configure and drive pipeline runs, and visualize results.
 The Python code folder contains all the libraries and reference resources for the pipeline for function properties, and can be install in any directory. In this guide we will default to the user's home directory (~) on typical systems. Reference protein or RNA databases **are not** included in this download due to their *ever growing size*, but advice and details on obtaining databases for this pipeline can be found at [this guide]().
 The GUI Code on most OSX distributions can be installed by simply double-clicking on the `MetaPathways.dmg` file and dragging the `MetaPathways.app` application file to the `Applications` directory. 
 TODO Unix instructions 
@@ -49,12 +53,6 @@ To begin configuration, click on the `MetaPathways.app` application file. The GU
 * Location of the MetaPathways Python code (e.g., `/Users/[myusername]/MetaPathways_Python`)
 * Location of the BLAST/LAST database directory (e.g., `/Users/[myusername]/sequenceDB`)
 * Pathway Tools Executable (e.g., `/Users/[myusername]/pathway-tools/pathway-tools`)
-
-#### Obtaining MetaPathways
-MetaPathways v2.0 is distributed in two fairly independent parts which can be obtained from the links below:
-
-1. **Python Code** - the latest release can be found on the version pages used to perform the pipeline stages.
-2. **Graphical User Interface (GUI)** - used to configure and drive pipeline runs, and visualize results.
 
 ####  For Mac OS/X
 1. [Click here for an archive](https://dl.dropboxusercontent.com/u/165423087/MetaPathways2/mac/mac.zip).
