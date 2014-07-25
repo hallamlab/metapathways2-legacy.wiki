@@ -228,16 +228,21 @@ This essentially enables the user to delve as deep as they wish into the informa
 
 These features described concludes a basic description of some of the abilities of this pipeline. Many features, such as a MEGAN-like tree viewer are currently still being ironed out and tested, and may make their way into future releases.
 
-# Known Issues
+# Known Issues and Support
 * If there are spaces in paths, the GUI and Python code may break. For now, please ensure there are no spaces in your paths.
 * The Windows version is unable to drive the Python codebase.
 * It is not recommended that the users attempt to use MLTreeMap with this version of MetaPathways released. A better revision is currently in development, and pipeline stages that involve it in this version may be broken.
+* Please file bug reports under the [issues](https://github.com/nielshanson/mp_tutorial/issues) section of the github page.
 
-## Support
-Please file bug reports under the [issues](https://github.com/nielshanson/mp_tutorial/issues) section of the github page.
+## Examples
+###### [Sample Input/Output](#### Sample Input/Output)
+###### [Tutorials and Use Cases](#### Tutorials and Use Cases)
+###### [References](## References)
 
-## Tutorials and Use Cases
+#### Sample Input/Output
+You may find sample input and output files at [here](https://www.dropbox.com/home/Public/MetaPathways2/demo) .
 
+#### Tutorials and Use Cases
 Here we will be putting some MetaPathways v2.0 cases and tutorials. These will focus on:
 * Obtaining different protein sequence databases
 * Setting up multiple grids
@@ -245,11 +250,6 @@ Here we will be putting some MetaPathways v2.0 cases and tutorials. These will f
 * Data Export
 * Downstream Analysis
 Stay Tuned! In the meantime you may want to check out the repository [mp_tutorial](https://github.com/nielshanson/mp_tutorial/wiki), which contains lots of great information, tutorials, analysis scripts for downstream analysis, and information about environmental sequencing in general.
-
-###### [Examples]
-
-#### Sample Input/Output
-You may find sample input and output files at [here](https://www.dropbox.com/home/Public/MetaPathways2/demo) .
 
 ## References
 > references will begin here
