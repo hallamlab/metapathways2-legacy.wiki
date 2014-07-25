@@ -3,8 +3,8 @@
 ![MetaPathways Logo](http://i.imgur.com/VnHb4Vy.jpg)
 
 ## Table of Contents
-
 ##### [Overview](#a-overview)
+#####  [Installation](# Installation)
 
 ## <a name="a-overview"></a>Overview
 **MetaPathways v2.0** is a genomic analysis pipeline for the annotation and analysis for environmental sequence information. Version 2.0 has a number of improvements over our previous pipeline, including:
@@ -26,7 +26,6 @@ MetaPathways v2.0 is distributed as two parts:
 More detailed instructions can be found on the [installation page]().
 
 # Installation
-##### [InstallationLINK](# Installation)
 
 Here the installation process and dependencies are outlined. Below, usage notes and further installation steps universal to all operating systems are described. Note that MetaPathways2 is comprised of two components - a graphical user interface in C++, and separate Python code. In many ways, the MetaPathways2 application is a driver for the underlying Python libraries which compose the pipeline.
 
