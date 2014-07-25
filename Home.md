@@ -4,6 +4,8 @@
 ## Table of Contents
 ###### [Overview](#a-overview)
 ###### [Setup, Installation, and Maintenance](## Setup, Installation, and Maintenance)
+###### [Running the Pipeline With the GUI](## Running the Pipeline With the GUI)
+###### [Running the Pipeline By Hand](## Running the Pipeline By Hand)
 ###### [Examples](## Examples)
 ###### [Known Issues and Support](## Known Issues and Support)
 ###### [References](## References)
@@ -117,7 +119,7 @@ To use a database for rRNA Annotation, it must be placed within the `taxonomic` 
 
 *Note:* This `blastDB` folder does not have to sit with the python code, as long as you've specified a folder for the setup , it will happily work (in case you like to keep your databases in one particular hard drive and the like).
 
-# Running the Pipeline With the GUI
+## Running the Pipeline With the GUI
 
 ![Initial Startup (with a less messy desktop)](http://i.imgur.com/Wt3NFMz.png?1)
 
@@ -158,7 +160,7 @@ Note that there is a drop down menu at the top right - this allows you to switch
 
 Once all pipeline stages have finished to desired to completion, you may proceed to the `Results` page.
 
-# Running the Pipeline By Hand
+## Running the Pipeline By Hand
 MetaPathways does not explicitly require the GUI to run the underlying code. You may run the pipeline directly by configuring your template_config.txt and template_param.txt files with desired parameters, and then issue the following commands at the folder where MetaPathways.py sits : 
 
 `python MetaPathways.py -c template_config.txt -p template_param.txt -i /path/to/input/folder -o /path/to/output/folder -v -r overlay/overwrite`
