@@ -63,7 +63,7 @@ which should be setup in [this](#reference-databases-1) format.
 3. Run `./MetaPathways2.sh` to begin. The libraries required for MetaPathways2 will not load if you attempt to launch via the executable 'MetaPathways2' directly. The bash script is required.
 
 ##### *For Windows-based systems* 
-*NOTE* : There is a bug on the Windows version of the executable which does not allow the GUI start runs with the pipeline. However, results can still be visualized using the GUI. Therefore, the pipeline must be run through the command line, and results can be subsequently viewed with the GUI. Aforementioned methods are discussed in [Running the Pipeline By Hand](#wiki-running-the-pipeline-by-hand), and [Visualization of Results](#visualization-of-results-1).
+*NOTE* : There is a bug on the Windows version of the executable which does not allow the GUI start runs with the pipeline. However, results can still be visualized using the GUI. Therefore, the pipeline must be run through the command line, and results can be subsequently viewed with the GUI. Aforementioned methods are discussed in [Running the Pipeline By Hand](#running-the-pipeline-by-hand), and [Visualization of Results](#visualization-of-results-1).
 
 1. Download the Python codebase found [here](https://dl.dropboxusercontent.com/u/165423087/MetaPathways2/win/win_v2.rar)
 2. Unzip to a folder of your choosing and execute `MetaPathways2.exe` to begin using.
