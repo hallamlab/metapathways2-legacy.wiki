@@ -235,8 +235,9 @@ Stay Tuned! In the meantime you may want to check out the repository [mp_tutoria
 * Please file bug reports under the [issues](https://github.com/nielshanson/mp_tutorial/issues) section of the github page.
 
 ## Releases
-MetaPathways v1.0
-MetaPathways v2.0
+
+* MetaPathways v1.0
+* MetaPathways v2.0
 
 ## References
 
