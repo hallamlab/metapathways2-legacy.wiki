@@ -59,12 +59,11 @@ which should be setup in [this](#reference-databases-1) format.
 
 ##### *For Linux-based systems*
 1. Download the Python codebase found [here](https://dl.dropboxusercontent.com/u/165423087/MetaPathways2/linux/linux_v1.1.tar)
-2. Uncompress to a location of choice.
-3. If you have run MetaPathways2 before on the system, and are upgrading, you must run execute the bash script with the parameter of purge, like './MetaPathways2.sh purge' to force settings to be cleared and reset.
-3. Otherwise, run `./MetaPathways2.sh` to begin. The libraries required for MetaPathways2 will not load if you attempt to launch via the executable 'MetaPathways2' directly. The bash script is required.
+2. Decompress to a location of choice.
+3. Run `./MetaPathways2.sh` to begin. The libraries required for MetaPathways2 will not load if you attempt to launch via the executable 'MetaPathways2' directly. The bash script is required.
 
 ##### *For Windows-based systems* 
-*NOTE* : There is a bug on the Windows version of the executable which does not allow the GUI start runs with the pipeline. However, results can still be visualized using the GUI. Therefore, the pipeline must be run through the command line, and results can be subsequently viewed with the GUI. See section below [Running the Pipeline By Hand](#wiki-running-the-pipeline-by-hand), and '[Visualization of Results](#wiki-visualization-of-results)'.
+*NOTE* : There is a bug on the Windows version of the executable which does not allow the GUI start runs with the pipeline. However, results can still be visualized using the GUI. Therefore, the pipeline must be run through the command line, and results can be subsequently viewed with the GUI. Aforementioned methods are discussed in [Running the Pipeline By Hand](#wiki-running-the-pipeline-by-hand), and [Visualization of Results](#visualization-of-results-1).
 
 1. Download the Python codebase found [here](https://dl.dropboxusercontent.com/u/165423087/MetaPathways2/win/win_v2.rar)
 2. Unzip to a folder of your choosing and execute `MetaPathways2.exe` to begin using.
@@ -97,16 +96,18 @@ $ which perl
 
 ## Running the Pipeline
 
+###### [Visualization of Results](#visualization-of-results-1)
+###### [Functional and Taxonomic Annotation Table](#functional-and-taxonomic-annotation-table-1)
+###### [KEGG, COG, METACYC, and SEED Tables](#kegg-cog-metacyc-and-seed-tables-1)
+###### [Comparative Analysis](#comparative-analysis-1)
+
+#### Running the Pipeline By Hand
 MetaPathways does not explicitly require the GUI to run the underlying code. You may run the pipeline directly by configuring your template_config.txt and template_param.txt files with desired parameters, and then issue the following commands at the folder where MetaPathways.py sits : 
 
 `python MetaPathways.py -c template_config.txt -p template_param.txt -i /path/to/input/folder -o /path/to/output/folder -v -r overlay/overwrite`
 
 Veterans of MetaPathways may be familiar with this format, as it hasn't changed at all. If this all seems rather abstract, please visit [this document](https://github.com/hallamlab/MetaPathways/wiki/MetaPathways-v1.0-Installation#wiki-5-configuring-the-template_configtxt).
 
-###### [Visualization of Results](#visualization-of-results-1)
-###### [Functional and Taxonomic Annotation Table](#functional-and-taxonomic-annotation-table-1)
-###### [KEGG, COG, METACYC, and SEED Tables](#kegg-cog-metacyc-and-seed-tables-1)
-###### [Comparative Analysis](#comparative-analysis-1)
 ![Initial Startup (with a less messy desktop)](http://i.imgur.com/Wt3NFMz.png?1)
 
 On your first time using the application, you will be prompted to provide the paths to the binaries of Python, Perl, and Pathway Tools. On most unix-based systems, the locations of these executables can be discovered by typing `which python`, and `which perl` into your terminal. The results of these commands can be pasted directly into the relevant fields. 
