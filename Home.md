@@ -32,7 +32,7 @@ Technical details of the master-worker algorithm and Knowledge Engine data struc
 ##### *QC and ORF Prediction* 
 ##### *Functional and Taxonomic Annotation* 
 ##### *Analysis* 
-##### *ePGDB* 
+##### *ePGDB Creation* 
 ##### *Export Pathways* 
 
 ## Setup, Installation, and Maintenance
