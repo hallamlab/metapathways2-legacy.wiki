@@ -71,14 +71,14 @@ which should be setup in [this](#reference-databases-1) format.
 #####  *For Mac OS/X*
 1. Download the Python codebase found [here](https://dl.dropboxusercontent.com/u/165423087/MetaPathways2/mac/mac.zip).
 2. Mount the MetaPathways2.dmg file and drag and drop the MetaPathways2 app to your Applications to install it. 
-3. Move the contents of the extracted archive, which contains the Python codebase, to a location of your choice (eg ~/MetaPathways2)
+3. Move the contents of the extracted archive, which contains the Python codebase, to a location of your choice (eg. ~/MetaPathways2)
 4. Launch the MetaPathways2 application through finder to begin. 
-   - [MetaPathways2.dmg]() (Mac OSX)
+- [MetaPathways2.dmg]() (Mac OSX)
 
 ##### *For Linux-based systems*
 1. Download the Python codebase found [here](https://dl.dropboxusercontent.com/u/165423087/MetaPathways2/linux/linux_v1.1.tar)
 2. Decompress to a location of choice.
-3. Run `./MetaPathways2.sh` to begin. The libraries required for MetaPathways2 will not load if you attempt to launch via the executable 'MetaPathways2' directly. The bash script is required.
+3. Run ./MetaPathways2.sh to begin. The libraries required for MetaPathways2 will not load if you attempt to launch via the executable 'MetaPathways2' directly. The bash script is required.
 
 ##### *For Windows-based systems* 
 *NOTE* : There is a bug on the Windows version of the executable which does not allow the GUI start runs with the pipeline. However, results can still be visualized using the GUI. Therefore, the pipeline must be run through the command line, and results can be subsequently viewed with the GUI. Aforementioned methods are discussed in [Running MetaPathways By Hand](##running-metapathways-by-hand), and [Visualization of Results](#visualization-of-results-1).
@@ -101,12 +101,10 @@ To use a database for rRNA Annotation, it must be placed within the `taxonomic` 
 *Note:* This `blastDB` folder does not have to sit with the Python code, as long as you've specified a folder for the setup , it will happily work (in case you like to keep your databases in one particular hard drive and the like).
 
 #### Tips and Tricks
-* On most systems the locations of `Python` and `perl` are locatable in the `$PATH` variable. The command `which` can be used on most systems to locate them:
+* On most systems the location of `Python` is locatable by the `$PATH` variable. The command `which` can be used on most systems to locate them:
 ```{bash}
 $ which python
 /usr/local/bin/python
-$ which perl
-/usr/bin/perl
 ```
 * If you are looking for the `Terminal` app on OSX, is it usually found in : Applications > Utilities > Terminal.app.
 * You should create a folder to store your reference protein databases. In this tutorial we'll use `~/sequenceDB` See the section on Obtaining Reference Sequence Databases for more information.
@@ -229,9 +227,11 @@ This essentially enables the user to delve as deep as they wish into the informa
 
 These features described concludes a basic description of some of the abilities of this pipeline. Many features, such as a MEGAN-like tree viewer are currently still being ironed out and tested, and may make their way into future releases.
 
+An example of installation, startup and usage of MetaPathways using this GUI can be found [here].
+
 ## Examples
 ###### [Sample Input/Output](#sample-inputoutput)
-###### [Tutorials and Use Cases](#tutorials-and-use-cases-1)
+###### [Tutorials, Use Cases and Demonstrations](#tutorials-and-use-cases-1)
 
 #### Sample Input/Output
 You may find sample input and output files at [here](https://www.dropbox.com/home/Public/MetaPathways2/demo) .
@@ -243,6 +243,8 @@ Here we will be putting some MetaPathways v2.0 cases and tutorials. These will f
 * Using the Knowledge Engine data structure for annotation query
 * Data Export
 * Downstream Analysis
+* MetaPathways GUI example
+
 Stay Tuned! In the meantime you may want to check out the repository [mp_tutorial](https://github.com/nielshanson/mp_tutorial/wiki), which contains lots of great information, tutorials, analysis scripts for downstream analysis, and information about environmental sequencing in general.
 
 ## Known Issues and Support
