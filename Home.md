@@ -7,7 +7,7 @@
 ###### [Running MetaPathways](#running-metapathways-1)
 ###### [Examples](#examples-1)
 ###### [Known Issues and Support](#known-issues-and-support-1)
-###### [Version History](#releases-1)
+###### [Releases](#releases-1)
 ###### [References](#references-1)
 
 ## Overview
