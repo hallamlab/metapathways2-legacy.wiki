@@ -7,7 +7,7 @@
 ###### [Running MetaPathways](#running-metapathways-1)
 ###### [Examples](#examples-1)
 ###### [Known Issues and Support](#known-issues-and-support-1)
-###### [Version History](#version-history-1)
+###### [Version History](#releases-1)
 ###### [References](#references-1)
 
 ## Overview
@@ -234,7 +234,9 @@ Stay Tuned! In the meantime you may want to check out the repository [mp_tutoria
 * It is not recommended that the users attempt to use MLTreeMap with this version of MetaPathways released. A better revision is currently in development, and pipeline stages that involve it in this version may be broken.
 * Please file bug reports under the [issues](https://github.com/nielshanson/mp_tutorial/issues) section of the github page.
 
-## Version History
+## Releases
+MetaPathways v1.0
+MetaPathways v2.0
 
 ## References
 
