@@ -2,7 +2,7 @@
 ![MetaPathways Logo](http://i.imgur.com/VnHb4Vy.jpg)
 
 ## Table of Contents
-###### [Overview](#a-overview)
+###### [Overview](#overview-1)
 ###### [Setup, Installation, and Maintenance](#setup-installation-and-maintenance-1)
 ###### [Running the Pipeline](##Running the Pipeline)
 ###### [Examples](##Examples)
