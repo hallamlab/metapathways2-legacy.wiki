@@ -255,21 +255,17 @@ In this example we will walk a MacOSX user from the setup of MetaPathways to a s
 
 Given a completely fresh install of MetaPathways, MetaPathways will prompt user to provide any resources MetaPathways lacks for a complete run.
 ![MP_SETUP](http://i.imgur.com/szfDVvL.png)
-
 2. MetaPathways Parameter Selection
 
 In order to setup MetaPathways for a run of tasks, a series of task specific inputs must be provided beforehand. For our example, we chose to do a full run of the pipeline using the COG database for annotation alongside the prodigal executable for ORF prediction.
 ![SetupParameters](http://i.imgur.com/R1ZcZcH.png)
-
 3. MetaPathways Input and Output Selection
 
 When selecting input for a MetaPathways run, the input folder must be selected, however the output folder can be generated given a path. The input usage is dependent of the file extensions. The file extensions are as follows: for fasta files, all files ending with .fasta .fna .faa ???? regardless of case will be available under fasta files. annotated gbk and unannotated gbk.
-
 4. MetaPathways Stage Selection 
 
 When selecting the stages, there are three options available: Run, Skip and Redo. When Run is selected, MetaPathways will compute the stage only if the stage had not previously been computed by MetaPathways for the task at hand. This is an optimization reason. If skip is selected MetaPathways will not compute the selected stage. If Redo is selected MetaPathways will compute the stage selected even if it had previously been computed by the task.
 ![InputParameters](http://i.imgur.com/X866v5Q.png)
-
 5. Running MetaPathways 
 
 ![RunSpecifications](http://i.imgur.com/3kCQDAh.png)
