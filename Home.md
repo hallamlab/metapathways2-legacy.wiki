@@ -25,13 +25,13 @@ Technical details of the master-worker algorithm and Knowledge Engine data struc
 
 #### MetaPathways Technical Overview
 
-![MP_image](http://i.imgur.com/V3t51jn.jpg)
-
 ###### [QC and ORF Prediction](#qc-and-orf-prediction)
 ###### [Functional and Taxonomic Annotation](#functional-and-taxonomic-annotation)
 ###### [Analysis](#analysis)
 ###### [ePGDB Creation](#epgdb-creation)
 ###### [Export Pathways](#export-pathways)
+
+![MP_image](http://i.imgur.com/V3t51jn.jpg)
 
 ##### *QC and ORF Prediction* 
 ORFs are predicted using the Prokaryotic Dynamic Programming Gene finding Algorithm(Prodigal), which can detect incomplete or fragmentary ORFs. The output from Prodigal contains gene coordinate information, nucleotide, and conceptually translated amino acid sequences for predicted ORFs, which are exported as files in GFF and FASTA format. The Prodigal executable is a precompiled binary written in C which runs in a relatively short time.
