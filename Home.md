@@ -249,11 +249,15 @@ Here we will be putting some MetaPathways v2.0 cases and tutorials. These will f
 ##### Downstream Analysis
 ##### MetaPathways GUI example
 
-In this example we will walk a MacOSX user from the setup of MetaPathways to a single full pass of the pipeline. We shall be using a Regression Test, the input files which can be found [here](https://github.com/kishori82/metapathways2/tree/master/regtests).
+In this example we will walk a MacOSX user from the setup of MetaPathways to a single full pass of the pipeline. We shall be using a Regression Test, the input files for which can be found [here](https://github.com/kishori82/metapathways2/tree/master/regtests).
 
 ![MP_SETUP](http://i.imgur.com/szfDVvL.png)
 
+In order to setup MetaPathways for a run of tasks, a series of task specific inputs must be provided beforehand. For our example, we chose to do a full run of the pipeline using the COG database for annotation alongside the prodigal executable for ORF prediction.
 
+![SetupParameters](http://i.imgur.com/R1ZcZcH.png)
+
+![InputParameters](http://i.imgur.com/X866v5Q.png)
 
 Stay Tuned! In the meantime you may want to check out the repository [mp_tutorial](https://github.com/nielshanson/mp_tutorial/wiki), which contains lots of great information, tutorials, analysis scripts for downstream analysis, and information about environmental sequencing in general.
 
