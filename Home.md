@@ -27,11 +27,11 @@ Technical details of the master-worker algorithm and Knowledge Engine data struc
 
 #### MetaPathways Technical Overview
 
-[QC and ORF Prediction](#qc-and-orf-prediction)
-[Functional and Taxonomic Annotation](#functional-and-taxonomic-annotation)
-[Analysis](#analysis)
-[ePGDB Creation](#epgdb-creation)
-[Export Pathways](#export-pathways)
+###### [QC and ORF Prediction](#qc-and-orf-prediction)
+###### [Functional and Taxonomic Annotation](#functional-and-taxonomic-annotation)
+###### [Analysis](#analysis)
+###### [ePGDB Creation](#epgdb-creation)
+###### [Export Pathways](#export-pathways)
 
 ##### *QC and ORF Prediction* 
 ##### *Functional and Taxonomic Annotation* 
