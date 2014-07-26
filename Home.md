@@ -92,7 +92,7 @@ If you have previously ran MetaPathways2 on your system, you must purge your set
 
 #### Reference Databases
 
-MetaPathways primarily uses COG, KEGG, MetaCyc and RefSeq databases, which can be found [here](http://www.ncbi.nlm.nih.gov/COG/), [here](http://www.genome.jp/kegg/pathway.html), [here](http://www.metacyc.org/) and [here](http://www.ncbi.nlm.nih.gov/refseq/) respectively.
+MetaPathways primarily uses COG, KEGG, MetaCyc and RefSeq databases, which can be found [here](http://www.ncbi.nlm.nih.gov/COG/), [here](http://www.genome.jp/kegg/pathway.html), [here](http://www.metacyc.org/) and [here](http://www.ncbi.nlm.nih.gov/refseq/) respectively. MetaPathways provides full support to these four databases for metagenomic analysis as well as table creation. MetaPathways also uses the LSU and SSU databases for GREENGENES, the Silva database for ARB and CAZY database. These databases can be found [here](http://greengenes.lbl.gov/cgi-bin/nph-index.cgi), [here](http://www.arb-silva.de/) and [here](http://www.cazy.org/) respectively.
 
 There is a folder named 'blastDB' within the top level of the Python codebase. It should be set up with the following example structure :
 
