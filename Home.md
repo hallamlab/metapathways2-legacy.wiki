@@ -227,7 +227,7 @@ This essentially enables the user to delve as deep as they wish into the informa
 
 These features described concludes a basic description of some of the abilities of this pipeline. Many features, such as a MEGAN-like tree viewer are currently still being ironed out and tested, and may make their way into future releases.
 
-An example of installation, startup and usage of MetaPathways using this GUI can be found [here].
+An example of installation, startup and usage of MetaPathways using this GUI can be found [here](#metapathways-gui-example).
 
 ## Examples
 ###### [Sample Input/Output](#sample-inputoutput)
