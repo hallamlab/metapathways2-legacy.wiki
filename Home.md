@@ -108,6 +108,8 @@ MetaPathways does not explicitly require the GUI to run the underlying code. You
 
 Veterans of MetaPathways may be familiar with this format, as it hasn't changed at all. If this all seems rather abstract, please visit [this document](https://github.com/hallamlab/MetaPathways/wiki/MetaPathways-v1.0-Installation#wiki-5-configuring-the-template_configtxt).
 
+# Running the pipeline with a GUI
+
 ![Initial Startup (with a less messy desktop)](http://i.imgur.com/Wt3NFMz.png?1)
 
 On your first time using the application, you will be prompted to provide the paths to the binaries of Python, Perl, and Pathway Tools. On most unix-based systems, the locations of these executables can be discovered by typing `which python`, and `which perl` into your terminal. The results of these commands can be pasted directly into the relevant fields. 
