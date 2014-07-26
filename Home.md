@@ -73,7 +73,7 @@ which should be setup in [this](#reference-databases-1) format.
 If you have previously ran MetaPathways2 on your system, you must purge your settings to start fresh on the first time the program is executed for an updated installation. You can do so by running MetaPathways from the command line with the additional parameter of "purge". On linux, this looks like `./MetaPathways2 purge`, and on MacOSX, you will have to navigate to `/Applications/MetaPathways2/MetaPathways2.app/Contents/MacOS/` and then similarly, execute `./MetaPathways2 purge`. On Windows, you will have to do so through the command prompt, simply navigate to the folder with MetaPathways2.exe, and execute `MetaPathways2.exe purge`. You do not have to repeat this step after the initial upgrade.
 
 #### Reference Databases
-There is a folder named 'blastDB' within the top level of the python codebase. It should be set up with the following example structure :
+There is a folder named 'blastDB' within the top level of the Python codebase. It should be set up with the following example structure :
 
 ![Imgur](http://i.imgur.com/o31yQ4R.png)
 
@@ -81,10 +81,10 @@ To use a database for ORF Annotation, it must be placed within the `functional` 
 
 To use a database for rRNA Annotation, it must be placed within the `taxonomic` folder. If it is unformatted, MetaPathways2 will automatically format the database and place the formatted database files into the `taxonomic/formatted` folder. (So, if you have already formatted database files, you simply have to place the formatted files into the `taxonomic/formatted` folder, and ensure that the original database file sits within the `taxonomic` folder for MetaPathways2 to pick it up and begin using it immediately without formatting it again).
 
-*Note:* This `blastDB` folder does not have to sit with the python code, as long as you've specified a folder for the setup , it will happily work (in case you like to keep your databases in one particular hard drive and the like).
+*Note:* This `blastDB` folder does not have to sit with the Python code, as long as you've specified a folder for the setup , it will happily work (in case you like to keep your databases in one particular hard drive and the like).
 
 #### Tips and Tricks
-* On most systems the locations of `python` and `perl` are locatable in the `$PATH` variable. The command `which` can be used on most systems to locate them:
+* On most systems the locations of `Python` and `perl` are locatable in the `$PATH` variable. The command `which` can be used on most systems to locate them:
 ```{bash}
 $ which python
 /usr/local/bin/python
