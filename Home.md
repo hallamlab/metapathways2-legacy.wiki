@@ -251,7 +251,7 @@ Here we will be putting some MetaPathways v2.0 cases and tutorials. These will f
 
 In this example we will walk a MacOSX user from the setup of MetaPathways to a single full pass of the pipeline.
 
-![MP_SETUP](http://i.imgur.com/GyWSLkq.png)
+![MP_SETUP](http://i.imgur.com/szfDVvL.png)
 
 
 
