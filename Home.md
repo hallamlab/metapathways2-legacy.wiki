@@ -91,6 +91,9 @@ which should be setup in [this](#reference-databases-1) format.
 If you have previously ran MetaPathways2 on your system, you must purge your settings to start fresh on the first time the program is executed for an updated installation. You can do so by running MetaPathways from the command line with the additional parameter of "purge". On linux, this looks like `./MetaPathways2 purge`, and on MacOSX, you will have to navigate to `/Applications/MetaPathways2/MetaPathways2.app/Contents/MacOS/` and then similarly, execute `./MetaPathways2 purge`. On Windows, you will have to do so through the command prompt, simply navigate to the folder with MetaPathways2.exe, and execute `MetaPathways2.exe purge`. You do not have to repeat this step after the initial upgrade.
 
 #### Reference Databases
+
+MetaPathways primarily uses COG, KEGG, MetaCyc and RefSeq databases, which can be found [here](http://www.ncbi.nlm.nih.gov/COG/), [here](http://www.genome.jp/kegg/pathway.html), [here](http://www.metacyc.org/) and [here](http://www.ncbi.nlm.nih.gov/refseq/) respectively.
+
 There is a folder named 'blastDB' within the top level of the Python codebase. It should be set up with the following example structure :
 
 ![Imgur](http://i.imgur.com/o31yQ4R.png)
