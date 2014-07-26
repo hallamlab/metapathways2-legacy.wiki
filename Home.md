@@ -1,4 +1,4 @@
-# MetaPathways v2.0 Wiki
+MetaPathways v2.0 Wiki
 ======
 ![MetaPathways Logo](http://i.imgur.com/VnHb4Vy.jpg)
 
