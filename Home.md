@@ -245,4 +245,4 @@ Stay Tuned! In the meantime you may want to check out the repository [mp_tutoria
 
 * [5] Karp, P. D., Paley, S., & Romero, P. (2002). The Pathway Tools software. Bioinformatics (Oxford, England), 18 Suppl 1, S225–32. 
 
-* [6] Stark, M., Berger, S. a, Stamatakis, A., & von Mering, C. (2010). MLTreeMap--accurate Maximum Likelihood placement of environmental DNA sequences into taxonomic and functional reference phylogenies. BMC Genomics, 11, 461. 
+[6] * Stark, M., Berger, S. a, Stamatakis, A., & von Mering, C. (2010). MLTreeMap--accurate Maximum Likelihood placement of environmental DNA sequences into taxonomic and functional reference phylogenies. BMC Genomics, 11, 461. 
