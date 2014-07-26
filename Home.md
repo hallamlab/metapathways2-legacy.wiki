@@ -34,10 +34,17 @@ Technical details of the master-worker algorithm and Knowledge Engine data struc
 ###### [Export Pathways](#export-pathways)
 
 ##### *QC and ORF Prediction* 
+Input sequences are preprocessed to remove sequences below a user-defined length threshold, generally 180 base pairs, after splicing the sequences into smaller fragments wherever ambiguous bases appear.The input size is O(nI ), so it is more effective to implement this job locally on the master instance thereby with zero bit complexity.
+
 ##### *Functional and Taxonomic Annotation* 
+Using the filtered sequences fromStage (1), ORFs are predicted using the ProkaryoticDynamic Programming Gene finding Algorithm(Prodigal), which can detect incomplete or fragmentaryORFs [25]. The output from Prodigal contains gene coordinate information, nucleotide, and conceptually translated amino acid sequences for predicted ORFs, which are exported as files in GFF and FASTAformat. The Prodigal executable is a precompiled binary written in C which runs in a relatively short time.For example, a million sequences with an average length of 275 base pairs will take roughly 6 minutes.Although Prodigal is a relatively sophisticated software, in the context of a Hadoop run, it is more efficient to run this step on master instance and incur zero bit complexity.
+
 ##### *Analysis* 
+
 ##### *ePGDB Creation* 
+
 ##### *Export Pathways* 
+
 
 ## Setup, Installation, and Maintenance
 ###### [Installing Files](#installing-files-1)
