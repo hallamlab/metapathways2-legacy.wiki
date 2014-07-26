@@ -34,14 +34,21 @@ Technical details of the master-worker algorithm and Knowledge Engine data struc
 ###### [Export Pathways](#export-pathways)
 
 ##### *QC and ORF Prediction* 
-Input sequences are preprocessed to remove sequences below a user-defined length threshold, generally 180 base pairs, after splicing the sequences into smaller fragments wherever ambiguous bases appear.The input size is O(nI ), so it is more effective to implement this job locally on the master instance thereby with zero bit complexity.
+ORFs are predicted using the Prokaryotic Dynamic Programming Gene finding Algorithm(Prodigal), which can detect incomplete or fragmentary ORFs. The output from Prodigal contains gene coordinate information, nucleotide, and conceptually translated amino acid sequences for predicted ORFs, which are exported as files in GFF and FASTA format. The Prodigal executable is a precompiled binary written in C which runs in a relatively short time.
 
 ##### *Functional and Taxonomic Annotation* 
-Using the filtered sequences fromStage (1), ORFs are predicted using the ProkaryoticDynamic Programming Gene finding Algorithm(Prodigal), which can detect incomplete or fragmentaryORFs [25]. The output from Prodigal contains gene coordinate information, nucleotide, and conceptually translated amino acid sequences for predicted ORFs, which are exported as files in GFF and FASTAformat. The Prodigal executable is a precompiled binary written in C which runs in a relatively short time.For example, a million sequences with an average length of 275 base pairs will take roughly 6 minutes.Although Prodigal is a relatively sophisticated software, in the context of a Hadoop run, it is more efficient to run this step on master instance and incur zero bit complexity.
+
+Using the BLAST executable, hypothetical ORFs are functionally or taxonomically annotated using reference databases, popular examples being COG, KEGG, MetaCyc and RefSeq.
 
 ##### *Analysis* 
 
+Based on the previous choice of annotation and reference database further analysis can be conducted. 
+LCA
+ML-TreeMap
+tRNA Scan
+
 ##### *ePGDB Creation* 
+
 
 ##### *Export Pathways* 
 
@@ -270,3 +277,5 @@ Stay Tuned! In the meantime you may want to check out the repository [mp_tutoria
 * Karp, P. D., Paley, S., & Romero, P. (2002). The Pathway Tools software. Bioinformatics (Oxford, England), 18 Suppl 1, S225–32. 
 
 * Stark, M., Berger, S. a, Stamatakis, A., & von Mering, C. (2010). MLTreeMap--accurate Maximum Likelihood placement of environmental DNA sequences into taxonomic and functional reference phylogenies. BMC Genomics, 11, 461. 
+
+* D. Hyatt, G.-L. Chen, P. F. Locascio, M. L. Land, F. W. Larimer, and L. J. Hauser, “Prodigal: prokaryotic gene recognition and translation initiation site identification.” BMC Bioinformatics, vol. 11, p. 119, 2010.
