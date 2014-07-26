@@ -235,7 +235,7 @@ Stay Tuned! In the meantime you may want to check out the repository [mp_tutoria
 
 ## References
 
-* [1] Hanson, N. W., Konwar, K. M., Hawley, A. K., Altman, T., Karp, P. D., & Hallam, S. J. (2014). Metabolic pathways for the whole community. BMC Genomics, 15(1), 619. 
+* Hanson, N. W., Konwar, K. M., Hawley, A. K., Altman, T., Karp, P. D., & Hallam, S. J. (2014). Metabolic pathways for the whole community. BMC Genomics, 15(1), 619. 
 
 * Konwar, K. M., Hanson, N. W., Pagé, A. P., & Hallam, S. J. (2013). MetaPathways: a modular pipeline for constructing pathway/genome databases from environmental sequence information. BMC Bioinformatics, 14, 202. 
 
