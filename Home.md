@@ -36,24 +36,14 @@ Technical details of the master-worker algorithm and Knowledge Engine data struc
 **Figure 1.** The MetaPathways pipeline consists of five operational stages including (1) Quality control (QC) and open reading frame (ORF) prediction (2) ORF annotation, (3) Modular analysis (4) ePGDB construction, and (5) Pathway Export. Inputs and executables are depicted on the left with corresponding output directories and exported files on the right.
 
 ##### *QC and ORF Prediction* 
-ORFs are predicted using the Prokaryotic Dynamic Programming Gene finding Algorithm(Prodigal), which can detect incomplete or fragmentary ORFs. The output from Prodigal contains gene coordinate information, nucleotide, and conceptually translated amino acid sequences for predicted ORFs, which are exported as files in GFF and FASTA format. The Prodigal executable is a precompiled binary written in C which runs in a relatively short time.
 
 ##### *Functional and Taxonomic Annotation* 
 
-Using the BLAST executable, hypothetical ORFs are functionally or taxonomically annotated using reference databases, popular examples being COG, KEGG, MetaCyc and RefSeq.
-
 ##### *Analysis* 
-
-Based on the previous choice of annotation and reference database further analysis can be conducted. 
-LCA
-ML-TreeMap
-tRNA Scan
 
 ##### *ePGDB Creation* 
 
-
 ##### *Export Pathways* 
-
 
 ## Setup, Installation, and Maintenance
 ###### [Installing Files](#installing-files-1)
