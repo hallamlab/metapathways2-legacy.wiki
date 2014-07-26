@@ -102,10 +102,10 @@ MetaPathways does not explicitly require the GUI to run the underlying code. You
 
 Veterans of MetaPathways may be familiar with this format, as it hasn't changed at all. If this all seems rather abstract, please visit [this document](https://github.com/hallamlab/MetaPathways/wiki/MetaPathways-v1.0-Installation#wiki-5-configuring-the-template_configtxt).
 
-###### [Visualization of Results](#### Visualization of Results)
-###### [Functional and Taxonomic Annotation Table](#### Functional and Taxonomic Annotation Table)
-###### [KEGG, COG, METACYC, and SEED Tables](#### KEGG, COG, METACYC, and SEED Tables)
-###### [Comparative Analysis](#### Comparative Analysis)
+###### [Visualization of Results](#visualization-of-results-1)
+###### [Functional and Taxonomic Annotation Table](#functional-and-taxonomic-annotation-table-1)
+###### [KEGG, COG, METACYC, and SEED Tables](#kegg-cog-metacyc-and-seed-tables-1)
+###### [Comparative Analysis](#comparative-analysis-1)
 ![Initial Startup (with a less messy desktop)](http://i.imgur.com/Wt3NFMz.png?1)
 
 On your first time using the application, you will be prompted to provide the paths to the binaries of Python, Perl, and Pathway Tools. On most unix-based systems, the locations of these executables can be discovered by typing `which python`, and `which perl` into your terminal. The results of these commands can be pasted directly into the relevant fields. 
@@ -208,8 +208,8 @@ This essentially enables the user to delve as deep as they wish into the informa
 These features described concludes a basic description of some of the abilities of this pipeline. Many features, such as a MEGAN-like tree viewer are currently still being ironed out and tested, and may make their way into future releases.
 
 ## Examples
-###### [Sample Input/Output](#### Sample Input/Output)
-###### [Tutorials and Use Cases](#### Tutorials and Use Cases)
+###### [Sample Input/Output](#sample-inputoutput)
+###### [Tutorials and Use Cases](#tutorials-and-use-cases-1)
 
 #### Sample Input/Output
 You may find sample input and output files at [here](https://www.dropbox.com/home/Public/MetaPathways2/demo) .
