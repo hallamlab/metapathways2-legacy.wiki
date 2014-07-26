@@ -249,7 +249,7 @@ Here we will be putting some MetaPathways v2.0 cases and tutorials. These will f
 ##### Downstream Analysis
 ##### MetaPathways GUI example
 
-In this example we will walk a MacOSX user from the setup of MetaPathways to a single full pass of the pipeline.
+In this example we will walk a MacOSX user from the setup of MetaPathways to a single full pass of the pipeline. We shall be using a Regression Test, the input files which can be found [here](https://github.com/kishori82/metapathways2/tree/master/regtests).
 
 ![MP_SETUP](http://i.imgur.com/szfDVvL.png)
 
