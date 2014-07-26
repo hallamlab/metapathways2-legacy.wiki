@@ -251,10 +251,8 @@ Here we will be putting some MetaPathways v2.0 cases and tutorials. These will f
 
 In this example we will walk a MacOSX user from the setup of MetaPathways to a single full pass of the pipeline. We shall be using a Regression Test, the input files for which can be found [here](https://github.com/kishori82/metapathways2/tree/master/regtests).
 
-
 1. Setting up MetaPathways
 Given a completely fresh install of MetaPathways, MetaPathways will prompt user to provide any resources MetaPathways lacks for a complete run.
-
 ![MP_SETUP](http://i.imgur.com/szfDVvL.png)
 
 2. MetaPathways Parameter Selection
