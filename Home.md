@@ -45,8 +45,9 @@ The Python code folder contains all the libraries and reference resources for th
 All versions require [Python 2.7](https://www.python.org/download/releases/2.7/), and the latest version of [Pathway Tools](http://biocyc.org/download.shtml) to be installed on the system in order for MetaPathways to function as intended.
 To begin configuration, click on the `MetaPathways.app` application file. The GUI should launch and show a few warning messages about the configuration not being setup. Here you will have to provide the locations of a few resources on your system in order for MetaPathways to function properly:
 * Python (>v2.5) (e.g., `/usr/bin/python`)
-* Location of the MetaPathways Python code (e.g., `/Users/[myusername]/MetaPathways_Python`)
-* Location of the BLAST/LAST database directory (e.g., `/Users/[myusername]/sequenceDB`) which should be setup in [this](#reference-databases-1) format.
+* MetaPathways Python code location (e.g., `/Users/[myusername]/MetaPathways_Python`)
+* (B)LAST database directory location (e.g., `/Users/[myusername]/sequenceDB`)
+which should be setup in [this](#reference-databases-1) format.
 * Pathway Tools Executable (e.g., `/Users/[myusername]/pathway-tools/pathway-tools`)
 
 #####  *For Mac OS/X*
