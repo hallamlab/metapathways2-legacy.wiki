@@ -4,7 +4,7 @@
 ## Table of Contents
 ###### [Overview](#overview-1)
 ###### [Setup, Installation, and Maintenance](#setup-installation-and-maintenance-1)
-###### [Running MetaPathways](#running-metapathways)
+###### [Running MetaPathways](#running-metapathways-1)
 ###### [Examples](#examples-1)
 ###### [Known Issues and Support](#known-issues-and-support-1)
 ###### [References](#references-1)
