@@ -12,9 +12,7 @@
 
 ## Overview
 
-> MetaPathways introduction (Historical basis)
-> MetaPathways rationale (purpose)
-> MetaPathways technical details ....?
+[MetaPathways Technical Overview](#metapathways-technical-overview)
 
 **MetaPathways v2.0** is a genomic analysis pipeline for the annotation and analysis for environmental sequence information. Version 2.0 has a number of improvements over our previous pipeline, including:
 * a **graphical user interface (GUI)** for easier setup and process monitoring
@@ -28,6 +26,12 @@ Technical details of the master-worker algorithm and Knowledge Engine data struc
 ![MP_image](http://i.imgur.com/V3t51jn.jpg)
 
 #### MetaPathways Technical Overview
+
+[QC and ORF Prediction](#qc-and-orf-prediction
+[Functional and Taxonomic Annotation](#functional-and-taxonomic-annotation)
+[Analysis](#analysis)
+[ePGDB Creation](#epgdb-creation)
+[Export Pathways](#export-pathways)
 
 ##### *QC and ORF Prediction* 
 ##### *Functional and Taxonomic Annotation* 
