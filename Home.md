@@ -39,7 +39,7 @@ MetaPathways v2.0 is distributed in two fairly independent parts which can be ob
 
 1. **Python Code** - the latest release can be found on the version pages used to perform the pipeline stages.
 2. **Graphical User Interface (GUI)** - used to configure and drive pipeline runs, and visualize results.
-The Python code folder contains all the libraries and reference resources for the pipeline for function properties, and can be installed in any directory. In this guide we will default to the user's home directory (~) on Linux and Mac OSX systems. Reference protein or RNA databases **are not** included in this download due to their ever growing size, but advice and details for obtaining databases for MetaPathways can be found at [this guide](). The GUI binaries for Mac OSX and Linux-based distributions can be found here and here.
+The Python code folder contains all the libraries and reference resources for the pipeline for function properties, and can be installed in any directory. In this guide we will default to the user's home directory (~) on Linux and Mac OSX systems. Reference protein or RNA databases **are not** included in this download due to their ever growing size, but advice and details for obtaining databases for MetaPathways can be found at [this guide](). The GUI installation guides for Mac OSX, Linux-based and Windows-based distributions can be found [here](#for-mac-osx), [here](#for-linux-based-systems) and [here](#for-windows-based-systems) respectively.
 
 #### Configuration
 All versions require [Python 2.7](https://www.python.org/download/releases/2.7/), and the latest version of [Pathway Tools](http://biocyc.org/download.shtml) to be installed on the system in order for the pipeline to function as intended.
