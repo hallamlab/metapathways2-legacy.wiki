@@ -27,6 +27,13 @@ Technical details of the master-worker algorithm and Knowledge Engine data struc
 
 ![MP_image](http://i.imgur.com/V3t51jn.jpg)
 
+#### MetaPathways Technical Overview
+
+##### *QC and ORF Prediction* 
+##### *Functional and Taxonomic Annotation* 
+##### *Analysis* 
+##### *ePGDB* 
+##### *Export Pathways* 
 
 ## Setup, Installation, and Maintenance
 ###### [Installing Files](#installing-files-1)
