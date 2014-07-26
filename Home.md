@@ -51,14 +51,14 @@ which should be setup in [this](#reference-databases-1) format.
 * Pathway Tools Executable (e.g., `/Users/[myusername]/pathway-tools/pathway-tools`)
 
 #####  *For Mac OS/X*
-1. [Click here for an archive](https://dl.dropboxusercontent.com/u/165423087/MetaPathways2/mac/mac.zip).
+1. Download the Python codebase found [here](https://dl.dropboxusercontent.com/u/165423087/MetaPathways2/mac/mac.zip).
 2. Mount the MetaPathways2.dmg file and drag and drop the MetaPathways2 app to your Applications to install it. 
 3. Move the contents of the extracted archive, which contains the Python codebase, to a location of your choice (eg ~/MetaPathways2)
 4. Launch the MetaPathways2 application through finder to begin. 
    - [MetaPathways2.dmg]() (Mac OSX)
 
 ##### *For Linux-based systems*
-1. [Click here for an archive.](https://dl.dropboxusercontent.com/u/165423087/MetaPathways2/linux/linux_v1.1.tar)
+1. Download the Python codebase found [here](https://dl.dropboxusercontent.com/u/165423087/MetaPathways2/linux/linux_v1.1.tar)
 2. Uncompress to a location of choice.
 3. If you have run MetaPathways2 before on the system, and are upgrading, you must run execute the bash script with the parameter of purge, like './MetaPathways2.sh purge' to force settings to be cleared and reset.
 3. Otherwise, run `./MetaPathways2.sh` to begin. The libraries required for MetaPathways2 will not load if you attempt to launch via the executable 'MetaPathways2' directly. The bash script is required.
@@ -66,7 +66,7 @@ which should be setup in [this](#reference-databases-1) format.
 ##### *For Windows-based systems* 
 *NOTE* : There is a bug on the Windows version of the executable which does not allow the GUI start runs with the pipeline. However, results can still be visualized using the GUI. Therefore, the pipeline must be run through the command line, and results can be subsequently viewed with the GUI. See section below [Running the Pipeline By Hand](#wiki-running-the-pipeline-by-hand), and '[Visualization of Results](#wiki-visualization-of-results)'.
 
-1. [Click here for an archive.](https://dl.dropboxusercontent.com/u/165423087/MetaPathways2/win/win_v2.rar)
+1. Download the Python codebase found [here](https://dl.dropboxusercontent.com/u/165423087/MetaPathways2/win/win_v2.rar)
 2. Unzip to a folder of your choosing and execute `MetaPathways2.exe` to begin using.
 
 #### Upgrading
