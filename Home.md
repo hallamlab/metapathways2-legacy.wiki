@@ -9,7 +9,7 @@
 ###### [Known Issues and Support](#known-issues-and-support-1)
 ###### [References](#references-1)
 
-## <a name="a-overview"></a>Overview
+## Overview
 **MetaPathways v2.0** is a genomic analysis pipeline for the annotation and analysis for environmental sequence information. Version 2.0 has a number of improvements over our previous pipeline, including:
 * a **graphical user interface (GUI)** for easier setup and process monitoring
 * interactive data **visualization and sub-setting** via a **custom Knowledge Engine data** structure
@@ -20,6 +20,8 @@ Technical details of the master-worker algorithm and Knowledge Engine data struc
 * [Hanson _et al._, _MetaPathways v2.0: A master-worker model for environmental Pathway/Genome Database construction on grids and clouds_, Proceedings of the 2014 IEEE Conference on Computational Intelligence in Bioinformatics and Computational Biology (CIBCB 2014), Honolulu, HI, USA, May 21-24, 2014.](http://ieeexplore.ieee.org/xpl/articleDetails.jsp?arnumber=6845516)
 
 ![MP_image](http://i.imgur.com/V3t51jn.jpg)
+
+
 ## Setup, Installation, and Maintenance
 ###### [Installing Files](#installing-files-1)
 ###### [Configuration](#configuration-1)
@@ -232,7 +234,6 @@ Stay Tuned! In the meantime you may want to check out the repository [mp_tutoria
 * Please file bug reports under the [issues](https://github.com/nielshanson/mp_tutorial/issues) section of the github page.
 
 ## References
-> references will begin here
 
 ML-TreeMap
 paper http://www.biomedcentral.com/1471-2164/11/461
