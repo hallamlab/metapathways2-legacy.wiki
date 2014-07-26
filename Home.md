@@ -3,7 +3,7 @@
 
 ## Table of Contents
 ###### [Overview](#a-overview)
-###### [Setup, Installation, and Maintenance](##Setup, Installation, and Maintenance)
+###### [Setup, Installation, and Maintenance](#setup-installation-and-maintenance-1)
 ###### [Running the Pipeline](##Running the Pipeline)
 ###### [Examples](##Examples)
 ###### [Known Issues and Support](##Known Issues and Support)
