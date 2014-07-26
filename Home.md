@@ -40,9 +40,9 @@ MetaPathways v2.0 is distributed in two fairly independent parts which can be ob
 1. **Python Code** - the latest release can be found on the version pages used to perform the pipeline stages.
 2. **Graphical User Interface (GUI)** - used to configure and drive pipeline runs, and visualize results.
 The Python code folder contains all the libraries and reference resources for the pipeline for function properties, and can be installed in any directory. In this guide we will default to the user's home directory (~) on Linux and Mac OSX systems. Reference protein or RNA databases **are not** included in this download due to their ever growing size, but advice and details for obtaining databases for MetaPathways can be found at [this guide](). The GUI binaries for Mac OSX and Linux-based distributions can be found here and here.
- [Mac OSX (64-bit)](), [Linux (64-bit)]()
+
 #### Configuration
-All versions require Python 2.7, a version of the Perl interpreter, and the latest version of Pathway Tools to be installed on the system in order for the pipeline to function as intended.
+All versions require [Python 2.7](https://www.python.org/download/releases/2.7/), and the latest version of [Pathway Tools](http://biocyc.org/download.shtml) to be installed on the system in order for the pipeline to function as intended.
 To begin configuration, click on the `MetaPathways.app` application file. The GUI should launch and show a few warning messages about the configuration not being setup. Here you will have to provide the locations of a few resources on your system in order for MetaPathways to function properly:
 * Python (>v2.5) (e.g., `/usr/bin/python`)
 * Perl (v5) (e.g., `/usr/bin/perl`)
