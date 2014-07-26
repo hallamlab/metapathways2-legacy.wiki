@@ -39,16 +39,8 @@ MetaPathways v2.0 is distributed in two fairly independent parts which can be ob
 
 1. **Python Code** - the latest release can be found on the version pages used to perform the pipeline stages.
 2. **Graphical User Interface (GUI)** - used to configure and drive pipeline runs, and visualize results.
-The Python code folder contains all the libraries and reference resources for the pipeline for function properties, and can be install in any directory. In this guide we will default to the user's home directory (~) on typical systems. Reference protein or RNA databases **are not** included in this download due to their *ever growing size*, but advice and details on obtaining databases for this pipeline can be found at [this guide]().
-The GUI Code on most OSX distributions can be installed by simply double-clicking on the `MetaPathways.dmg` file and dragging the `MetaPathways.app` application file to the `Applications` directory. 
-TODO Unix instructions 
-
-MetaPathways v2.0 is distributed as two parts:
-1. the [underlying python pipeline code]()
-2. the Graphical User Interface (GUI) binaries: [Mac OSX (64-bit)](), [Linux (64-bit)]()
-
-Here the installation process and dependencies are outlined. Below, usage notes and further installation steps universal to all operating systems are described. Note that MetaPathways2 is comprised of two components - a graphical user interface in C++, and separate Python code. In many ways, the MetaPathways2 application is a driver for the underlying Python libraries which compose the pipeline.
-
+The Python code folder contains all the libraries and reference resources for the pipeline for function properties, and can be installed in any directory. In this guide we will default to the user's home directory (~) on Linux and Mac OSX systems. Reference protein or RNA databases **are not** included in this download due to their ever growing size, but advice and details for obtaining databases for MetaPathways can be found at [this guide](). The GUI binaries for Mac OSX and Linux-based distributions can be found here and here.
+ [Mac OSX (64-bit)](), [Linux (64-bit)]()
 #### Configuration
 All versions require Python 2.7, a version of the Perl interpreter, and the latest version of Pathway Tools to be installed on the system in order for the pipeline to function as intended.
 To begin configuration, click on the `MetaPathways.app` application file. The GUI should launch and show a few warning messages about the configuration not being setup. Here you will have to provide the locations of a few resources on your system in order for MetaPathways to function properly:
