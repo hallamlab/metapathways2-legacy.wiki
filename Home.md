@@ -16,6 +16,7 @@
 
 ## Overview
 
+###### Fig1
 [MetaPathways Technical Overview](#metapathways-technical-overview)
 
 **MetaPathways v2.0** is a genomic analysis pipeline for the annotation and analysis for environmental sequence information. Version 2.0 has a number of improvements over our previous pipeline, including:
@@ -104,7 +105,7 @@ If you have previously ran MetaPathways2 on your system, you must purge your set
 MetaPathways primarily uses COG, KEGG, MetaCyc and RefSeq databases, which can be found [here](http://www.ncbi.nlm.nih.gov/COG/), [here](http://www.genome.jp/kegg/pathway.html), [here](http://www.metacyc.org/) and [here](http://www.ncbi.nlm.nih.gov/refseq/) respectively. MetaPathways provides full support to these four databases for metagenomic analysis as well as table creation. MetaPathways also uses the LSU and SSU databases for GREENGENES, the Silva database for ARB and CAZY database. These databases can be found [here](http://greengenes.lbl.gov/cgi-bin/nph-index.cgi), [here](http://www.arb-silva.de/) and [here](http://www.cazy.org/) respectively.
 
 There is a folder named 'blastDB' within the top level of the Python codebase. It should be set up with the following example structure :
-
+###### Fig1
 ![Imgur](http://i.imgur.com/o31yQ4R.png)
 
 To use a database for ORF Annotation, it must be placed within the `functional` folder. If it is unformatted, MetaPathways2 will automatically format the database and place the formatted database files into the `functional/formatted` folder. (So, if you have already formatted database files, you simply have to place the formatted files into the `functional/formatted` folder, and ensure that the original database file sits within the `functional` folder for MetaPathways2 to pick it up and begin using it immediately without formatting it again).
@@ -132,7 +133,7 @@ The MetaPathways GUI is a Python based application written using the QT framewor
 ###### [Stages](#stages-1)
 ###### [Run](#run-1)
 ###### [Results](#results-1)
-
+###### Fig1
 #### Setup
 
 ![SETUP](http://i.imgur.com/UUIm5Xj.png)
@@ -144,7 +145,7 @@ The MetaPathways GUI is a Python based application written using the QT framewor
 5. This path is to the Pathway Tools executable which is generally ~/pathway-tools/pathway-tools
 
 #### Parameters
-
+###### Fig1
 ![PARAMETERS](http://i.imgur.com/jTPR1iW.png)
 1. Based on the Minimum Length value, MetaPathways will filter the sequences in the files chosen in [Stages](#stages-1) based on a length. All sequences below the Minimum Length value will not be used in subsequent MetaPathways computation.
 2. If Delete Replicates is selected to be "yes", then MetaPathways will delete duplicate sequences on a per sample pool basis. In other words MetaPathways will stitch together all the input files then delete duplicates found in the total pool.
@@ -162,7 +163,7 @@ The MetaPathways GUI is a Python based application written using the QT framewor
 14. ???
 15. ???
 16. ???
-
+###### Fig1
 #### Stages
 
 ![STAGES](http://i.imgur.com/mK2BdIX.png)
@@ -179,7 +180,7 @@ The MetaPathways GUI is a Python based application written using the QT framewor
 7. Due to the complexity of the BLAST algorithm, BLAST can become an enormous bottleneck in computational calculations. To remedy this, MetaPathways offers the ability to configure grid computing resources to speed up BLAST homology searches. A tutorial on how MetaPathways offers this feature can be found [here](#setting-up-multiple-grids-1).
 
 #### Run
-
+###### Fig1
 ![RUN](http://i.imgur.com/x9b3ytc.png)
 
 1. MetaPathways will report the total percentage of the run's completion as a bar.
@@ -193,6 +194,8 @@ The MetaPathways GUI is a Python based application written using the QT framewor
 9. ??? Not sure how this one works
 
 #### Results
+###### Fig1
+![RESULTS](http://i.imgur.com/lVeIbgJ.png)
 
 1. ???
 2. ???
@@ -200,8 +203,6 @@ The MetaPathways GUI is a Python based application written using the QT framewor
 4. ???
 5. ???
 6. ???
-
-![RESULTS](http://i.imgur.com/lVeIbgJ.png)
 
 ## Running MetaPathways With a Shell
 MetaPathways does not explicitly require the GUI to run the underlying code. You may run the pipeline directly by configuring your template_config.txt and template_param.txt files with desired parameters, and then issue the following commands at the folder where MetaPathways.py sits : 
