@@ -144,14 +144,14 @@ The MetaPathways GUI is a Python based application written using the QT framewor
 2. If Delete Replicates is selected to be "yes", then MetaPathways will delete duplicate sequences on a per sample pool basis. In other words MetaPathways will stitch together all the input files then delete duplicates found in the total pool.
 3. ORF Prediction in MetaPathways can be done for both eukaryotic and prokaryotic organisms with [GeneMark](http://exon.gatech.edu/GeneMark/) and [Prodigal](http://prodigal.ornl.gov/) executables respectively.
 4. MetaPathways will filter sequences for ORF prediction based on a specified Minimum Length. Sequences below this threshold will not be used for Prodigal/GeneMark ORF predictions.
-5. Depending on the databases provided in Setup part 4, MetaPathways will conduct a sequence homology search used the algorithm chosen in Section 6. This step may be computationally intensive so it is suggested that if grid resources are available, they are used to speed up the homology search as discussed in Stages Section 7
+5. Of the databases provided in Setup part 4, MetaPathways can conduct a sequence homology search using the algorithm chosen in Section 6. For ORF Annotation BLAST and LAST can use databases from both functional and taxonomic sections of the database directory. This step may be computationally intensive so it is suggested that if grid resources are available, they are used to speed up the homology search as discussed in Stages Section 7
 6. BLAST or LAST can be chosen as the executable for sequence homology search. Subsequent sections (7,8,9,10,11) refer to the parameters fed to the BLAST or LAST executables.
 7. Depending on the Maximum Hits parameters BLAST or LAST will return the top specified number of sequences.
 8. The [BitScoreRatio]() (BSR) is a normalized score for sequence homology comparison. 
-9. ???
+9. Depending on the Minimum Length value, BLAST or LAST will filter the hypothetical ORFs from Prodigal output. All ORFs below the specific value will not be used for the sequence homology search. 
 10. ???
 11. ???
-12. ??? Where do these come from ??? The subsequent sections (13,14,15) deal with rRNA Annotation Parameters.
+12. BLAST or LAST can also do rRNA sequence homology searches. Databases which are filed under the taxonomic section of the database directory for MetaPathways will be available for this task. 
 13. ???
 14. ???
 15. ???
