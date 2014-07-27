@@ -148,7 +148,9 @@ The MetaPathways GUI is a Python based application written using the QT framewor
 1. This path corresponds to the directory which holds the inputs for the a MetaPathways run. Only the root directory is required, therefore the path should generally look like this ~/filesDirectory
 2. The output directory path should be here. The directory must be pre-existing for MetaPathways to generate outputs. The form of the path is generally ~/output
 3. Using this button it is possible to narrow the number of inputs based on file extensions. MetaPathways accepts three general file extensions: (I) fasta, (II) gbk-annotated and (III) gbk-unannotated. 
-..1.
+..* helloworld
+..* goodbye world
+..* kitten
 4.
 5.
 6.
