@@ -2,7 +2,7 @@
 
 ![MetaPathways Logo](http://i.imgur.com/VnHb4Vy.jpg)
 
-**The following wiki is also available as a pdf from [here]().**
+**The following wiki is also available as a pdf [here]().**
 
 ## Table of Contents
 ###### [Overview](#overview-1)
@@ -146,8 +146,10 @@ An example of installation, startup and usage of MetaPathways using the GUI can 
 5. This path is to the Pathway Tools executable which is generally ~/pathway-tools/pathway-tools
 
 #### Parameters
+
 ###### Fig1
 ![PARAMETERS](http://i.imgur.com/jTPR1iW.png)
+
 1. Based on the Minimum Length value, MetaPathways will filter the sequences in the files chosen in [Stages](#stages-1) based on a length. All sequences below the Minimum Length value will not be used in subsequent MetaPathways computation.
 2. If Delete Replicates is selected to be "yes", then MetaPathways will delete duplicate sequences on a per sample pool basis. In other words MetaPathways will stitch together all the input files then delete duplicates found in the total pool.
 3. ORF Prediction in MetaPathways can be done for both eukaryotic and prokaryotic organisms with [GeneMark](http://exon.gatech.edu/GeneMark/) and [Prodigal](http://prodigal.ornl.gov/) executables respectively.
@@ -164,9 +166,10 @@ An example of installation, startup and usage of MetaPathways using the GUI can 
 14. ???
 15. ???
 16. ???
-###### Fig1
+
 #### Stages
 
+###### Fig1
 ![STAGES](http://i.imgur.com/mK2BdIX.png)
 
 1. This path corresponds to the directory which holds the inputs for the a MetaPathways run. Only the root directory is required, therefore the path should generally look like this ~/filesDirectory
@@ -181,6 +184,7 @@ An example of installation, startup and usage of MetaPathways using the GUI can 
 7. Due to the complexity of the BLAST algorithm, BLAST can become an enormous bottleneck in computational calculations. To remedy this, MetaPathways offers the ability to configure grid computing resources to speed up BLAST homology searches. A tutorial on how MetaPathways offers this feature can be found [here](#setting-up-multiple-grids-1).
 
 #### Run
+
 ###### Fig1
 ![RUN](http://i.imgur.com/x9b3ytc.png)
 
