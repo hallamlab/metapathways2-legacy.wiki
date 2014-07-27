@@ -126,7 +126,8 @@ $ which python
 
 ## Running MetaPathways with a GUI
 
-The MetaPathways GUI is a Python based application written using the QT framework. It consists of 5 tabs from which to navigate MetaPathways.
+The MetaPathways GUI is a Python based application written using the QT framework. It consists of 5 tabs from which to navigate MetaPathways. The 5 tabs, their options and effects are discussed below.
+An example of installation, startup and usage of MetaPathways using the GUI can be found [here](#metapathways-gui-example).
 
 ###### [Setup](#setup-1)
 ###### [Parameters](#parameters-1)
@@ -205,14 +206,12 @@ The MetaPathways GUI is a Python based application written using the QT framewor
 6. ???
 
 ## Running MetaPathways With a Shell
+A tutorial on how to take advantage of MetaPathway's features via the command line is available [here]().
 MetaPathways does not explicitly require the GUI to run the underlying code. You may run the pipeline directly by configuring your template_config.txt and template_param.txt files with desired parameters, and then issue the following commands at the folder where MetaPathways.py sits : 
 
 `python MetaPathways.py -c template_config.txt -p template_param.txt -i /path/to/input/folder -o /path/to/output/folder -v -r overlay/overwrite`
 
 Veterans of MetaPathways may be familiar with this format, as it hasn't changed at all. If this all seems rather abstract, please visit [this document](https://github.com/hallamlab/MetaPathways/wiki/MetaPathways-v1.0-Installation#wiki-5-configuring-the-template_configtxt).
-
-
-An example of installation, startup and usage of MetaPathways using this GUI can be found [here](#metapathways-gui-example).
 
 ## Examples Tutorials and Walkthroughs
 ###### [Sample Input/Output](#sample-inputoutput)
@@ -229,14 +228,15 @@ Here we will be putting some MetaPathways v2.0 cases and tutorials. These will f
 ###### [Using The Knowledge Engine DataStructure for Annotation of Queries](#using-the-knowledge-engine-data-structure-for-annotation-query)
 ###### [Data Export](#data-export)
 ###### [Downstream Analysis](#downstream-analysis)
-###### [MetaPathways GUI Walktrhough](#metapathways-gui-example)
-
+###### [MetaPathways GUI Walkthrough](#metapathways-gui-example)
+###### [MetaPathways Command Line Example](#metaPathways-command-line-example)
 ##### Obtaining different protein sequence databases
 ##### Setting up multiple grids
 ##### Using the Knowledge Engine data structure for annotation query
 ##### Data Export
 ##### Downstream Analysis
 ##### MetaPathways GUI example
+##### MetaPathways Command Line example
 
 In this example we will walk a MacOSX user from the setup of MetaPathways to a single full pass of the pipeline. We shall be using a Regression Test, the input files for which can be found [here](https://github.com/kishori82/metapathways2/tree/master/regtests).
 
@@ -258,8 +258,6 @@ When selecting the stages, there are three options available: Run, Skip and Redo
 5. Running MetaPathways 
 
 ![RunSpecifications](http://i.imgur.com/3kCQDAh.png)
-
-
 
 Stay Tuned! In the meantime you may want to check out the repository [mp_tutorial](https://github.com/nielshanson/mp_tutorial/wiki), which contains lots of great information, tutorials, analysis scripts for downstream analysis, and information about environmental sequencing in general.
 
