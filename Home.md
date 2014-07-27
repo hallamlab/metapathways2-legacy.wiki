@@ -229,7 +229,7 @@ Here we will be putting some MetaPathways v2.0 cases and tutorials. These will f
 ###### [Data Export](#data-export)
 ###### [Downstream Analysis](#downstream-analysis)
 ###### [MetaPathways GUI Walkthrough](#metapathways-gui-example)
-###### [MetaPathways Command Line Example](#metaPathways-command-line-example)
+###### [MetaPathways Command Line Example](#metaPathways-command-line-example-1)
 ##### Obtaining different protein sequence databases
 ##### Setting up multiple grids
 ##### Using the Knowledge Engine data structure for annotation query
