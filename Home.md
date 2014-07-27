@@ -141,21 +141,22 @@ The MetaPathways GUI is a Python based application written using the QT framewor
 
 ![PARAMETERS](http://i.imgur.com/jTPR1iW.png)
 1. Based on the Minimum Length value, MetaPathways will filter the sequences in the files chosen in [Stages](#stages-1) based on a length. All sequences below the Minimum Length value will not be used in subsequent MetaPathways computation.
-2. If Delete Replicates is selected to be "yes", ??? (Not sure how this one works, is it a per file basis or for all the files?)
+2. If Delete Replicates is selected to be "yes", then MetaPathways will delete duplicate sequences on a per sample pool basis. In other words MetaPathways will stitch together all the input files then delete duplicates found in the total pool.
 3. ORF Prediction in MetaPathways can be done for both eukaryotic and prokaryotic organisms with [GeneMark](http://exon.gatech.edu/GeneMark/) and [Prodigal](http://prodigal.ornl.gov/) executables respectively.
-4.
-5.
-6.
-7.
-8.
-9.
+4. MetaPathways will filter sequences for ORF prediction based on a specified Minimum Length. Sequences below this threshold will not be used for Prodigal/GeneMark ORF predictions.
+5. Depending on the databases provided in Setup part 4, MetaPathways will conduct a sequence homology search used the algorithm chosen in Section 6. This step may be computationally intensive so it is suggested that if grid resources are available, they are used to speed up the homology search as discussed in Stages Section 7
+6. BLAST or LAST can be chosen as the executable for sequence homology search. Subsequent sections (7,8,9,10,11) refer to the parameters fed to the BLAST or LAST executables.
+7. Depending on the Maximum Hits parameters BLAST or LAST will return the top specified number of sequences.
+8. The [BitScoreRatio]() (BSR) is a normalized score for sequence homology comparison. 
+9. 
 10.
 11.
-12.
+12. ??? Where do these come from ??? The subsequent sections (13,14,15) deal with rRNA Annotation Parameters.
 13.
 14.
 15.
 16.
+
 #### Stages
 
 ![STAGES](http://i.imgur.com/mK2BdIX.png)
@@ -175,7 +176,24 @@ The MetaPathways GUI is a Python based application written using the QT framewor
 
 ![RUN](http://i.imgur.com/x9b3ytc.png)
 
+1. MetaPathways will report the total percentage of the run's completion as a bar.
+2. ??? What does the overwrite do ???
+3. ??? We choose the specific file, from the select input stage? Can you choose multiple files???
+4. MetaPathways is built on a variety of executables and programming languages, therefore will have many interesting interactions "under the hood". Enable Verbose Run Log to see these outputs.
+5. ??? PROBABLY NOT REQUIRED
+6. ??? Not sure how this one works
+7. ??? Not sure how this one works
+8. MetaPathway stages are display here alongside their current statuses. Symbol explanations can be found below by hovering over the corresponding symbol to view it's tooltip.
+9. ??? Not sure how this one works
+
 #### Results
+
+1. ???
+2. ???
+3. ???
+4. ???
+5. ???
+6. ???
 
 ![RESULTS](http://i.imgur.com/lVeIbgJ.png)
 
@@ -267,3 +285,4 @@ Stay Tuned! In the meantime you may want to check out the repository [mp_tutoria
 
 GENEMARK
 PRODIGAL
+BLAST BITSCORE RATIO
