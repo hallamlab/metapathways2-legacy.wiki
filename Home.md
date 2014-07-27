@@ -129,7 +129,7 @@ The MetaPathways GUI is a Python based application written using the QT framewor
 
 #### Setup
 
-![SETUP](http://i.imgur.com/HbimKHC.png)
+![SETUP](http://i.imgur.com/UUIm5Xj.png)
 
 #### Parameters
 
