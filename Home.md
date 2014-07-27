@@ -148,14 +148,14 @@ The MetaPathways GUI is a Python based application written using the QT framewor
 6. BLAST or LAST can be chosen as the executable for sequence homology search. Subsequent sections (7,8,9,10,11) refer to the parameters fed to the BLAST or LAST executables.
 7. Depending on the Maximum Hits parameters BLAST or LAST will return the top specified number of sequences.
 8. The [BitScoreRatio]() (BSR) is a normalized score for sequence homology comparison. 
-9. 
-10.
-11.
+9. ???
+10. ???
+11. ???
 12. ??? Where do these come from ??? The subsequent sections (13,14,15) deal with rRNA Annotation Parameters.
-13.
-14.
-15.
-16.
+13. ???
+14. ???
+15. ???
+16. ???
 
 #### Stages
 
