@@ -116,12 +116,17 @@ $ which python
 
 ## Running MetaPathways with a GUI
 
-###### [Setup]
-###### [Parameters]
-###### [Stages]
-###### [Run]
-###### [Results]
-###### [Running MetaPathways By Hand]
+The MetaPathways GUI is a Python based application written using the QT framework. It consists of 5 tabs from which to navigate MetaPathways.
+
+###### [Setup](#setup-1)
+###### [Parameters](#parameters-1)
+###### [Stages](#stages-1)
+###### [Run](#run-1)
+
+![RUN](http://i.imgur.com/DiSFyGf.png)
+
+###### [Results](#results-1)
+###### [Running MetaPathways By Hand](#running-metapathways-by-hand-1)
 
 #### Setup
 #### Parameters
