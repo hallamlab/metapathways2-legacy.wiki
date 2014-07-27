@@ -229,14 +229,22 @@ Here we will be putting some MetaPathways v2.0 cases and tutorials. These will f
 ###### [Data Export](#data-export)
 ###### [Downstream Analysis](#downstream-analysis)
 ###### [MetaPathways GUI Walkthrough](#metapathways-gui-example)
-###### [MetaPathways Command Line Example](#metaPathways-command-line-example-1)
+###### [MetaPathways Command Line Example](#metapathways-command-line-example-1)
 ##### Obtaining different protein sequence databases
+BLAST and LAST sequence homology searches require curated taxonomic or functional reference databases to conduct ORF Annotation or rRNA Annotation. 
+
+RefSeq
+COG
+MetaCyc
+KEGG
+Silva
+GreenGenes
+
 ##### Setting up multiple grids
 ##### Using the Knowledge Engine data structure for annotation query
 ##### Data Export
 ##### Downstream Analysis
 ##### MetaPathways GUI example
-##### MetaPathways Command Line example
 
 In this example we will walk a MacOSX user from the setup of MetaPathways to a single full pass of the pipeline. We shall be using a Regression Test, the input files for which can be found [here](https://github.com/kishori82/metapathways2/tree/master/regtests).
 
@@ -260,6 +268,10 @@ When selecting the stages, there are three options available: Run, Skip and Redo
 ![RunSpecifications](http://i.imgur.com/3kCQDAh.png)
 
 Stay Tuned! In the meantime you may want to check out the repository [mp_tutorial](https://github.com/nielshanson/mp_tutorial/wiki), which contains lots of great information, tutorials, analysis scripts for downstream analysis, and information about environmental sequencing in general.
+
+##### MetaPathways Command Line example
+
+> ???
 
 ## Known Issues and Support
 * If there are spaces in paths, the GUI and Python code may break. For now, please ensure there are no spaces in your paths.
