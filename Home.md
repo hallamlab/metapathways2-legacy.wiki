@@ -6,7 +6,7 @@
 ###### [Overview](#overview-1)
 ###### [Setup, Installation, and Maintenance](#setup-installation-and-maintenance-1)
 ###### [Running MetaPathways via the GUI](#running-metapathways-1)
-###### [Running MetaPathways via A Shell](#running-metapathways-1)
+###### [Running MetaPathways via a Shell](#running-metapathways-1)
 ###### [Examples](#examples-1)
 ###### [Known Issues and Support](#known-issues-and-support-1)
 ###### [Releases](#releases-1)
