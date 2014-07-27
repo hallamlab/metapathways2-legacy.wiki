@@ -162,6 +162,13 @@ An example of installation, startup and usage of MetaPathways using this GUI can
 #### Sample Input/Output
 You may find sample input and output files at [here](https://www.dropbox.com/home/Public/MetaPathways2/demo).
 
+###### [Obtaining Different Protein Sequence Databases](#obtaining-different-protein-sequence-databases)
+###### [Setting Up Multiple Grids](#setting-up-multiple-grids)
+###### [Using The Knowledge Engine DataSstructure for Annotation of Queries](#using-the-knowledge-engine-data-structure-for-annotation-query)
+###### [Data Export](#data-export)
+###### [Downstream Analysis](#downstream-analysis)
+###### [MetaPathways GUI Walktrhough](#metapathways-gui-example)
+
 #### Tutorials and Use Cases
 Here we will be putting some MetaPathways v2.0 cases and tutorials. These will focus on:
 ##### Obtaining different protein sequence databases
