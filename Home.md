@@ -2,7 +2,7 @@
 
 ![MetaPathways Logo](http://i.imgur.com/VnHb4Vy.jpg)
 
-**The following wiki is also available as a pdf [here]().**
+**The following wiki is also available as a pdf [here](https://github.com/dongjaek/MetaPathwaysWiki/blob/master/pdf-test.pdf).**
 
 ## Table of Contents
 ###### [Overview](#overview-1)
