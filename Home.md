@@ -145,7 +145,7 @@ The MetaPathways GUI is a Python based application written using the QT framewor
 
 ![RESULTS]
 
-## Running MetaPathways via A Shell
+## Running MetaPathways With a Shell
 MetaPathways does not explicitly require the GUI to run the underlying code. You may run the pipeline directly by configuring your template_config.txt and template_param.txt files with desired parameters, and then issue the following commands at the folder where MetaPathways.py sits : 
 
 `python MetaPathways.py -c template_config.txt -p template_param.txt -i /path/to/input/folder -o /path/to/output/folder -v -r overlay/overwrite`
