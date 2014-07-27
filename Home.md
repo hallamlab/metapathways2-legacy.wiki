@@ -7,7 +7,7 @@
 ###### [Setup, Installation, and Maintenance](#setup-installation-and-maintenance-1)
 ###### [Running MetaPathways with the GUI](#running-metapathways-with-a-gui)
 ###### [Running MetaPathways with a Shell](#running-metapathways-with-a-shell-1)
-###### [Examples](#examples-1)
+###### [Examples Tutorials and Walkthroughs](#examples-1)
 ###### [Known Issues and Support](#known-issues-and-support-1)
 ###### [Releases](#releases-1)
 ###### [References](#references-1)
@@ -155,7 +155,7 @@ Veterans of MetaPathways may be familiar with this format, as it hasn't changed 
 
 An example of installation, startup and usage of MetaPathways using this GUI can be found [here](#metapathways-gui-example).
 
-## Examples
+## Examples Tutorials and Walkthroughs
 ###### [Sample Input/Output](#sample-inputoutput)
 ###### [Tutorials, Use Cases and Demonstrations](#tutorials-and-use-cases-1)
 
