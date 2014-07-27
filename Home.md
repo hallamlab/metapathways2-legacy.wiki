@@ -1,7 +1,8 @@
 # MetaPathways v2.0 Wiki
-**The following wiki is also available as a pdf from [here]().**
 
 ![MetaPathways Logo](http://i.imgur.com/VnHb4Vy.jpg)
+
+**The following wiki is also available as a pdf from [here]().**
 
 ## Table of Contents
 ###### [Overview](#overview-1)
@@ -35,7 +36,7 @@ Technical details of the master-worker algorithm and Knowledge Engine data struc
 ###### [ePGDB Creation](#epgdb-creation-1)
 ###### [Export Pathways](#export-pathways-1)
 
-
+###### fig1
 ![MP_image](http://i.imgur.com/V3t51jn.jpg)
 
 ##### *QC and ORF Prediction* 
