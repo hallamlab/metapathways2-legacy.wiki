@@ -140,21 +140,36 @@ The MetaPathways GUI is a Python based application written using the QT framewor
 #### Parameters
 
 ![PARAMETERS](http://i.imgur.com/jTPR1iW.png)
-
+1. Based on the Minimum Length value, MetaPathways will filter the sequences in the files chosen in [Stages](#stages-1) based on a length. All sequences below the Minimum Length value will not be used in subsequent MetaPathways computation.
+2. If Delete Replicates is selected to be "yes", ??? (Not sure how this one works, is it a per file basis or for all the files?)
+3. ORF Prediction in MetaPathways can be done for both eukaryotic and prokaryotic organisms with [GeneMark](http://exon.gatech.edu/GeneMark/) and [Prodigal](http://prodigal.ornl.gov/) executables respectively.
+4.
+5.
+6.
+7.
+8.
+9.
+10.
+11.
+12.
+13.
+14.
+15.
+16.
 #### Stages
 
 ![STAGES](http://i.imgur.com/mK2BdIX.png)
 
 1. This path corresponds to the directory which holds the inputs for the a MetaPathways run. Only the root directory is required, therefore the path should generally look like this ~/filesDirectory
 2. The output directory path should be here. The directory must be pre-existing for MetaPathways to generate outputs. The form of the path is generally ~/output
-3. Using this button it is possible to narrow the number of inputs based on file extensions. MetaPathways accepts three general file extensions: (I) fasta, (II) gbk-annotated and (III) gbk-unannotated. 
- * helloworld
- * goodbye world
- * kitten
-4.
-5.
-6.
-7.
+3. Using this button it is possible to narrow the number of inputs based on file extensions. MetaPathways accepts three general file extensions in a case insensitive format: fasta, gbk-annotated and gbk-unannotated. 
+ * fasta: fasta, fna, faa and fsa file extensions are all available under the fasta file extension in MetaPathways.
+ * gbk-annotated:
+ * gbk-unannotated:
+4. If Run is selected for a MetaPathways stage, MetaPathways will only compute the stage if the stage had not already been computed. Therefore if MetaPathways had already been given this stage to compute at an earlier time, then the same stage would not be computed again for optimization reasons.
+5. If Skip is selected for a MetaPathways stage, MetaPathways will not compute the stage.
+6. If Redo is selected for a MetaPathways stage, MetaPathways will compute the stage, regardless of any prior computational work that may have been done on behalf of a particular stage.
+7. Due to the complexity of the BLAST algorithm, BLAST can become an enormous bottleneck in computational calculations. To remedy this, MetaPathways offers the ability to configure grid computing resources to speed up BLAST homology searches. A tutorial on how MetaPathways offers this feature can be found [here](#setting-up-multiple-grids-1).
 
 #### Run
 
@@ -249,3 +264,6 @@ Stay Tuned! In the meantime you may want to check out the repository [mp_tutoria
 * Stark, M., Berger, S. a, Stamatakis, A., & von Mering, C. (2010). MLTreeMap--accurate Maximum Likelihood placement of environmental DNA sequences into taxonomic and functional reference phylogenies. BMC Genomics, 11, 461. 
 
 * D. Hyatt, G.-L. Chen, P. F. Locascio, M. L. Land, F. W. Larimer, and L. J. Hauser, “Prodigal: prokaryotic gene recognition and translation initiation site identification.” BMC Bioinformatics, vol. 11, p. 119, 2010.
+
+GENEMARK
+PRODIGAL
