@@ -131,6 +131,12 @@ The MetaPathways GUI is a Python based application written using the QT framewor
 
 ![SETUP](http://i.imgur.com/UUIm5Xj.png)
 
+1. MetaPathways wants to know where the Python executable is installed on the computer. For Linux and Mac OS X machines this is generally /usr/bin/python
+2. The path to the pgdb folder is required by MetaPathways. This path is found inside the Pathway Tools directory and is generally ~/ptools/ptools-local/pgdbs/user
+3. This field requires the root directory of the MetaPathways Python installation. This is generally ~/MetaPathways_Python
+4. This path corresponds to the databases required by MetaPathways for BLAST and LAST. The root directory of the database directory is required while the directories themselves should be formatted according to [this](#reference-databases-1). The path should generally take the form of ~/blastDB
+5. This path is to the Pathway Tools executable which is generally ~/pathway-tools/pathway-tools
+
 #### Parameters
 
 ![PARAMETERS](http://i.imgur.com/jTPR1iW.png)
