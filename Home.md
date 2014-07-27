@@ -5,8 +5,8 @@
 ## Table of Contents
 ###### [Overview](#overview-1)
 ###### [Setup, Installation, and Maintenance](#setup-installation-and-maintenance-1)
-###### [Running MetaPathways via the GUI](#running-metapathways-with-a-gui)
-###### [Running MetaPathways via a Shell](#running-metapathways-via-a-shell-1)
+###### [Running MetaPathways with the GUI](#running-metapathways-with-a-gui)
+###### [Running MetaPathways with a Shell](#running-metapathways-with-a-shell-1)
 ###### [Examples](#examples-1)
 ###### [Known Issues and Support](#known-issues-and-support-1)
 ###### [Releases](#releases-1)
@@ -124,7 +124,6 @@ The MetaPathways GUI is a Python based application written using the QT framewor
 ###### [Stages](#stages-1)
 ###### [Run](#run-1)
 ###### [Results](#results-1)
-###### [Running MetaPathways By Hand](#running-metapathways-by-hand-1)
 
 #### Setup
 
