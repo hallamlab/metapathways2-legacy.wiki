@@ -30,36 +30,30 @@ Technical details of the master-worker algorithm and Knowledge Engine data struc
 #### MetaPathways Technical Overview
 
 ###### [QC and ORF Prediction](#qc-and-orf-prediction-1)
+###### [Functional and Taxonomic Annotation](#functional-and-taxonomic-annotation-1)
+###### [Analysis](#analysis-1)
+###### [ePGDB Creation](#epgdb-creation-1)
+###### [Export Pathways](#export-pathways-1)
+
+
+![MP_image](http://i.imgur.com/V3t51jn.jpg)
+
+##### *QC and ORF Prediction* 
 MetaPathways is capable of conducting intelligent QC and ORF prediction using GeneMark and Prodigal for ORF prediction and carefully written and highly optimized scripts for quality control. 
 
-###### [Functional and Taxonomic Annotation](#functional-and-taxonomic-annotation-1)
+##### *Functional and Taxonomic Annotation* 
 Using BLAST and LAST, MetaPathways can be used to conduct sequence homology searches. Backed by Functional or Taxonomic databases built by ??? 
 
-###### [Analysis](#analysis-1)
+##### *Analysis* 
 LCA
 Ml-TreeMap
 tRNA Scan
 
-###### [ePGDB Creation](#epgdb-creation-1)
-
-Inspired by [Pathway Tools](http://www.ncbi.nlm.nih.gov/pubmed/12169551), MetaPathways is capable of generating an ePGDB (environmental Pathway/Genome Database) based on the conducted MetaPathways stages.
-
-###### [Export Pathways](#export-pathways-1)
-???
-
-![MP_image](http://i.imgur.com/V3t51jn.jpg)
-
+##### *ePGDB Creation* 
 The MetaPathways pipeline consists of five operational stages including (1) Quality control (QC) and open reading frame (ORF) prediction (2) ORF annotation, (3) Modular analysis (4) ePGDB construction, and (5) Pathway Export. Inputs and executables are depicted on the left with corresponding output directories and exported files on the right.
 
-##### *QC and ORF Prediction* 
-
-##### *Functional and Taxonomic Annotation* 
-
-##### *Analysis* 
-
-##### *ePGDB Creation* 
-
 ##### *Export Pathways* 
+???
 
 ## Setup, Installation, and Maintenance
 ###### [Installing Files](#installing-files-1)
