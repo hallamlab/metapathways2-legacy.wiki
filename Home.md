@@ -114,21 +114,26 @@ $ which python
 * You should create a folder to store your reference protein databases. In this tutorial we'll use `~/sequenceDB` See the section on Obtaining Reference Sequence Databases for more information.
 * The [Pathway Tools software](http://bioinformatics.ai.sri.com/ptools/) by default installs itself in `~/pathway-tools/`, and by default the executable to launch the program is `/Users/[myusername]/pathway-tools/pathway-tools`.
 
-## Running MetaPathways
+## Running MetaPathways with a GUI
 
-###### [Visualization of Results](#visualization-of-results-1)
-###### [Functional and Taxonomic Annotation Table](#functional-and-taxonomic-annotation-table-1)
-###### [KEGG, COG, METACYC, and SEED Tables](#kegg-cog-metacyc-and-seed-tables-1)
-###### [Comparative Analysis](#comparative-analysis-1)
+###### [Setup]
+###### [Parameters]
+###### [Stages]
+###### [Run]
+###### [Results]
+###### [Running MetaPathways By Hand]
 
+#### Setup
+#### Parameters
+#### Stages
+#### Run
+#### Results
 #### Running MetaPathways By Hand
 MetaPathways does not explicitly require the GUI to run the underlying code. You may run the pipeline directly by configuring your template_config.txt and template_param.txt files with desired parameters, and then issue the following commands at the folder where MetaPathways.py sits : 
 
 `python MetaPathways.py -c template_config.txt -p template_param.txt -i /path/to/input/folder -o /path/to/output/folder -v -r overlay/overwrite`
 
 Veterans of MetaPathways may be familiar with this format, as it hasn't changed at all. If this all seems rather abstract, please visit [this document](https://github.com/hallamlab/MetaPathways/wiki/MetaPathways-v1.0-Installation#wiki-5-configuring-the-template_configtxt).
-
-#### Running MetaPathways with a GUI
 
 
 An example of installation, startup and usage of MetaPathways using this GUI can be found [here](#metapathways-gui-example).
