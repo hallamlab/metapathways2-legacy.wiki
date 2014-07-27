@@ -30,10 +30,22 @@ Technical details of the master-worker algorithm and Knowledge Engine data struc
 #### MetaPathways Technical Overview
 
 ###### [QC and ORF Prediction](#qc-and-orf-prediction-1)
+MetaPathways is capable of conducting intelligent QC and ORF prediction using GeneMark and Prodigal for ORF prediction and carefully written and highly optimized scripts for quality control. 
+
 ###### [Functional and Taxonomic Annotation](#functional-and-taxonomic-annotation-1)
+Using BLAST and LAST, MetaPathways can be used to conduct sequence homology searches. Backed by Functional or Taxonomic databases built by ??? 
+
 ###### [Analysis](#analysis-1)
+LCA
+Ml-TreeMap
+tRNA Scan
+
 ###### [ePGDB Creation](#epgdb-creation-1)
+
+Inspired by [Pathway Tools](http://www.ncbi.nlm.nih.gov/pubmed/12169551), MetaPathways is capable of generating an ePGDB (environmental Pathway/Genome Database) based on the conducted MetaPathways stages.
+
 ###### [Export Pathways](#export-pathways-1)
+???
 
 ![MP_image](http://i.imgur.com/V3t51jn.jpg)
 
@@ -283,6 +295,8 @@ Stay Tuned! In the meantime you may want to check out the repository [mp_tutoria
 
 * D. Hyatt, G.-L. Chen, P. F. Locascio, M. L. Land, F. W. Larimer, and L. J. Hauser, “Prodigal: prokaryotic gene recognition and translation initiation site identification.” BMC Bioinformatics, vol. 11, p. 119, 2010.
 
+PathwayTools software
+http://www.ncbi.nlm.nih.gov/pubmed/12169551
 GENEMARK
 PRODIGAL
 BLAST BITSCORE RATIO
