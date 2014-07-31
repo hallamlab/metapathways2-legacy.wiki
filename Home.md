@@ -236,13 +236,18 @@ Here we will be putting some MetaPathways v2.0 cases and tutorials. These will f
 ###### [MetaPathways GUI Walkthrough](#metapathways-gui-example)
 ###### [MetaPathways Command Line Example](#metapathways-command-line-example-1)
 ##### Obtaining different protein sequence databases
-BLAST and LAST sequence homology searches require curated taxonomic or functional reference databases to conduct ORF Annotation or rRNA Annotation. 
+BLAST and LAST sequence homology searches require curated taxonomic or functional reference databases to conduct ORF Annotation or rRNA Annotation. In this tutorial we will help the user get started on obtaining the reference databases used in MetaPathways.
 
-RefSeq
-COG
-MetaCyc
-KEGG
+RefSeq is a curated non-redundant set of genes from cultivated species maintained by the NCBI. RefSeq is available for free from [http://www.ncbi.nlm.nih.gov/refseq/](http://www.ncbi.nlm.nih.gov/refseq/)
+
+The COG database is used for homology searches amongst orthologs and is available free from [http://www.ncbi.nlm.nih.gov/COG/](http://www.ncbi.nlm.nih.gov/COG/).
+ 
+MetaCyc is a collection of metabolic pathways, genes and proteins and is part of the BioCyc collection. MetaCyc can be obtained for free from [http://metacyc.org/](http://metacyc.org/).
+
+KEGG (Kyoto Encyclopedia of Genes and Genomes) is available through the KEGG api, but is otherwise not available in the database form (??? paywall ??? Cant find it)
+
 Silva
+
 GreenGenes
 
 ##### Setting up multiple grids
@@ -310,3 +315,6 @@ http://www.ncbi.nlm.nih.gov/pubmed/12169551
 GENEMARK
 PRODIGAL
 BLAST BITSCORE RATIO
+
+COG PAPERS
+REFSEQ PAPERS
