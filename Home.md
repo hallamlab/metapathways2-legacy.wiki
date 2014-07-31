@@ -41,7 +41,7 @@ Technical details of the master-worker algorithm and Knowledge Engine data struc
 ![MP_image](http://i.imgur.com/V3t51jn.jpg)
 
 ##### *QC and ORF Prediction* 
-MetaPathways is capable of conducting intelligent QC and ORF prediction using GeneMark and Prodigal for ORF prediction and carefully written and highly optimized scripts for quality control. 
+MetaPathways is capable of conducting intelligent QC and ORF prediction using GeneMark, Prodigal and carefully written and highly optimized scripts for quality control. 
 
 ##### *Functional and Taxonomic Annotation* 
 Using BLAST and LAST, MetaPathways can be used to conduct sequence homology searches. Backed by Functional or Taxonomic databases built by ??? 
@@ -246,9 +246,9 @@ MetaCyc is a collection of metabolic pathways, genes and proteins and is part of
 
 KEGG (Kyoto Encyclopedia of Genes and Genomes) is available through the KEGG api, but is otherwise not available in the database form (??? paywall ??? Cant find it)
 
-Silva
+GreenGenes is an RNA database for ARB and can be downloaded for free from [http://greengenes.lbl.gov/cgi-bin/nph-index.cgi](http://greengenes.lbl.gov/cgi-bin/nph-index.cgi).
 
-GreenGenes
+Silva is another RNA database for ARB which can be downloaded for free from [http://www.arb-silva.de/download/arb-files/](http://www.arb-silva.de/download/arb-files/).
 
 ##### Setting up multiple grids
 ##### Using the Knowledge Engine data structure for annotation query
