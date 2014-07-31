@@ -238,17 +238,19 @@ Here we will be putting some MetaPathways v2.0 cases and tutorials. These will f
 ##### Obtaining different protein sequence databases
 BLAST and LAST sequence homology searches require curated taxonomic or functional reference databases to conduct ORF Annotation or rRNA Annotation. In this tutorial we will help the user get started on obtaining the reference databases used in MetaPathways.
 
-RefSeq is a curated non-redundant set of genes from cultivated species maintained by the NCBI. RefSeq is available for free from [http://www.ncbi.nlm.nih.gov/refseq/](http://www.ncbi.nlm.nih.gov/refseq/)
+RefSeq is a curated non-redundant set of genes from cultivated species maintained by the NCBI. RefSeq is available for free from [ftp://ftp.ncbi.nlm.nih.gov/refseq/](ftp://ftp.ncbi.nlm.nih.gov/refseq). Further information can be found at [http://www.ncbi.nlm.nih.gov/refseq/](http://www.ncbi.nlm.nih.gov/refseq/).
 
-The COG database is used for homology searches amongst orthologs and is available free from [http://www.ncbi.nlm.nih.gov/COG/](http://www.ncbi.nlm.nih.gov/COG/).
+The COG database is used for homology searches amongst orthologs and is available free from [ftp://ftp.ncbi.nih.gov/pub/wolf/COGs/COG0303](ftp://ftp.ncbi.nih.gov/pub/wolf/COGs/COG0303). Further information can be found at [http://www.ncbi.nlm.nih.gov/COG/](http://www.ncbi.nlm.nih.gov/COG/).
  
 MetaCyc is a collection of metabolic pathways, genes and proteins and is part of the BioCyc collection. MetaCyc can be obtained for free from [http://metacyc.org/](http://metacyc.org/).
 
 KEGG (Kyoto Encyclopedia of Genes and Genomes) is available through the KEGG api, but is otherwise not available in the database form (??? paywall ??? Cant find it)
 
-GreenGenes is an RNA database for ARB and can be downloaded for free from [http://greengenes.lbl.gov/cgi-bin/nph-index.cgi](http://greengenes.lbl.gov/cgi-bin/nph-index.cgi).
+GreenGenes is an RNA database for ARB and can be downloaded for free from [http://greengenes.lbl.gov/Download/](http://greengenes.lbl.gov/Download/). Further information can be found at [http://greengenes.lbl.gov/cgi-bin/nph-index.cgi](http://greengenes.lbl.gov/cgi-bin/nph-index.cgi).
 
-Silva is another rRNA database for ARB which can be downloaded for free from [http://www.arb-silva.de/download/arb-files/](http://www.arb-silva.de/download/arb-files/). The LSU (large sub unit) rRNA database and the SSU (small sub unit) database can be downloaded from [here]() and [here]() respectively.
+Silva is another rRNA database for ARB which can be downloaded for free. The LSU (large sub unit) rRNA database and the SSU (small sub unit) database both be found from [http://www.arb-silva.de/download/arb-files/](http://www.arb-silva.de/download/arb-files/). Further information regarding the Silva database is found on [http://www.arb-silva.de/](http://www.arb-silva.de/).
+
+The SEED database, popularized in the MG-RAST online sequencing service, is available from [ftp://ftp.theseed.org/](ftp://ftp.theseed.org/). With information regarding the database found on their website [http://www.theseed.org/wiki/Main_Page](http://www.theseed.org/wiki/Main_Page).
 
 ##### Setting up multiple grids
 ##### Using the Knowledge Engine data structure for annotation query
