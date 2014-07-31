@@ -248,7 +248,7 @@ KEGG (Kyoto Encyclopedia of Genes and Genomes) is available through the KEGG api
 
 GreenGenes is an RNA database for ARB and can be downloaded for free from [http://greengenes.lbl.gov/cgi-bin/nph-index.cgi](http://greengenes.lbl.gov/cgi-bin/nph-index.cgi).
 
-Silva is another RNA database for ARB which can be downloaded for free from [http://www.arb-silva.de/download/arb-files/](http://www.arb-silva.de/download/arb-files/).
+Silva is another rRNA database for ARB which can be downloaded for free from [http://www.arb-silva.de/download/arb-files/](http://www.arb-silva.de/download/arb-files/). The LSU (large sub unit) rRNA database and the SSU (small sub unit) database can be downloaded from [here]() and [here]() respectively.
 
 ##### Setting up multiple grids
 ##### Using the Knowledge Engine data structure for annotation query
