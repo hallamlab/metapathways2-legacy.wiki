@@ -253,6 +253,21 @@ Silva is another rRNA database for ARB which can be downloaded for free. The LSU
 The SEED database, popularized in the MG-RAST online sequencing service, is available from [ftp://ftp.theseed.org/](ftp://ftp.theseed.org/). With information regarding the database found on their website [http://www.theseed.org/wiki/Main_Page](http://www.theseed.org/wiki/Main_Page).
 
 ##### Setting up multiple grids
+
+Due to the computational demands of BLAST, MetaPathways allows the option to configure grids of computational resources to assist in BLAST and LAST jobs. 
+
+![GRIDS](http://i.imgur.com/MBoAu53.png)
+
+1. a
+2. b
+3. c
+4. d
+5. e
+6. f
+7. g
+8. h
+9. i
+
 ##### Using the Knowledge Engine data structure for annotation query
 ##### Data Export
 ##### Downstream Analysis
