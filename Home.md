@@ -61,7 +61,7 @@ RPKM (Reads per Kilobase Map)
 
 "a transcript of 1 RPKM corresponds to approximately one transcript per cell"
 
-![RPKM1[(http://i.imgur.com/WeNAGuD.png)
+![RPKM1](http://i.imgur.com/WeNAGuD.png)
 
 ![RPKM2](http://i.imgur.com/YUJ3PJl.png)
 
