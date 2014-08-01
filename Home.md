@@ -294,9 +294,9 @@ Due to the computational demands of sequence homology searches, MetaPathways all
 4. The Username is the account name for access to the grid resource.
 5. The Server Address corresponds to the public ip address of the head node of the grid resource.
 6. SSH key file should be a path to the file which contains the SSH key for the head node of the grid resource. This is to allow SSH to the head-node without the burden of security checks each login. The path should take the form /path/to/ssh/key.
-7. The Option String is the string of configuration keys for the head node prior to launching a BLAST/LAST job.
-8. The operation system (OS) of the specified grid resources' computers.
-9. The bit type of the specified grid resources' computers.
+7. The Option String is the string of configuration keys for the head node prior to launching a BLAST/LAST job. An example of an Option String would be ??????????????????????
+8. The operation system (OS) of the specified grid resources' computers. The currently supported options are Linux and MacOSX
+9. The bit type (32 bit or 64 bit) of the specified grid resources' computers.
 
 ##### Data Export
 
