@@ -26,6 +26,7 @@
 * **refinements and bug fixes** to the underlying Python code
 
 **MetaPathways v1.0 is available on the HallamLab GitHub or [here](https://github.com/hallamlab/MetaPathways) with the associated wiki and guide found [here](https://github.com/hallamlab/MetaPathways/wiki)**
+
 Technical details of the master-worker algorithm and Knowledge Engine data structures can be found in its associated publication: 
 * [Hanson _et al._, _MetaPathways v2.0: A master-worker model for environmental Pathway/Genome Database construction on grids and clouds_, Proceedings of the 2014 IEEE Conference on Computational Intelligence in Bioinformatics and Computational Biology (CIBCB 2014), Honolulu, HI, USA, May 21-24, 2014.](http://ieeexplore.ieee.org/xpl/articleDetails.jsp?arnumber=6845516)
 
@@ -38,7 +39,7 @@ Technical details of the master-worker algorithm and Knowledge Engine data struc
 ###### [Export Pathways](#export-pathways-1)
 
 ###### fig1
-![MP_image](http://i.imgur.com/V3t51jn.jpg)
+![MP_image](http://i.imgur.com/h12uczA.jpg)
 
 ##### *QC and ORF Prediction* 
 MetaPathways is capable of conducting intelligent QC and ORF prediction using GeneMark, Prodigal and carefully written and highly optimized scripts for quality control. 
