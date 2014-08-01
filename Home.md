@@ -65,6 +65,10 @@ RPKM (Reads per Kilobase Map)
 
 ![RPKM2](http://i.imgur.com/YUJ3PJl.png)
 
+![RPKM3](http://i.imgur.com/BYh60qK.png)
+
+![RPKM](http://i.imgur.com/rK2S8cM.png)
+
 ##### *ePGDB Creation* 
 The MetaPathways pipeline consists of five operational stages including (1) Quality control (QC) and open reading frame (ORF) prediction (2) ORF annotation, (3) Modular analysis (4) ePGDB construction, and (5) Pathway Export. Inputs and executables are depicted on the left with corresponding output directories and exported files on the right.
 
