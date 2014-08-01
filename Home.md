@@ -184,11 +184,11 @@ An walkthrough on the installation, startup and usage of MetaPathways via the GU
 8. The [BitScoreRatio]() (BSR) is a normalized score for sequence homology comparison. 
 9. Depending on the Minimum Length value, BLAST or LAST will filter the hypothetical ORFs from Prodigal output. All ORFs below the specific value will not be used for the sequence homology search. 
 10. ???
-11. ???
+11. The Maximum EValue allows the user to set the evalue to use as a parameter for BLAST.
 12. BLAST or LAST can also do rRNA sequence homology searches. Databases which are filed under the taxonomic section of the database directory for MetaPathways will be available for this task. 
 13. ???
 14. ???
-15. ???
+15. Same as 11.
 16. ???
 
 #### Stages
@@ -199,8 +199,8 @@ An walkthrough on the installation, startup and usage of MetaPathways via the GU
 2. The output directory path should be here. The directory must be pre-existing for MetaPathways to generate outputs. The form of the path is generally ~/output
 3. Using this button it is possible to narrow the number of inputs based on file extensions. MetaPathways accepts three general file extensions in a case insensitive format: fasta, gbk-annotated and gbk-unannotated. 
  * fasta: fasta, fna, faa and fsa file extensions are all available under the fasta file extension in MetaPathways.
- * gbk-annotated:
- * gbk-unannotated:
+ * gbk-annotated: gbk
+ * gbk-unannotated: gbk 
 4. If Run is selected for a MetaPathways stage, MetaPathways will only compute the stage if the stage had not already been computed. Therefore if MetaPathways had already been given this stage to compute at an earlier time, then the same stage would not be computed again for optimization reasons.
 5. If Skip is selected for a MetaPathways stage, MetaPathways will not compute the stage.
 6. If Redo is selected for a MetaPathways stage, MetaPathways will compute the stage, regardless of any prior computational work that may have been done on behalf of a particular stage.
@@ -213,8 +213,8 @@ An walkthrough on the installation, startup and usage of MetaPathways via the GU
 1. MetaPathways will report the total percentage of the run's completion as a bar.
 2. ??? What does the overwrite do ???
 3. ??? We choose the specific file, from the select input stage? Can you choose multiple files???
-4. MetaPathways is built on a variety of executables and programming languages, therefore will have many interesting interactions "under the hood". Enable Verbose Run Log to see these outputs.
-5. ??? PROBABLY NOT REQUIRED
+4. MetaPathways is built on a variety of executables and programming languages therefore will have many interesting interactions "under the hood". Enable Verbose Run Log to see the outputs of these interactions.
+5. The Execution Summary portion of Run details the in progress components of MetaPathways.
 6. ??? Not sure how this one works
 7. ??? Not sure how this one works
 8. MetaPathway stages are display here alongside their current statuses. Symbol explanations can be found below by hovering over the corresponding symbol to view it's tooltip.
@@ -224,14 +224,14 @@ An walkthrough on the installation, startup and usage of MetaPathways via the GU
 
 ![RESULTS](http://i.imgur.com/lVeIbgJ.png)
 
-1. ???
-2. ???
+1. MetaPathways uses the Knowledge Engine data structure to drive multi sample comparisons on KEGG, COG, MetaCyc and Seed taxonomies. Enabling Comparative Mode will allow the user to view these comparisons in real time. A tutorial on Comparative Mode can be found [here](#comparative-mode-1)
+2. The user can select the samples for usage in Comparative Mode using this button.
 3. ???
 4. ???
 5. ???
 6. ???
 
-Depending on the selections carried out in [Stages](#stages-1), the MetaPathways Results section could include ML-TreeMap, tRNA Scan output, rRNA Scan output, LCA output, RPKM 
+Depending on the selections carried out in [Stages](#stages-1), the MetaPathways Results section could include ML-TreeMap, tRNA Scan output, rRNA Scan output, LCA output and RPKM values.
 
 1. ML-TreeMap
 
@@ -271,7 +271,7 @@ Here we will be putting some MetaPathways v2.0 cases and tutorials. These will f
 ###### [Downstream Analysis](#downstream-analysis)
 ###### [MetaPathways GUI Walkthrough](#metapathways-gui-example)
 ###### [MetaPathways Command Line Example](#metapathways-command-line-example-1)
-###### [Comparative Mode](#comparative-mode)
+###### [Comparative Mode](#comparative-mode-1)
 
 ##### Obtaining different protein sequence databases
 BLAST and LAST sequence homology searches require curated taxonomic or functional reference databases to conduct ORF Annotation or rRNA Annotation. In this tutorial we will help the user get started on obtaining the reference databases used in MetaPathways.
