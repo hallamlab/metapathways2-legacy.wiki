@@ -272,6 +272,8 @@ Here we will be putting some MetaPathways v2.0 cases and tutorials. These will f
 ###### [Downstream Analysis](#downstream-analysis)
 ###### [MetaPathways GUI Walkthrough](#metapathways-gui-example)
 ###### [MetaPathways Command Line Example](#metapathways-command-line-example-1)
+
+
 ##### Obtaining different protein sequence databases
 BLAST and LAST sequence homology searches require curated taxonomic or functional reference databases to conduct ORF Annotation or rRNA Annotation. In this tutorial we will help the user get started on obtaining the reference databases used in MetaPathways.
 
@@ -350,6 +352,8 @@ Stay Tuned! In the meantime you may want to check out the repository [mp_tutoria
 * The Windows version is unable to drive the Python codebase.
 * It is not recommended that the users attempt to use MLTreeMap with this version of MetaPathways released. A better revision is currently in development, and pipeline stages that involve it in this version may be broken.
 * Please file bug reports under the [issues](https://github.com/nielshanson/mp_tutorial/issues) section of the GitHub page.
+
+##### Comparative Mode
 
 ## Releases
 
