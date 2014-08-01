@@ -210,6 +210,8 @@ An example of installation, startup and usage of MetaPathways using the GUI can 
 5. ???
 6. ???
 
+A tutorial on exporting tables from Results can be found [here](#data-export).
+
 ## Running MetaPathways With a Shell
 A tutorial on how to take advantage of MetaPathway's features via the command line is available [here]().
 MetaPathways does not explicitly require the GUI to run the underlying code. You may run the pipeline directly by configuring your template_config.txt and template_param.txt files with desired parameters, and then issue the following commands at the folder where MetaPathways.py sits : 
@@ -268,7 +270,16 @@ Due to the computational demands of sequence homology searches, MetaPathways all
 9. The bit type of the specified grid resources' computers.
 
 ##### Data Export
+
+In MetaPathways it is possible to export the tables from Results in column/table format. 
+
+> Include pictures
+> Include numbers, explain the numbers as I go.
+
 ##### Downstream Analysis
+
+> Ask Niels for Downstream Analysis scripts later, add them into a special github repository on HallamLab and then write a bunch of tutorials for them later
+
 ##### MetaPathways GUI example
 
 In this example we will walk a MacOSX user from the setup of MetaPathways to a single full pass of the pipeline. We shall be using a Regression Test, the input files for which can be found [here](https://github.com/kishori82/metapathways2/tree/master/regtests).
@@ -296,7 +307,7 @@ Stay Tuned! In the meantime you may want to check out the repository [mp_tutoria
 
 ##### MetaPathways Command Line example
 
-> ???
+> Ask Niels and Kishori to go over this part of MetaPathways for me. I don't know the commands.
 
 ## Known Issues and Support
 * If there are spaces in paths, the GUI and Python code may break. For now, please ensure there are no spaces in your paths.
