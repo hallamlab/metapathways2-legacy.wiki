@@ -44,7 +44,7 @@ Technical details of the master-worker algorithm and Knowledge Engine data struc
 MetaPathways is capable of conducting intelligent QC and ORF prediction using GeneMark, Prodigal and carefully written and highly optimized scripts for quality control. 
 
 ##### *Functional and Taxonomic Annotation* 
-Using BLAST and LAST, MetaPathways can be used to conduct sequence homology searches. Backed by Functional or Taxonomic databases built by ??? 
+Using BLAST and LAST, MetaPathways can be used to conduct sequence homology searches. Backed by Functional and Taxonomic databases listed [here](#reference-databases) ORF and sequence annotation is done. 
 
 ##### *Analysis* 
 LCA
