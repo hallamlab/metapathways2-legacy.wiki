@@ -39,7 +39,7 @@ Technical details of the master-worker algorithm and Knowledge Engine data struc
 ###### [Export Pathways](#export-pathways-1)
 
 ###### fig1
-![MP_image](http://i.imgur.com/h12uczA.jpg)
+![MP_image](http://i.imgur.com/vRn0jsf.png)
 
 ##### *QC and ORF Prediction* 
 MetaPathways is capable of conducting intelligent QC and ORF prediction using GeneMark, Prodigal and carefully written and highly optimized scripts for quality control. 
