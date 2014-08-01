@@ -15,7 +15,6 @@
 
 ## Overview
 
-###### Fig1
 [MetaPathways Technical Overview](#metapathways-technical-overview)
 
 **MetaPathways v2.0** is a genomic analysis pipeline for the annotation and analysis for environmental sequence information. Version 2.0 has a number of improvements over our previous pipeline, including:
@@ -40,7 +39,6 @@ Details regarding MetaPathways v1.0 can be found in it's associated publication:
 ###### [ePGDB Creation](#epgdb-creation-1)
 ###### [Export Pathways](#export-pathways-1)
 
-###### fig1
 ![MP_image](http://i.imgur.com/vRn0jsf.png)
 
 ##### *QC and ORF Prediction* 
@@ -158,7 +156,7 @@ An walkthrough on the installation, startup and usage of MetaPathways via the GU
 ###### [Stages](#stages-1)
 ###### [Run](#run-1)
 ###### [Results](#results-1)
-###### Fig1
+
 #### Setup
 
 ![SETUP](http://i.imgur.com/UUIm5Xj.png)
