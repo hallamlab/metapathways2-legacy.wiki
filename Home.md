@@ -306,7 +306,7 @@ In MetaPathways it is possible to export the tables from Results in column/table
 
 ##### Downstream Analysis
 
-> Ask Niels for Downstream Analysis scripts later, add them into a special github repository on HallamLab and then write a bunch of tutorials for them later
+> Ask Niels for Downstream Analysis scripts later, add them into a special GitHub repository on HallamLab and then write a bunch of tutorials for them later
 
 ##### MetaPathways GUI example
 
@@ -341,7 +341,7 @@ Stay Tuned! In the meantime you may want to check out the repository [mp_tutoria
 * If there are spaces in paths, the GUI and Python code may break. For now, please ensure there are no spaces in your paths.
 * The Windows version is unable to drive the Python codebase.
 * It is not recommended that the users attempt to use MLTreeMap with this version of MetaPathways released. A better revision is currently in development, and pipeline stages that involve it in this version may be broken.
-* Please file bug reports under the [issues](https://github.com/nielshanson/mp_tutorial/issues) section of the github page.
+* Please file bug reports under the [issues](https://github.com/nielshanson/mp_tutorial/issues) section of the GitHub page.
 
 ## Releases
 
