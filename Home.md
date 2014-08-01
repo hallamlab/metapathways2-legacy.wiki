@@ -212,6 +212,7 @@ An example of installation, startup and usage of MetaPathways using the GUI can 
 9. ??? Not sure how this one works
 
 #### Results
+
 ###### Fig1
 ![RESULTS](http://i.imgur.com/lVeIbgJ.png)
 
@@ -224,9 +225,19 @@ An example of installation, startup and usage of MetaPathways using the GUI can 
 
 Depending on the selections carried out in [Stages](#stages-1), the MetaPathways Results section could include ML-TreeMap, tRNA Scan output, rRNA Scan output, LCA output, RPKM 
 
- 
+1. ML-TreeMap
 
-A tutorial on exporting tables from Results can be found [here](#data-export).
+2. (t/r)RNA Scan
+
+3. LCA
+
+4. RPKM
+
+5. ePGDB Export 
+
+> detail what can and cannot be exported in MetaPathways
+
+Unfortunately not all of MetaPathways output can be exported, a tutorial on exporting output from Results can be found [here](#data-export).
 
 ## Running MetaPathways With a Shell
 A tutorial on how to take advantage of MetaPathway's features via the command line is available [here]().
