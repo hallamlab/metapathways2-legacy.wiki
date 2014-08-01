@@ -1,6 +1,6 @@
 # MetaPathways v2.0 Wiki
 
-![MetaPathways Logo](http://i.imgur.com/VnHb4Vy.jpg)
+![MetaPathways Logo](http://i.imgur.com/Hsvqt5W.png)
 
 **The following wiki is also available as a pdf [here](https://github.com/dongjaek/MetaPathwaysWiki/blob/master/pdf-test.pdf).**
 
