@@ -230,7 +230,6 @@ Here we will be putting some MetaPathways v2.0 cases and tutorials. These will f
 
 ###### [Obtaining Different Protein Sequence Databases](#obtaining-different-protein-sequence-databases)
 ###### [Setting Up Multiple Grids](#setting-up-multiple-grids-1)
-###### [Using The Knowledge Engine DataStructure for Annotation of Queries](#using-the-knowledge-engine-data-structure-for-annotation-query)
 ###### [Data Export](#data-export)
 ###### [Downstream Analysis](#downstream-analysis)
 ###### [MetaPathways GUI Walkthrough](#metapathways-gui-example)
@@ -268,7 +267,6 @@ Due to the computational demands of sequence homology searches, MetaPathways all
 8. The operation system (OS) of the specified grid resources' computers.
 9. The bit type of the specified grid resources' computers.
 
-##### Using the Knowledge Engine data structure for annotation query
 ##### Data Export
 ##### Downstream Analysis
 ##### MetaPathways GUI example
