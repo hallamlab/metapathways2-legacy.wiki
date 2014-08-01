@@ -47,9 +47,19 @@ MetaPathways is capable of conducting intelligent QC and ORF prediction using Ge
 Using BLAST and LAST, MetaPathways can be used to conduct sequence homology searches. Backed by Functional and Taxonomic databases listed [here](#reference-databases) ORF and sequence annotation is done. 
 
 ##### *Analysis* 
+
 LCA
-Ml-TreeMap
+Lowest Common Ancestor (LCA) is an algorithm which identifies to most recent point of speciation divergence between two species using a tree of phylogenies, an example being NCBI's tree of life.
+
+ML-TreeMap 
+Maximum Likelihood TreeMaps are a way to identify the most likely phylogenies of sequences using trees. The paper regarding ML-TreeMap can be found [here]() and the project home page is at [http://mltreemap.org/](http://mltreemap.org/).
+
 tRNA Scan
+
+RPKM (Reads per Kilobase Map)
+
+"a transcript of 1 RPKM corresponds to approximately one transcript per cell"
+
 
 ##### *ePGDB Creation* 
 The MetaPathways pipeline consists of five operational stages including (1) Quality control (QC) and open reading frame (ORF) prediction (2) ORF annotation, (3) Modular analysis (4) ePGDB construction, and (5) Pathway Export. Inputs and executables are depicted on the left with corresponding output directories and exported files on the right.
@@ -57,6 +67,7 @@ The MetaPathways pipeline consists of five operational stages including (1) Qual
 ##### *Export Pathways* 
 
 > What exactly does this mean?
+Inspired by Pathway Tools, MetaPathways generates ePGDBs as a final product which enclose genetic, phylogenetic and metabolic information into a standardized format. Unfortunately the full ePGDB is not available for export, a breakdown of what can and cannot be exported can be found [here]().  
 
 ## Setup, Installation, and Maintenance
 ###### [Installing Files](#installing-files-1)
@@ -211,6 +222,10 @@ An example of installation, startup and usage of MetaPathways using the GUI can 
 5. ???
 6. ???
 
+Depending on the selections carried out in [Stages](#stages-1), the MetaPathways Results section could include ML-TreeMap, tRNA Scan output, rRNA Scan output, LCA output, RPKM 
+
+ 
+
 A tutorial on exporting tables from Results can be found [here](#data-export).
 
 ## Running MetaPathways With a Shell
@@ -345,3 +360,5 @@ BLAST BITSCORE RATIO
 
 COG PAPERS
 REFSEQ PAPERS
+
+[RPKM paper](http://www.nature.com/nmeth/journal/v5/n7/pdf/nmeth.1226.pdf)
