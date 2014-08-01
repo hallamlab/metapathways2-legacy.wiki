@@ -11,7 +11,6 @@
 ###### [Running MetaPathways with a Shell](#running-metapathways-with-a-shell-1)
 ###### [Examples Tutorials and Walkthroughs](#examples-tutorials-and-walkthroughs-1)
 ###### [Known Issues and Support](#known-issues-and-support-1)
-###### [Releases](#releases-1)
 ###### [References](#references-1)
 
 ## Overview
@@ -354,10 +353,7 @@ Stay Tuned! In the meantime you may want to check out the repository [mp_tutoria
 
 ##### Comparative Mode
 
-## Releases
-
-* MetaPathways v1.0
-* MetaPathways v2.0
+In Comparative Mode ...
 
 ## References
 
