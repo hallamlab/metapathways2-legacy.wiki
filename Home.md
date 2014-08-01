@@ -69,6 +69,8 @@ RPKM (Reads per Kilobase Map)
 
 ![RPKM](http://i.imgur.com/rK2S8cM.png)
 
+RPKM is a validity check because if we just gave ORF numbers, we don't know how reliable these ORF predictions are. If we had really lucky reads then we can produce good ORFs but if our reads are terrible our ORFs would also be not as great. So lots of reads mitigates the the chance and is a sign of good sequencing.
+
 ##### *ePGDB Creation* 
 The MetaPathways pipeline consists of five operational stages including (1) Quality control (QC) and open reading frame (ORF) prediction (2) ORF annotation, (3) Modular analysis (4) ePGDB construction, and (5) Pathway Export. Inputs and executables are depicted on the left with corresponding output directories and exported files on the right.
 
