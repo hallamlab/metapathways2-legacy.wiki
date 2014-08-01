@@ -25,10 +25,13 @@
 * a **master-worker model** is implemented task management allowing users to scavenge computational results from a number of worker grids in an ad hoc, asynchronous, distributed network
 * **refinements and bug fixes** to the underlying Python code
 
-**MetaPathways v1.0 is available on the HallamLab GitHub or [here](https://github.com/hallamlab/MetaPathways) with the associated wiki and guide found [here](https://github.com/hallamlab/MetaPathways/wiki)**
-
 Technical details of the master-worker algorithm and Knowledge Engine data structures can be found in its associated publication: 
 * [Hanson _et al._, _MetaPathways v2.0: A master-worker model for environmental Pathway/Genome Database construction on grids and clouds_, Proceedings of the 2014 IEEE Conference on Computational Intelligence in Bioinformatics and Computational Biology (CIBCB 2014), Honolulu, HI, USA, May 21-24, 2014.](http://ieeexplore.ieee.org/xpl/articleDetails.jsp?arnumber=6845516)
+
+**MetaPathways v1.0 is available on the [HallamLab GitHub](https://github.com/hallamlab/MetaPathways) with the associated wiki found [here](https://github.com/hallamlab/MetaPathways/wiki).**
+
+Details regarding MetaPathways v1.0 can be found in it's associated publication:
+* [citation required](http://www.biomedcentral.com/content/pdf/1471-2105-14-202.pdf)
 
 #### MetaPathways Technical Overview
 
