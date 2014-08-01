@@ -91,14 +91,14 @@ Inspired by Pathway Tools, MetaPathways generates ePGDBs as a final product whic
 ###### [Tips and Tricks](#tips-and-tricks-1)
 
 #### Installing Files
-MetaPathways v2.0 is distributed in two fairly independent parts which can be obtained from the links below:
+MetaPathways v2.0 is distributed in two independent parts which can be obtained from the links below:
 
-1. **Python Code** - the latest release can be found on the version pages used to perform the pipeline stages.
+1. **Python Code** - the latest release can be found on the [HallamLab GitHub]().
 2. **Graphical User Interface (GUI)** - used to configure and drive pipeline runs, and visualize results.
-The Python code folder contains all the libraries and reference resources for the pipeline for function properties, and can be installed in any directory. In this guide we will default to the user's home directory (~) on Linux and Mac OSX systems. Reference protein or RNA databases **are not** included in the MetaPathways  download due to their ever growing size, however advice and details for obtaining databases for MetaPathways can be found [here](#reference-databases-1). The GUI installation guides for Mac OSX, Linux-based and Windows-based distributions can be found [here](#for-mac-osx), [here](#for-linux-based-systems) and [here](#for-windows-based-systems) respectively.
+The Python code folder contains all the libraries and reference resources for the pipeline for function properties, and can be installed in any directory. In this guide we will default to the user's home directory (~) on Linux and Mac OSX systems. Reference protein or RNA databases **are not** included in the MetaPathways  download due to their ever growing size, however advice and details for obtaining databases for MetaPathways can be found [here](#obtaining-different-protein-sequence-databases-1). The GUI installation guides for Mac OSX, Linux-based and Windows-based distributions can be found [here](#for-mac-osx), [here](#for-linux-based-systems) and [here](#for-windows-based-systems) respectively.
 
 #### Configuration
-All versions require [Python 2.7](https://www.python.org/download/releases/2.7/), and the latest version of [Pathway Tools](http://biocyc.org/download.shtml) to be installed on the system in order for MetaPathways to function as intended.
+MetaPathways requires [Python 2.7](https://www.python.org/download/releases/2.7/), and the latest version of [Pathway Tools](http://biocyc.org/download.shtml) to be installed on the system in order for MetaPathways to function as intended.
 To begin configuration, click on the `MetaPathways.app` application file. The GUI should launch and show a few warning messages about the configuration not being setup. Here you will have to provide the locations of a few resources on your system in order for MetaPathways to function properly:
 * Python (>v2.5) (e.g., `/usr/bin/python`)
 * MetaPathways Python code location (e.g., `/Users/[myusername]/MetaPathways_Python`)
@@ -106,36 +106,34 @@ To begin configuration, click on the `MetaPathways.app` application file. The GU
 which should be setup in [this](#reference-databases-1) format.
 * Pathway Tools Executable (e.g., `/Users/[myusername]/pathway-tools/pathway-tools`)
 
-#####  *For Mac OS/X*
-1. Download the Python codebase found [here](https://dl.dropboxusercontent.com/u/165423087/MetaPathways2/mac/mac.zip).
-2. Mount the MetaPathways2.dmg file and drag and drop the MetaPathways2 app to your Applications to install it. 
+#####  *For Mac OS X*
+1. Download the Python codebase found [here](https://dl.dropboxusercontent.com/u/165423087/MetaPathways2/mac/mac.zip) and the MetaPathways2.dmg file which is found [here]().
+2. Mount the MetaPathways2.dmg file and drag and drop the MetaPathways2 application to your Applications directory to install it. 
 3. Move the contents of the extracted archive, which contains the Python codebase, to a location of your choice (eg. ~/MetaPathways2)
-4. Launch the MetaPathways2 application through finder to begin. 
-- [MetaPathways2.dmg]() (Mac OSX)
+4. Launch the MetaPathways2 application through Finder to begin. 
 
 ##### *For Linux-based systems*
 1. Download the Python codebase found [here](https://dl.dropboxusercontent.com/u/165423087/MetaPathways2/linux/linux_v1.1.tar)
 2. Decompress to a location of choice.
-3. Run ./MetaPathways2.sh to begin. The libraries required for MetaPathways2 will not load if you attempt to launch via the executable 'MetaPathways2' directly. The bash script is required.
+3. Run ./MetaPathways2.sh to begin. The libraries required for MetaPathways2 will not load if you attempt to launch via the executable 'MetaPathways2' directly. The bash script is required to install and configure the MetaPathways application.
 
 ##### *For Windows-based systems* 
-*NOTE* : There is a bug on the Windows version of the executable which does not allow the GUI start runs with the pipeline. However, results can still be visualized using the GUI. Therefore, the pipeline must be run through the command line, and results can be subsequently viewed with the GUI. Aforementioned methods are discussed in [Running MetaPathways By Hand](##running-metapathways-by-hand), and [Visualization of Results](#visualization-of-results-1).
+*NOTE* : The Windows version of MetaPathways currently does not support running the pipeline with the GUI. However, results can still be visualized using the GUI. Therefore in Windows, the pipeline must be run through the command line, and results can be subsequently viewed with the GUI. Aforementioned methods are discussed in [Running MetaPathways By Hand](##running-metapathways-by-hand), and [Visualization of Results](#visualization-of-results-1).
 
 1. Download the Python codebase found [here](https://dl.dropboxusercontent.com/u/165423087/MetaPathways2/win/win_v2.rar)
 2. Unzip to a folder of your choosing and execute `MetaPathways2.exe` to begin using.
 
 #### Upgrading
-If you have previously ran MetaPathways2 on your system, you must purge your settings to start fresh on the first time the program is executed for an updated installation. You can do so by running MetaPathways from the command line with the additional parameter of "purge". On linux, this looks like `./MetaPathways2 purge`, and on MacOSX, you will have to navigate to `/Applications/MetaPathways2/MetaPathways2.app/Contents/MacOS/` and then similarly, execute `./MetaPathways2 purge`. On Windows, you will have to do so through the command prompt, simply navigate to the folder with MetaPathways2.exe, and execute `MetaPathways2.exe purge`. You do not have to repeat this step after the initial upgrade.
+If you have previously ran MetaPathways2 on your system, you must purge your settings to start fresh on the first time the program is executed for an updated installation. You can do so by running MetaPathways from the command line with the additional parameter of "purge". On Linux, this command is `./MetaPathways2 purge`, and on Mac OS X, you will have to navigate to `/Applications/MetaPathways2/MetaPathways2.app/Contents/MacOS/` and then similarly, execute `./MetaPathways2 purge`. On Windows, you will have to do so through the command prompt. Simply navigate to the folder with MetaPathways2.exe, and execute `MetaPathways2.exe purge`. You do not have to repeat this step after the initial upgrade.
 
 #### Reference Databases
 
-MetaPathways primarily uses COG, KEGG, MetaCyc and RefSeq databases, which can be found [here](http://www.ncbi.nlm.nih.gov/COG/), [here](http://www.genome.jp/kegg/pathway.html), [here](http://www.metacyc.org/) and [here](http://www.ncbi.nlm.nih.gov/refseq/) respectively. MetaPathways provides full support to these four databases for metagenomic analysis as well as table creation. MetaPathways also uses the LSU and SSU databases for GREENGENES, the Silva database for ARB and CAZY database. These databases can be found [here](http://greengenes.lbl.gov/cgi-bin/nph-index.cgi), [here](http://www.arb-silva.de/) and [here](http://www.cazy.org/) respectively.
+MetaPathways primarily uses COG, KEGG, MetaCyc and RefSeq databases for ORF and RNA annotation. MetaPathways provides full support to these four databases for metagenomic analysis as well as table creation. MetaPathways also uses the LSU and SSU databases of GREENGENES, and the Silva database. A tutorial on obtaining these databases can be found in [Obtaining Different Protein Sequence Databases](#obtaining-different-protein-sequence-databases-1).
 
-There is a folder named 'blastDB' within the top level of the Python codebase. It should be set up with the following example structure :
-###### Fig1
+To configure the reference databases, the following example structure should be adhered to.
 ![Imgur](http://i.imgur.com/o31yQ4R.png)
 
-To use a database for ORF Annotation, it must be placed within the `functional` folder. If it is unformatted, MetaPathways2 will automatically format the database and place the formatted database files into the `functional/formatted` folder. (So, if you have already formatted database files, you simply have to place the formatted files into the `functional/formatted` folder, and ensure that the original database file sits within the `functional` folder for MetaPathways2 to pick it up and begin using it immediately without formatting it again).
+To use a database for ORF Annotation, said database must be placed within the `functional` folder. If it is unformatted, MetaPathways2 will automatically format the database and place the formatted database files into the `functional/formatted` folder. (So, if you have already formatted database files, you simply have to place the formatted files into the `functional/formatted` folder, and ensure that the original database file sits within the `functional` folder for MetaPathways2 to pick it up and begin using it immediately without formatting it again).
 
 To use a database for rRNA Annotation, it must be placed within the `taxonomic` folder. If it is unformatted, MetaPathways2 will automatically format the database and place the formatted database files into the `taxonomic/formatted` folder. (So, if you have already formatted database files, you simply have to place the formatted files into the `taxonomic/formatted` folder, and ensure that the original database file sits within the `taxonomic` folder for MetaPathways2 to pick it up and begin using it immediately without formatting it again).
 
@@ -154,7 +152,7 @@ $ which python
 ## Running MetaPathways with a GUI
 
 The MetaPathways GUI is a Python based application written using the QT framework. It consists of 5 tabs from which to navigate MetaPathways. The 5 tabs, their options and effects are discussed below.
-An example of installation, startup and usage of MetaPathways using the GUI can be found [here](#metapathways-gui-example).
+An walkthrough on the installation, startup and usage of MetaPathways via the GUI can be found [here](#metapathways-gui-example).
 
 ###### [Setup](#setup-1)
 ###### [Parameters](#parameters-1)
@@ -174,7 +172,6 @@ An example of installation, startup and usage of MetaPathways using the GUI can 
 
 #### Parameters
 
-###### Fig1
 ![PARAMETERS](http://i.imgur.com/jTPR1iW.png)
 
 1. Based on the Minimum Length value, MetaPathways will filter the sequences in the files chosen in [Stages](#stages-1) based on a length. All sequences below the Minimum Length value will not be used in subsequent MetaPathways computation.
@@ -196,7 +193,6 @@ An example of installation, startup and usage of MetaPathways using the GUI can 
 
 #### Stages
 
-###### Fig1
 ![STAGES](http://i.imgur.com/mK2BdIX.png)
 
 1. This path corresponds to the directory which holds the inputs for the a MetaPathways run. Only the root directory is required, therefore the path should generally look like this ~/filesDirectory
@@ -212,7 +208,6 @@ An example of installation, startup and usage of MetaPathways using the GUI can 
 
 #### Run
 
-###### Fig1
 ![RUN](http://i.imgur.com/x9b3ytc.png)
 
 1. MetaPathways will report the total percentage of the run's completion as a bar.
@@ -227,7 +222,6 @@ An example of installation, startup and usage of MetaPathways using the GUI can 
 
 #### Results
 
-###### Fig1
 ![RESULTS](http://i.imgur.com/lVeIbgJ.png)
 
 1. ???
@@ -389,5 +383,3 @@ BLAST BITSCORE RATIO
 
 COG PAPERS
 REFSEQ PAPERS
-
-[RPKM paper](http://www.nature.com/nmeth/journal/v5/n7/pdf/nmeth.1226.pdf)
