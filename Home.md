@@ -254,19 +254,19 @@ The SEED database, popularized in the MG-RAST online sequencing service, is avai
 
 ##### Setting up multiple grids
 
-Due to the computational demands of BLAST, MetaPathways allows the option to configure grids of computational resources to assist in BLAST and LAST jobs. 
+Due to the computational demands of sequence homology searches, MetaPathways allows the option to configure grids of computational resources to assist in BLAST and LAST jobs. To compute with grid resources check the "Compute BLAST with grids" box found in [Stages](#stages-1) and then configure the grid resources available to you.
 
 ![GRIDS](http://i.imgur.com/MBoAu53.png)
 
-1. a
-2. b
-3. c
-4. d
-5. e
-6. f
-7. g
-8. h
-9. i
+1. This option allows the creation and deletion of configured grids using the + and - buttons with selection of a grid resource using the bar.
+2. If Enable Grid Service is checked, then the configured grid resource will always be used for all BLAST/LAST jobs, regardless of which MetaPathway job the BLAST/LAST computation is from.
+3. This setting specifies the number of jobs allowed by the head node of the grid resource.
+4. The Username is the account name for access to the grid resource.
+5. The Server Address corresponds to the public ip address of the head node of the grid resource.
+6. SSH key file should be a path to the file which contains the SSH key for the head node of the grid resource. This is to allow SSH to the head-node without the burden of security checks each login. The path should take the form /path/to/ssh/key.
+7. The Option String is the string of configuration keys for the head node prior to launching a BLAST/LAST job.
+8. The operation system (OS) of the specified grid resources' computers.
+9. The bit type of the specified grid resources' computers.
 
 ##### Using the Knowledge Engine data structure for annotation query
 ##### Data Export
