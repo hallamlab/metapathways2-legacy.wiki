@@ -67,6 +67,7 @@ The MetaPathways pipeline consists of five operational stages including (1) Qual
 ##### *Export Pathways* 
 
 > What exactly does this mean?
+
 Inspired by Pathway Tools, MetaPathways generates ePGDBs as a final product which enclose genetic, phylogenetic and metabolic information into a standardized format. Unfortunately the full ePGDB is not available for export, a breakdown of what can and cannot be exported can be found [here]().  
 
 ## Setup, Installation, and Maintenance
