@@ -28,7 +28,7 @@
 Technical details of the master-worker algorithm and Knowledge Engine data structures can be found in its associated publication: 
 * [Hanson _et al._, _MetaPathways v2.0: A master-worker model for environmental Pathway/Genome Database construction on grids and clouds_, Proceedings of the 2014 IEEE Conference on Computational Intelligence in Bioinformatics and Computational Biology (CIBCB 2014), Honolulu, HI, USA, May 21-24, 2014.](http://ieeexplore.ieee.org/xpl/articleDetails.jsp?arnumber=6845516)
 
-**MetaPathways v1.0** is available on the [HallamLab GitHub](https://github.com/hallamlab/MetaPathways) with the associated wiki found [here](https://github.com/hallamlab/MetaPathways/wiki).**
+**MetaPathways v1.0** is available on the [HallamLab GitHub](https://github.com/hallamlab/MetaPathways) with the associated wiki found [here](https://github.com/hallamlab/MetaPathways/wiki).
 
 Details regarding MetaPathways v1.0 can be found in it's associated publication:
 * [citation required](http://www.biomedcentral.com/content/pdf/1471-2105-14-202.pdf)
