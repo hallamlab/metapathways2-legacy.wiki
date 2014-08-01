@@ -284,7 +284,7 @@ The SEED database, popularized in the MG-RAST online sequencing service, is avai
 
 ##### Setting up multiple grids
 
-Due to the computational demands of sequence homology searches, MetaPathways allows the option to configure grids of computational resources to assist in BLAST and LAST jobs. To compute with grid resources check the "Compute BLAST with grids" box found in [Stages](#stages-1) and then configure the grid resources available to you.
+Due to the computational demands of sequence homology searches, MetaPathways allows the option to configure grids of computational resources to assist in BLAST and LAST jobs. To compute with grid resources check the "Compute BLAST with grids" box found in [Stages](#stages-1) and then configure the grid resources available to you. Full explanation and disclosure the grid resource management mechanisms can be found in the [MetaPathways v2.0 paper](http://ieeexplore.ieee.org/xpl/articleDetails.jsp?arnumber=6845516).
 
 ![GRIDS](http://i.imgur.com/MBoAu53.png)
 
