@@ -272,7 +272,7 @@ Here we will be putting some MetaPathways v2.0 cases and tutorials. These will f
 ###### [Downstream Analysis](#downstream-analysis)
 ###### [MetaPathways GUI Walkthrough](#metapathways-gui-example)
 ###### [MetaPathways Command Line Example](#metapathways-command-line-example-1)
-
+###### [Comparative Mode](#comparative-mode)
 
 ##### Obtaining different protein sequence databases
 BLAST and LAST sequence homology searches require curated taxonomic or functional reference databases to conduct ORF Annotation or rRNA Annotation. In this tutorial we will help the user get started on obtaining the reference databases used in MetaPathways.
