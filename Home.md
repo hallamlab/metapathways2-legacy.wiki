@@ -94,6 +94,8 @@ MetaPathways v2.0 is distributed in two independent parts which can be obtained 
 2. **Graphical User Interface (GUI)** - used to configure and drive pipeline runs, and visualize results.
 The Python code folder contains all the libraries and reference resources for the pipeline for function properties, and can be installed in any directory. In this guide we will default to the user's home directory (~) on Linux and Mac OSX systems. Reference protein or RNA databases **are not** included in the MetaPathways  download due to their ever growing size, however advice and details for obtaining databases for MetaPathways can be found [here](#obtaining-different-protein-sequence-databases-1). The GUI installation guides for Mac OSX, Linux-based and Windows-based distributions can be found [here](#for-mac-osx), [here](#for-linux-based-systems) and [here](#for-windows-based-systems) respectively.
 
+MetaPathways also requires a variety of executables in order to run. A list of the executables required and where they can be found can be found below in Configurations.
+
 #### Configuration
 MetaPathways requires [Python 2.7](https://www.python.org/download/releases/2.7/), and the latest version of [Pathway Tools](http://biocyc.org/download.shtml) to be installed on the system in order for MetaPathways to function as intended.
 To begin configuration, click on the `MetaPathways.app` application file. The GUI should launch and show a few warning messages about the configuration not being setup. Here you will have to provide the locations of a few resources on your system in order for MetaPathways to function properly:
@@ -103,9 +105,14 @@ To begin configuration, click on the `MetaPathways.app` application file. The GU
 which should be setup in [this](#reference-databases-1) format.
 * Pathway Tools Executable (e.g., `/Users/[myusername]/pathway-tools/pathway-tools`)
 
-MetaPathways requires a machine specific configuration file to inform itself of where the executables to use are. This configuration found must be set before MetaPathways is run or failures will occurs. Generally the path to the configuration file will be /MetaPathwaysPath/MetaPathways_Python/config/ which will include a file named template_config.txt. This file must be updated with the correct executable paths for MetaPathways to run.
+* BLAST: blastp blastn makeblastdb
+* LAST: lastal lastdb
+* Prodigal: prodigal
+* GeneWise??? 
 
-![EXCONFIG](http://imgur.com/SWBb0gA)
+MetaPathways requires a machine specific configuration file to inform itself of where the executables to use are. This configuration found must be set before MetaPathways is run or failures will occurs. Generally the path to the configuration file will be /MetaPathwaysPath/MetaPathways_Python/config/ which will include a file named template_config.txt. This file must be updated with the correct executable paths for MetaPathways to run. The default configuration after Setup is completed is shown below.
+
+![EXCONFIG](http://imgur.com/SWBb0gA.png)
 
 #####  *For Mac OS X*
 1. Download the Python codebase found [here](https://dl.dropboxusercontent.com/u/165423087/MetaPathways2/mac/mac.zip) and the MetaPathways2.dmg file which is found [here]().
@@ -326,6 +333,8 @@ In this example we will walk a MacOSX user from the setup of MetaPathways to a s
 
 Given a completely fresh install of MetaPathways, MetaPathways will prompt user to provide any resources MetaPathways lacks for a complete run.
 ![MP_SETUP](http://i.imgur.com/szfDVvL.png)
+
+After Setup, MetaPathways also requires the configuration file to be filled out. Fill out the configuration file as specified in [Configurations](#configuration-1).
 2. MetaPathways Parameter Selection
 
 In order to setup MetaPathways for a run of tasks, a series of task specific inputs must be provided beforehand. For our example, we chose to do a full run of the pipeline using the COG database for annotation alongside the prodigal executable for ORF prediction.
