@@ -6,7 +6,7 @@
 
 ## Table of Contents
 ###### [Overview](#overview-1)
-###### [Setup, Installation, and Maintenance](#setup-installation-and-maintenance-1)
+###### [Setup, Installation, Configuration and Maintenance](#setup-installation-configuration-and-maintenance-1)
 ###### [Running MetaPathways with the GUI](#running-metapathways-with-a-gui)
 ###### [Running MetaPathways with a Shell](#running-metapathways-with-a-shell-1)
 ###### [Examples Tutorials and Walkthroughs](#examples-tutorials-and-walkthroughs-1)
@@ -80,7 +80,7 @@ The MetaPathways pipeline consists of five operational stages including (1) Qual
 
 Inspired by Pathway Tools, MetaPathways generates ePGDBs as a final product which enclose genetic, phylogenetic and metabolic information into a standardized format. Unfortunately the full ePGDB is not available for export, a breakdown of what can and cannot be exported can be found [here]().  
 
-## Setup, Installation, and Maintenance
+## Setup, Installation, Configuration and Maintenance
 ###### [Installing Files](#installing-files-1)
 ###### [Configuration](#configuration-1)
 ###### [Upgrading](#upgrading)
@@ -102,6 +102,10 @@ To begin configuration, click on the `MetaPathways.app` application file. The GU
 * (B)LAST database directory location (e.g., `/Users/[myusername]/sequenceDB`)
 which should be setup in [this](#reference-databases-1) format.
 * Pathway Tools Executable (e.g., `/Users/[myusername]/pathway-tools/pathway-tools`)
+
+MetaPathways requires a machine specific configuration file to inform itself of where the executables to use are. This configuration found must be set before MetaPathways is run or failures will occurs. Generally the path to the configuration file will be /MetaPathwaysPath/MetaPathways_Python/config/ which will include a file named template_config.txt. This file must be updated with the correct executable paths for MetaPathways to run.
+
+![EXCONFIG](http://imgur.com/SWBb0gA)
 
 #####  *For Mac OS X*
 1. Download the Python codebase found [here](https://dl.dropboxusercontent.com/u/165423087/MetaPathways2/mac/mac.zip) and the MetaPathways2.dmg file which is found [here]().
