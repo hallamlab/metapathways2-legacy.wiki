@@ -39,14 +39,6 @@ Details regarding MetaPathways v1.0 can be found in it's [associated publication
 
 ![MP_image](http://i.imgur.com/vRn0jsf.png)
 
-***ANNOTATE ORFS***
-***PATHOLOGIC INPUT***
-***CREATE GENBANK FILE***
-***CREATE ANNOT REPORTS***
-***MLTREEMAP CALCULATION***
-***BUILD ePGDB***
-***COMPUTE RPKM***
-
 ##### *QC and ORF Prediction* 
 MetaPathways is capable of conducting intelligent QC and ORF prediction using GeneMark, Prodigal and carefully written and highly optimized scripts for quality control. 
 ***PREPROCESS INPUT***
@@ -56,15 +48,22 @@ MetaPathways is capable of conducting intelligent QC and ORF prediction using Ge
 
 ##### *Functional and Taxonomic Annotation* 
 Using BLAST and LAST, MetaPathways can be used to conduct sequence homology searches. Backed by Functional and Taxonomic databases listed [here](#reference-databases) ORF and sequence annotation is done. 
-***COMPUTER REFSCORES***
+***COMPUTE REFSCORES***
 ***FUNC SEARCH***
 ***PARSE FUNC SEARCH***
 ***SCAN rRNA***
 ***SCAN tRNA***
+***ANNOTATE ORFS***
 
 ##### *Analysis* 
+***PATHOLOGIC INPUT***
+***CREATE GENBANK FILE***
+***CREATE ANNOT REPORTS***
+***MLTREEMAP CALCULATION***
+***BUILD ePGDB***
+***COMPUTE RPKM***
 
-LCA
+LCA (Create Reports)
 Lowest Common Ancestor (LCA) is an algorithm which identifies to most recent point of speciation divergence between two species using a tree of phylogenies, an example being NCBI's tree of life.
 
 ML-TreeMap 
