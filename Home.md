@@ -191,13 +191,13 @@ An walkthrough on the installation, startup and usage of MetaPathways via the GU
 7. Depending on the Maximum Hits parameters BLAST or LAST will return the top specified number of sequences.
 8. The [BitScoreRatio]() (BSR) is a normalized score for sequence homology comparison. 
 9. Depending on the Minimum Length value, BLAST or LAST will filter the hypothetical ORFs from Prodigal output. All ORFs below the specific value will not be used for the sequence homology search. 
-10. ???
+10. Minimum BLAST/LAST score to be considered as a hit, filtered out in MetaPathways
 11. The Maximum EValue allows the user to set the evalue to use as a parameter for BLAST.
 12. BLAST or LAST can also do rRNA sequence homology searches. Databases which are filed under the taxonomic section of the database directory for MetaPathways will be available for this task. 
-13. ???
-14. ???
+13. Minimum Identity is the minimum similarity to be further processed in MetaPathways
+14. Minimum Bitscore BitScore Ratio, filter for further steps to be considered a biut
 15. Same as 11.
-16. ???
+16. If this flag is on while building the ePGDB in Pathway Tools it will apply Taxonomic Pruning to prune out the pathways in MetaCyc that are seemingly from unrelated organism. For example a pathway a PGDB probably would not allow on the same ePGDB pathways from distantly related organisms. However we are dealing with metagenomic samples this feature is always turned off, instead the WTTD algorithm [cite]() is applied to see such hazards.
 
 #### Stages
 
@@ -219,14 +219,14 @@ An walkthrough on the installation, startup and usage of MetaPathways via the GU
 ![RUN](http://i.imgur.com/x9b3ytc.png)
 
 1. MetaPathways will report the total percentage of the run's completion as a bar.
-2. ??? What does the overwrite do ???
-3. ??? We choose the specific file, from the select input stage? Can you choose multiple files???
+2. Purges all the previous results, which is equivalent to putting redo on all the stages in Stages.
+3. Monitor progress of a certain sample in MetaPathways. 
 4. MetaPathways is built on a variety of executables and programming languages therefore will have many interesting interactions "under the hood". Enable Verbose Run Log to see the outputs of these interactions.
 5. The Execution Summary portion of Run details the in progress components of MetaPathways.
-6. ??? Not sure how this one works
-7. ??? Not sure how this one works
+6. Shows Errors in sequential and cleaned up format in a new window.
+7. Log file is the log file.
 8. MetaPathway stages are display here alongside their current statuses. Symbol explanations can be found below by hovering over the corresponding symbol to view it's tooltip.
-9. ??? Not sure how this one works
+9. The command log  displays all MetaPathways output from it's executables and their interactions.
 
 #### Results
 
@@ -234,10 +234,10 @@ An walkthrough on the installation, startup and usage of MetaPathways via the GU
 
 1. MetaPathways uses the Knowledge Engine data structure to drive multi sample comparisons on KEGG, COG, MetaCyc and Seed taxonomies. Enabling Comparative Mode will allow the user to view these comparisons in real time. A tutorial on Comparative Mode can be found [here](#comparative-mode-1)
 2. The user can select the samples for usage in Comparative Mode using this button.
-3. ???
-4. ???
-5. ???
-6. ???
+3. This bar is for selecting a sample in the non-comparative mode.
+4. Simplify a way of indexing the fasta files for faster access. Is done automatically. Should not be turned on by default.
+5. View results of a certain sample.
+6. The output display.
 
 Depending on the selections carried out in [Stages](#stages-1), the MetaPathways Results section could include ML-TreeMap, tRNA Scan output, rRNA Scan output, LCA output and RPKM values.
 
