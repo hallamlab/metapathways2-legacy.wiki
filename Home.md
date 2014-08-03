@@ -346,10 +346,6 @@ Due to the computational demands of sequence homology searches, MetaPathways all
 8. The operation system (OS) of the specified grid resources' computers. The currently supported options are Linux and MacOSX
 9. The bit type (32 bit or 64 bit) of the specified grid resources' computers.
 
-![DEVIL](http://i.imgur.com/FoEP1Dy.png)
-
-More explanation
-
 ##### Data Export
 
 In MetaPathways it is possible to export the tables from Results in column/table format. 
