@@ -238,11 +238,11 @@ In MetaPathways Stages, each stage will display a tooltip detailing information 
 
 *CREATE GENBANK FILE*
 
-*CREATE ANNOT REPORTS*
+***CREATE ANNOT REPORTS***
 
-*MLTREEMAP CALCULATION*
+***MLTREEMAP CALCULATION***
 
-*BUILD ePGDB*
+***BUILD ePGDB***
 
 *COMPUTE RPKM*
 
