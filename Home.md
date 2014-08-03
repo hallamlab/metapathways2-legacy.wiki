@@ -40,28 +40,13 @@ Details regarding MetaPathways v1.0 can be found in it's [associated publication
 ![MP_image](http://i.imgur.com/vRn0jsf.png)
 
 ##### *QC and ORF Prediction* 
-MetaPathways is capable of conducting intelligent QC and ORF prediction using GeneMark, Prodigal and carefully written and highly optimized scripts for quality control. 
-***PREPROCESS INPUT***
-***ORF PREDICTION***
-***ORF TO AMINO***
-***FILTER AMINOS***
+MetaPathways is capable of conducting intelligent QC and ORF prediction using GeneMark, Prodigal and carefully written and highly optimized scripts for quality control. The following MetaPathways stages are included in this step: ***PREPROCESS INPUT***, ***ORF PREDICTION***, ***ORF TO AMINO*** and ***FILTER AMINOS***.
 
 ##### *Functional and Taxonomic Annotation* 
-Using BLAST and LAST, MetaPathways can be used to conduct sequence homology searches. Backed by Functional and Taxonomic databases listed [here](#reference-databases) ORF and sequence annotation is done. 
-***COMPUTE REFSCORES***
-***FUNC SEARCH***
-***PARSE FUNC SEARCH***
-***SCAN rRNA***
-***SCAN tRNA***
-***ANNOTATE ORFS***
+Using BLAST and LAST, MetaPathways can be used to conduct sequence homology searches. Backed by Functional and Taxonomic databases listed [here](#reference-databases) ORF and sequence annotation is done. The following MetaPathways stages are included in this step: ***COMPUTE REFSCORES***, ***FUNC SEARCH***, ***PARSE FUNC SEARCH***, ***SCAN rRNA***, ***SCAN tRNA*** and ***ANNOTATE ORFS***.
 
 ##### *Analysis* 
-***PATHOLOGIC INPUT***
-***CREATE GENBANK FILE***
-***CREATE ANNOT REPORTS***
-***MLTREEMAP CALCULATION***
-***BUILD ePGDB***
-***COMPUTE RPKM***
+The following MetaPathways stages are included in this step: ***PATHOLOGIC INPUT***, ***CREATE GENBANK FILE***, ***CREATE ANNOT REPORTS***, ***MLTREEMAP CALCULATION***, ***BUILD ePGDB*** and ***COMPUTE RPKM***
 
 LCA (Create Reports)
 Lowest Common Ancestor (LCA) is an algorithm which identifies to most recent point of speciation divergence between two species using a tree of phylogenies, an example being NCBI's tree of life.
