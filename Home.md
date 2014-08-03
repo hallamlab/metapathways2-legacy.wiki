@@ -23,13 +23,11 @@
 * a **master-worker model** is implemented task management allowing users to scavenge computational results from a number of worker grids in an ad hoc, asynchronous, distributed network
 * **refinements and bug fixes** to the underlying Python code
 
-Technical details of the master-worker algorithm and Knowledge Engine data structures can be found in its associated publication: 
-* [Hanson _et al._, _MetaPathways v2.0: A master-worker model for environmental Pathway/Genome Database construction on grids and clouds_, Proceedings of the 2014 IEEE Conference on Computational Intelligence in Bioinformatics and Computational Biology (CIBCB 2014), Honolulu, HI, USA, May 21-24, 2014.](http://ieeexplore.ieee.org/xpl/articleDetails.jsp?arnumber=6845516)
+Technical details of the master-worker algorithm and Knowledge Engine data structures can be found in its [associated publication](): 
 
 **MetaPathways v1.0** is available on the [HallamLab GitHub](https://github.com/hallamlab/MetaPathways) with the associated wiki found [here](https://github.com/hallamlab/MetaPathways/wiki).
 
-Details regarding MetaPathways v1.0 can be found in it's associated publication:
-* [citation required](http://www.biomedcentral.com/content/pdf/1471-2105-14-202.pdf)
+Details regarding MetaPathways v1.0 can be found in it's [associated publication]():
 
 #### MetaPathways Technical Overview
 
@@ -214,6 +212,25 @@ An walkthrough on the installation, startup and usage of MetaPathways via the GU
 6. If Redo is selected for a MetaPathways stage, MetaPathways will compute the stage, regardless of any prior computational work that may have been done on behalf of a particular stage.
 7. Due to the complexity of the BLAST algorithm, BLAST can become an enormous bottleneck in computational calculations. To remedy this, MetaPathways offers the ability to configure grid computing resources to speed up BLAST homology searches. A tutorial on how MetaPathways offers this feature can be found [here](#setting-up-multiple-grids-1).
 
+In MetaPathways Stages, each stage will display a tooltip detailing information regarding the stage when hovered over. The tooltips are as follows:
+
+*PREPROCESS INPUT*
+ORF PREDICTION
+ORF TO AMINO
+FILTER AMINOS
+COMPUTER REFSCORES
+FUNC SEARCH
+PARSE FUNC SEARCH
+SCAN rRNA
+SCAN tRNA
+ANNOTATE ORFS
+PATHOLOGIC INPUT
+CREATE GENBANK FILE
+CREATE ANNOT REPORTS
+MLTREEMAP CALCULATION
+BUILD ePGDB
+COMPUTE RPKM
+
 #### Run
 
 ![RUN](http://i.imgur.com/x9b3ytc.png)
@@ -390,3 +407,7 @@ BLAST BITSCORE RATIO
 
 COG PAPERS
 REFSEQ PAPERS
+
+* [Hanson _et al._, _MetaPathways v2.0: A master-worker model for environmental Pathway/Genome Database construction on grids and clouds_, Proceedings of the 2014 IEEE Conference on Computational Intelligence in Bioinformatics and Computational Biology (CIBCB 2014), Honolulu, HI, USA, May 21-24, 2014.](http://ieeexplore.ieee.org/xpl/articleDetails.jsp?arnumber=6845516)
+
+* [citation required](http://www.biomedcentral.com/content/pdf/1471-2105-14-202.pdf)
