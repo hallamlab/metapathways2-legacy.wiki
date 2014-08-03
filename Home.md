@@ -39,11 +39,28 @@ Details regarding MetaPathways v1.0 can be found in it's [associated publication
 
 ![MP_image](http://i.imgur.com/vRn0jsf.png)
 
+***ANNOTATE ORFS***
+***PATHOLOGIC INPUT***
+***CREATE GENBANK FILE***
+***CREATE ANNOT REPORTS***
+***MLTREEMAP CALCULATION***
+***BUILD ePGDB***
+***COMPUTE RPKM***
+
 ##### *QC and ORF Prediction* 
 MetaPathways is capable of conducting intelligent QC and ORF prediction using GeneMark, Prodigal and carefully written and highly optimized scripts for quality control. 
+***PREPROCESS INPUT***
+***ORF PREDICTION***
+***ORF TO AMINO***
+***FILTER AMINOS***
 
 ##### *Functional and Taxonomic Annotation* 
 Using BLAST and LAST, MetaPathways can be used to conduct sequence homology searches. Backed by Functional and Taxonomic databases listed [here](#reference-databases) ORF and sequence annotation is done. 
+***COMPUTER REFSCORES***
+***FUNC SEARCH***
+***PARSE FUNC SEARCH***
+***SCAN rRNA***
+***SCAN tRNA***
 
 ##### *Analysis* 
 
@@ -215,36 +232,78 @@ An walkthrough on the installation, startup and usage of MetaPathways via the GU
 In MetaPathways Stages, each stage will display a tooltip detailing information regarding the stage when hovered over. The tooltips are as follows:
 
 ***PREPROCESS INPUT***
+Process step filters out the contigs based on the minimum length, presence of abmiguous nucelotide positions.
+The resulting filtered sequences are made available into the folder "preprocessed"
 
 ***ORF PREDICTION***
+The filtered nucleotide sequences are used as input to a gene prediction algorithm, currently prodigal, to detect the gene coding regions.
+The output of the prodigal run is a set of untranslated and translated (into amino acid sequences). The resulting files are available in the "orf_prediction" folder. 
 
 ***ORF TO AMINO***
+The resulting GFF files produced by the gene prediction algorithm in the ORF Prediction step are used to translate into the amino acid sequences.
+The resulting file is in the orf_prediction folder with the extension .faa
 
 ***FILTER AMINOS***
+The amino acid sequences in the folder orf_prediction produced by the GFF to Amino step are filtered by length. Unless the user changes, the default minimum length is 60 amino acid sequences.
+
+The resulting sequences are put in the folder orf_prediction in a file names "samplename".qced.faa
 
 ***COMPUTER REFSCORES***
+The amino acid sequences in the orf_prediction folder are used to do a self blast, which will be used to compute the bit score ratio for the hits.
+
+The resulting files are in the blast_results folder in a file named with a .refscore.algorithm (where algorith is LAST/BLAST depending on the algoirthm) extension 
 
 ***FUNC SEARCH***
+The filtered sequences "samplename".qced.faa, in the folder orf_prediction, are used to BLAST/LAST against the functional reference database sequences, such as, MetaCyc, RefSeq, COG, KEGG, SEED, etc.
+
+This step of the computation can be done using multiple girds (to use batch processing system)
+
+The results are put in a tabular form in the folder blast_results, with individual files for each of the databases. The files are named as "samplename.dbname.algorithmout"
 
 ***PARSE FUNC SEARCH***
+The BLAST/LAST results in the tabular form dropped in the folder blast_results folder are parsed to find out the BLAST/LAST hits for individual ORF with the minimum bit score ratio or e-value specified.
+
+The parsed results are put in the blast_results folder, with individual files for each of the databases. The files are named as "samplename.dbname.algorithmout.parse.dtxt"
 
 ***SCAN rRNA***
+The nuceoltide sequences in the "preprocessed" folder in the step Preprocess FASTA are blasted against the selected rRNA databases such as silva, lsu and greengene. The hits with high bit scores are flagged as rRNA and the resulting taxonomy from the databases are assigned.
+The results from this step are put in the results/rRNA folder, with one tsv file for each rRNA database;
 
 ***SCAN tRNA***
+The filtered nucleotide sequences, in the preprocessed folder produced in the Preprocess FASTA step are scanned with tRNA-Scan to find the tRNAs
+
+The results are put in the results/tRNA folder
 
 ***ANNOTATE ORFS***
+Based on the annotations created, for the ORFs, in the Annote step the input for Pathologic (the pathway prediction algorithm in the Pathway Tools software) are computed.
+
+The resulting input files for the Pathologic are in the ptools folder (4 files)
 
 ***PATHOLOGIC INPUT***
+The functional and taxonomic annotations created for the individual ORFs are used to create genbank files for each of the samples.
+
+The outputs are dropped in the genbank folder in files with .gbk extension.
 
 ***CREATE GENBANK FILE***
+The functional and taxonomic annotations created for the individual ORFs are used to create genbank files for each of the samples.
+
+The outputs are dropped in the genbank folder in files with .gbk extension.
 
 ***CREATE ANNOT REPORTS***
+Report tables summarizing and listing the functional and taxonomic annotation for all the ORFs in a sample are computed.
+The results are dropped in the folder results/annotation_table
 
 ***MLTREEMAP CALCULATION***
+ MLTreeMap step searches for a set of 40 universally present COGs as marker genes and taxonomically identifies some sequences as coming from some taxons in the Tree of Life.
 
 ***BUILD ePGDB***
+The pathway prediction algorithm, Pathologic in the Pathway Tools software, is run with the folder ptools as the input. The result of this step is an ePGDB (environmental pathway genome database).
+The resulting ePGDB is in the ~/ptools-local/pgdbs/user folder. They can be viewed using the Pathway Tools software.
 
 ***COMPUTE RPKM***
+Based on the avialability of the sam files, in the folder results/rpkm resutling from the bwa run to recrut the short reads into the contigs the read per kilobase per milliion (RPKM) value for each orf is computed.
+
+The results are dropped in the results/rpkm folder are used by the tool for reporting RPKM values values. 
 
 #### Run
 
