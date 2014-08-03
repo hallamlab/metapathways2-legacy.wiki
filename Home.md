@@ -214,29 +214,29 @@ An walkthrough on the installation, startup and usage of MetaPathways via the GU
 
 In MetaPathways Stages, each stage will display a tooltip detailing information regarding the stage when hovered over. The tooltips are as follows:
 
-*PREPROCESS INPUT*
+***PREPROCESS INPUT***
 
-*ORF PREDICTION*
+***ORF PREDICTION***
 
-*ORF TO AMINO*
+***ORF TO AMINO***
 
-*FILTER AMINOS*
+***FILTER AMINOS***
 
-*COMPUTER REFSCORES*
+***COMPUTER REFSCORES***
 
-*FUNC SEARCH*
+***FUNC SEARCH***
 
-*PARSE FUNC SEARCH*
+***PARSE FUNC SEARCH***
 
-*SCAN rRNA*
+***SCAN rRNA***
 
-*SCAN tRNA*
+***SCAN tRNA***
 
-*ANNOTATE ORFS*
+***ANNOTATE ORFS***
 
-*PATHOLOGIC INPUT*
+***PATHOLOGIC INPUT***
 
-*CREATE GENBANK FILE*
+***CREATE GENBANK FILE***
 
 ***CREATE ANNOT REPORTS***
 
@@ -244,7 +244,7 @@ In MetaPathways Stages, each stage will display a tooltip detailing information 
 
 ***BUILD ePGDB***
 
-*COMPUTE RPKM*
+***COMPUTE RPKM***
 
 
 #### Run
