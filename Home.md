@@ -180,20 +180,20 @@ An walkthrough on the installation, startup and usage of MetaPathways via the GU
 
 ![PARAMETERS](http://i.imgur.com/jTPR1iW.png)
 
-1. Based on the Minimum Length value, MetaPathways will filter the sequences in the files chosen in [Stages](#stages-1) based on a length. All sequences below the Minimum Length value will not be used in subsequent MetaPathways computation.
-2. If Delete Replicates is selected to be "yes", then MetaPathways will delete duplicate sequences on a per sample pool basis. In other words MetaPathways will stitch together all the input files then delete duplicates found in the total pool.
-3. ORF Prediction in MetaPathways can be done for both eukaryotic and prokaryotic organisms with [GeneMark](http://exon.gatech.edu/GeneMark/) and [Prodigal](http://prodigal.ornl.gov/) executables respectively.
+1. Based on the **Minimum Length** value, MetaPathways will filter the sequences in the files chosen in [Stages](#stages-1) based on a length. All sequences below the Minimum Length value will not be used in subsequent MetaPathways computation.
+2. If **Delete Replicates** is selected to be "yes", then MetaPathways will delete duplicate sequences on a per sample pool basis. In other words MetaPathways will stitch together all the input files then delete duplicates found in the total pool.
+3. **ORF Prediction** in MetaPathways can be done for both eukaryotic and prokaryotic organisms with [GeneMark](http://exon.gatech.edu/GeneMark/) and [Prodigal](http://prodigal.ornl.gov/) executables respectively.
 4. MetaPathways will filter sequences for ORF prediction based on a specified Minimum Length. Sequences below this threshold will not be used for Prodigal/GeneMark ORF predictions.
 5. Of the databases provided in Setup part 4, MetaPathways can conduct a sequence homology search using the algorithm chosen in Section 6. For ORF Annotation BLAST and LAST can use databases from both functional and taxonomic sections of the database directory. This step may be computationally intensive so it is suggested that if grid resources are available, they are used to speed up the homology search as discussed in Stages Section 7
 6. BLAST or LAST can be chosen as the executable for sequence homology search. Subsequent sections (7,8,9,10,11) refer to the parameters fed to the BLAST or LAST executables.
-7. Depending on the Maximum Hits parameters BLAST or LAST will return the top specified number of sequences.
-8. The [BitScoreRatio]() (BSR) is a normalized score for sequence homology comparison. 
-9. Depending on the Minimum Length value, BLAST or LAST will filter the hypothetical ORFs from Prodigal output. All ORFs below the specific value will not be used for the sequence homology search. 
-10. Minimum BLAST/LAST score to be considered as a hit, filtered out in MetaPathways
-11. The Maximum EValue allows the user to set the evalue to use as a parameter for BLAST.
+7. Depending on the **Maximum Hits** parameters BLAST or LAST will return the top specified number of sequences.
+8. The **[BitScoreRatio]()** (BSR) is a normalized score for sequence homology comparison. 
+9. Depending on the **Minimum Length** value, BLAST or LAST will filter the hypothetical ORFs from Prodigal output. All ORFs below the specific value will not be used for the sequence homology search. 
+10. **Minimum BLAST/LAST Score** to be considered as a hit, filtered out in MetaPathways
+11. The **Maximum EValue** allows the user to set the evalue to use as a parameter for BLAST.
 12. BLAST or LAST can also do rRNA sequence homology searches. Databases which are filed under the taxonomic section of the database directory for MetaPathways will be available for this task. 
-13. Minimum Identity is the minimum similarity to be further processed in MetaPathways
-14. Minimum Bitscore BitScore Ratio, filter for further steps to be considered a biut
+13. **Minimum Identity** is the minimum similarity to be further processed in MetaPathways
+14. **Minimum Bitscore** BitScore Ratio, filter for further steps to be considered a biut
 15. Same as 11.
 16. If this flag is on while building the ePGDB in Pathway Tools it will apply Taxonomic Pruning to prune out the pathways in MetaCyc that are seemingly from unrelated organism. For example a pathway a PGDB probably would not allow on the same ePGDB pathways from distantly related organisms. However we are dealing with metagenomic samples this feature is always turned off, instead the WTTD algorithm [cite]() is applied to see such hazards.
 
@@ -207,9 +207,9 @@ An walkthrough on the installation, startup and usage of MetaPathways via the GU
  * fasta: fasta, fna, faa and fsa file extensions are all available under the fasta file extension in MetaPathways.
  * gbk-annotated: gbk
  * gbk-unannotated: gbk 
-4. If Run is selected for a MetaPathways stage, MetaPathways will only compute the stage if the stage had not already been computed. Therefore if MetaPathways had already been given this stage to compute at an earlier time, then the same stage would not be computed again for optimization reasons.
-5. If Skip is selected for a MetaPathways stage, MetaPathways will not compute the stage.
-6. If Redo is selected for a MetaPathways stage, MetaPathways will compute the stage, regardless of any prior computational work that may have been done on behalf of a particular stage.
+4. If **Run** is selected for a MetaPathways stage, MetaPathways will only compute the stage if the stage had not already been computed. Therefore if MetaPathways had already been given this stage to compute at an earlier time, then the same stage would not be computed again for optimization reasons.
+5. If **Skip** is selected for a MetaPathways stage, MetaPathways will not compute the stage.
+6. If **Redo** is selected for a MetaPathways stage, MetaPathways will compute the stage, regardless of any prior computational work that may have been done on behalf of a particular stage.
 7. Due to the complexity of the BLAST algorithm, BLAST can become an enormous bottleneck in computational calculations. To remedy this, MetaPathways offers the ability to configure grid computing resources to speed up BLAST homology searches. A tutorial on how MetaPathways offers this feature can be found [here](#setting-up-multiple-grids-1).
 
 In MetaPathways Stages, each stage will display a tooltip detailing information regarding the stage when hovered over. The tooltips are as follows:
@@ -245,7 +245,6 @@ In MetaPathways Stages, each stage will display a tooltip detailing information 
 ***BUILD ePGDB***
 
 ***COMPUTE RPKM***
-
 
 #### Run
 
