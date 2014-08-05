@@ -146,7 +146,7 @@ To use a database for rRNA Annotation, it must be placed within the `taxonomic` 
 
 ## Running MetaPathways with a GUI
 
-The MetaPathways GUI is a Python based application written using the QT framework. It consists of 5 tabs from which to navigate MetaPathways. The 5 tabs, their options and effects are discussed below.
+The MetaPathways GUI is a Python based application written using the [QT framework](http://qt.digia.com/). It consists of 5 tabs from which to navigate MetaPathways. The 5 tabs, their options and effects are discussed below.
 An walkthrough on the installation, startup and usage of MetaPathways via the GUI can be found [here](#metapathways-gui-example).
 
 ###### [Setup](#setup-1)
