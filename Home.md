@@ -114,11 +114,11 @@ Furthermore in order for MetaPathways to run, the following dependencies must be
 [Python 2.7](https://www.python.org/download/releases/2.7/), 
 [Pathway Tools](http://biocyc.org/download.shtml)
 
-**Note.** Reference protein or RNA databases **are not** included in the MetaPathways downloads due to their ever growing size, however advice and details for obtaining databases for MetaPathways can be found [here](#obtaining-different-protein-sequence-databases-1).
+**Note :** Reference protein or RNA databases **are not** included in the MetaPathways downloads due to their ever growing size, however advice and details for obtaining databases for MetaPathways can be found [here](#obtaining-different-protein-sequence-databases-1).
 
-**Note.** MetaPathways also requires a variety of executables in order to run. MetaPathways comes with the executables as part of the Python code download. A list of the executables used in MetaPathways can be found below in Configurations.
+**Note :** MetaPathways also requires a variety of executables in order to run. MetaPathways comes with the executables as part of the Python code download. A list of the executables used in MetaPathways can be found below in Configurations.
 
-**Note.** Aside from these executables MetaPathways also requires that the database directories are [formatted in a specific manner](#reference-databases-1).
+**Note :** Aside from these executables MetaPathways also requires that the database directories are [formatted in a specific manner](#reference-databases-1).
 
 #### Configuration
 
@@ -140,7 +140,7 @@ To use a database for ORF Annotation, said database must be placed within the `f
 
 To use a database for rRNA Annotation, it must be placed within the `taxonomic` folder. If it is unformatted, MetaPathways2 will automatically format the database and place the formatted database files into the `taxonomic/formatted` folder. (So, if you have already formatted database files, you simply have to place the formatted files into the `taxonomic/formatted` folder, and ensure that the original database file sits within the `taxonomic` folder for MetaPathways2 to pick it up and begin using it immediately without formatting it again).
 
-*Note:* This `blastDB` folder does not have to sit with the Python code, as long as you've specified a folder for the setup , it will happily work (in case you like to keep your databases in one particular hard drive and the like).
+*Note :* This `blastDB` folder does not have to sit with the Python code, as long as you've specified a folder for the setup , it will happily work (in case you like to keep your databases in one particular hard drive and the like).
 
 #### Tips and Tricks
 * On most systems the location of `Python` is locatable by the `$PATH` variable. The command `which` can be used on most systems to locate them:
