@@ -43,7 +43,7 @@ Details regarding MetaPathways v1.0 can be found in it's [associated publication
 MetaPathways is capable of conducting intelligent QC and ORF prediction using GeneMark, Prodigal and carefully written and highly optimized scripts for quality control. The following MetaPathways stages are included in this step: ***PREPROCESS INPUT***, ***ORF PREDICTION***, ***ORF TO AMINO*** and ***FILTER AMINOS***.
 
 ##### *Functional and Taxonomic Annotation* 
-Using BLAST and LAST, MetaPathways can be used to conduct sequence homology searches. Backed by Functional and Taxonomic databases listed [here](#reference-databases) ORF and sequence annotation is done. The following MetaPathways stages are included in this step: ***COMPUTE REFSCORES***, ***FUNC SEARCH***, ***PARSE FUNC SEARCH***, ***SCAN rRNA***, ***SCAN tRNA*** and ***ANNOTATE ORFS***.
+Using (B)LAST, MetaPathways can be used to conduct sequence homology searches. Backed by Functional and Taxonomic databases listed [here](#reference-databases) ORF and sequence annotation is done. The following MetaPathways stages are included in this step: ***COMPUTE REFSCORES***, ***FUNC SEARCH***, ***PARSE FUNC SEARCH***, ***SCAN rRNA***, ***SCAN tRNA*** and ***ANNOTATE ORFS***.
 
 ##### *Analysis* 
 The following MetaPathways stages are included in this step: ***PATHOLOGIC INPUT***, ***CREATE GENBANK FILE***, ***CREATE ANNOT REPORTS***, ***MLTREEMAP CALCULATION***, ***BUILD ePGDB*** and ***COMPUTE RPKM***
@@ -167,7 +167,7 @@ An walkthrough on the installation, startup and usage of MetaPathways via the GU
 1. MetaPathways needs to know where the Python executable is installed on the computer. For Linux and Mac OS X machines this is generally /usr/bin/python
 2. The path to the pgdb folder is required by MetaPathways. This path is found inside the Pathway Tools directory and is generally ~/ptools/ptools-local/pgdbs/user
 3. This field requires the root directory of the MetaPathways Python installation. This is generally ~/MetaPathways_Python
-4. This path corresponds to the databases required by MetaPathways for BLAST and LAST. The root directory of the database directory is required while the directories themselves should be formatted according to [this structure](#reference-databases-1). The path should generally take the form of ~/blastDB
+4. This path corresponds to the databases required by MetaPathways for (B)LAST and LAST. The root directory of the database directory is required while the directories themselves should be formatted according to [this structure](#reference-databases-1). The path should generally take the form of ~/blastDB
 5. This path is to the Pathway Tools executable which is generally ~/pathway-tools/pathway-tools
 
 #### Parameters
@@ -226,7 +226,7 @@ The amino acid sequences in the folder orf_prediction produced by the GFF to Ami
 The resulting sequences are put in the folder orf_prediction in a file names "samplename".qced.faa
 
 ***COMPUTER REFSCORES***
-The amino acid sequences in the orf_prediction folder are used to do a self blast, which will be used to compute the bit score ratio for the hits.
+The amino acid sequences in the orf_prediction folder are used to do a self BLAST, which will be used to compute the bit score ratio for the hits.
 
 The resulting files are in the blast_results folder in a file named with a .refscore.algorithm (where algorith is LAST/BLAST depending on the algoirthm) extension 
 
