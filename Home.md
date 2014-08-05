@@ -358,7 +358,7 @@ Due to the computational demands of sequence homology searches, MetaPathways all
 6. **SSH key file** should be a path to the file which contains the SSH key for the head node of the grid resource. This is to allow SSH to the head-node without the burden of security checks each login. The path should take the form /path/to/ssh/key.
 7. The **Option String** is the string of configuration keys for the head node prior to launching a BLAST/LAST job. An example of an Option String would be ??????????????????????
 8. The **Operation System** (OS) of the specified grid resources' computers. The currently supported options are Linux and Mac OS X
-9. The *System Bit Type** is wether the grid computers are running 32 bit or 64 bit OSs.
+9. The **System Bit Type** is wether the grid computers are running 32 bit or 64 bit OSs.
 
 ##### Data Export
 
