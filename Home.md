@@ -196,20 +196,20 @@ An walkthrough on the installation, startup and usage of MetaPathways via the GU
 ![STAGES](http://i.imgur.com/mK2BdIX.png)
 
 1. This path corresponds to the directory which holds the inputs for the a MetaPathways run. Only the root directory is required, therefore the path should generally look like this ~/files.
-2. The output directory path should be here. The directory must be pre-existing for MetaPathways to generate outputs. The form of the path is generally ~/output
+2. The output directory path should be here. The directory must be pre-existing for MetaPathways to generate outputs. The form of the path is generally ~/output.
 3. Using this button it is possible to narrow the number of inputs based on file extensions. MetaPathways accepts three general file extensions in a case insensitive format: fasta, gbk-annotated and gbk-unannotated. 
  * fasta: fasta, fna, faa and fsa file extensions are all available under the fasta file extension in MetaPathways.
  * gbk-annotated: gbk
  * gbk-unannotated: gbk 
 4. If **Run** is selected for a MetaPathways stage, MetaPathways will only compute the stage if the stage had not already been computed. Therefore if MetaPathways had already been given this stage to compute at an earlier time, then the same stage would not be computed again for optimization reasons.
 5. If **Skip** is selected for a MetaPathways stage, MetaPathways will not compute the stage.
-6. If **Redo** is selected for a MetaPathways stage, MetaPathways will compute the stage, regardless of any prior computational work that may have been done on behalf of a particular stage.
-7. Due to the complexity of the BLAST algorithm, BLAST can become an enormous bottleneck in computational calculations. To remedy this, MetaPathways offers the ability to configure grid computing resources to speed up BLAST homology searches. A tutorial on how MetaPathways offers this feature can be found [here](#setting-up-multiple-grids-1).
+6. If **Redo** is selected for a MetaPathways stage, MetaPathways will compute the stage, regardless of any prior computational work that may have been done on behalf of the stage.
+7. Due to the complexity of the (B)LAST algorithm, (B)LAST can become an enormous computational bottleneck. To remedy this, MetaPathways offers the ability to configure grid computing resources to speed up (B)LAST homology searches. A tutorial on how MetaPathways offers this feature can be found [here](#setting-up-multiple-grids-1) while implementation details can be found in the MetaPathways v2.0 paper.
 
 In MetaPathways Stages, each stage will display a tooltip detailing information regarding the stage when hovered over. The tooltips are as follows:
 
 ***PREPROCESS INPUT***
-Process step filters out the contigs based on the minimum length, presence of abmiguous nucelotide positions.
+Process step filters out the contigs based on the minimum length, presence of ambiguous nucleotide positions.
 The resulting filtered sequences are made available into the folder "preprocessed"
 
 ***ORF PREDICTION***
@@ -286,13 +286,13 @@ The results are dropped in the results/rpkm folder are used by the tool for repo
 
 ![RUN](http://i.imgur.com/x9b3ytc.png)
 
-1. MetaPathways will report the total percentage of the run's completion as a bar.
-2. Purges all the previous results, which is equivalent to putting redo on all the stages in Stages.
-3. Monitor progress of a certain sample in MetaPathways. 
-4. MetaPathways is built on a variety of executables and programming languages therefore will have many interesting interactions "under the hood". Enable Verbose Run Log to see the outputs of these interactions.
-5. The Execution Summary portion of Run details the in progress components of MetaPathways.
-6. Shows Errors in sequential and cleaned up format in a new window.
-7. Log file is the log file.
+1. MetaPathways will visualize the total percentage of the run's completion as a bar.
+2. Purges all the previous results, which is equivalent to selecting Redo on all the stages in Stages.
+3. Monitor progress of a specific sample in a MetaPathways run. 
+4. MetaPathways is built on a variety of executables and programming languages therefore will have many interesting interactions "under the hood". Enable **Verbose Run Log** to see the outputs of these interactions.
+5. The **Execution Summary** portion of Run details the in progress components of MetaPathways.
+6. **Shows Errors** will display all errors encountered by MetaPathways in sequential format in a popup window.
+7. **Log file** is the real-time log file.
 8. MetaPathway stages are display here alongside their current statuses. Symbol explanations can be found below by hovering over the corresponding symbol to view it's tooltip.
 9. The command log  displays all MetaPathways output from it's executables and their interactions.
 
@@ -300,36 +300,14 @@ The results are dropped in the results/rpkm folder are used by the tool for repo
 
 ![RESULTS](http://i.imgur.com/lVeIbgJ.png)
 
-1. MetaPathways uses the Knowledge Engine data structure to drive multi sample comparisons on KEGG, COG, MetaCyc and Seed taxonomies. Enabling Comparative Mode will allow the user to view these comparisons in real time. A tutorial on Comparative Mode can be found [here](#comparative-mode-1)
-2. The user can select the samples for usage in Comparative Mode using this button.
+1. MetaPathways uses the Knowledge Engine data structure to drive multi sample comparisons on KEGG, COG, MetaCyc and Seed taxonomies. Enabling **Comparative Mode** will allow the user to view these comparisons in real time. A tutorial on Comparative Mode can be found [here](#comparative-mode-1).
+2. The user can select the samples for usage in **Comparative Mode** using this button.
 3. This bar is for selecting a sample in the non-comparative mode.
 4. Simplify a way of indexing the fasta files for faster access. Is done automatically. Should not be turned on by default.
-5. View results of a certain sample.
+5. View the real-time results of a certain sample.
 6. The output display.
 
-Depending on the selections carried out in [Stages](#stages-1), the MetaPathways Results section could include ML-TreeMap, tRNA Scan output, rRNA Scan output, LCA output and RPKM values.
-
-1. ML-TreeMap
-
-2. (t/r)RNA Scan
-
-3. LCA
-
-4. RPKM
-
-5. ePGDB Export 
-
-> detail what can and cannot be exported in MetaPathways
-
 Unfortunately not all of MetaPathways output can be exported, a tutorial on exporting output from Results can be found [here](#data-export).
-
-## Running MetaPathways With a Shell
-A tutorial on how to take advantage of MetaPathway's features via the command line is available [here]().
-MetaPathways does not explicitly require the GUI to run the underlying code. You may run the pipeline directly by configuring your template_config.txt and template_param.txt files with desired parameters, and then issue the following commands at the folder where MetaPathways.py sits : 
-
-`python MetaPathways.py -c template_config.txt -p template_param.txt -i /path/to/input/folder -o /path/to/output/folder -v -r overlay/overwrite`
-
-Veterans of MetaPathways may be familiar with this format, as it hasn't changed at all. If this all seems rather abstract, please visit [this document](https://github.com/hallamlab/MetaPathways/wiki/MetaPathways-v1.0-Installation#wiki-5-configuring-the-template_configtxt).
 
 ## Examples Tutorials and Walkthroughs
 ###### [Sample Input/Output](#sample-inputoutput)
