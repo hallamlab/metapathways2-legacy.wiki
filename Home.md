@@ -15,21 +15,20 @@
 
 ## Overview
 
-[MetaPathways Technical Overview](#metapathways-technical-overview)
-
 **MetaPathways v2.0** is a genomic analysis pipeline for the annotation and analysis for environmental sequence information. Version 2.0 has a number of improvements over our previous pipeline, including:
 * a **graphical user interface (GUI)** for easier setup and process monitoring
 * interactive data **visualization and sub-setting** via a **custom Knowledge Engine data** structure
 * a **master-worker model** is implemented task management allowing users to scavenge computational results from a number of worker grids in an ad hoc, asynchronous, distributed network
 * **refinements and bug fixes** to the underlying Python code
 
-Technical details of the master-worker algorithm and Knowledge Engine data structures can be found in its [associated publication](): 
+Technical details of the master-worker algorithm and Knowledge Engine data structures can be found in its [associated publication](#references-1): 
 
 **MetaPathways v1.0** is available on the [HallamLab GitHub](https://github.com/hallamlab/MetaPathways) with the associated wiki found [here](https://github.com/hallamlab/MetaPathways/wiki).
+Details regarding MetaPathways v1.0 can be found in it's [associated publication](#references-1):
 
-Details regarding MetaPathways v1.0 can be found in it's [associated publication]():
+![MP_image](http://i.imgur.com/vRn0jsf.png)
 
-#### MetaPathways Technical Overview
+MetaPathways is composed of 5 rough steps which together include all the pipeline stages performed. The 5 stages are:
 
 ###### [QC and ORF Prediction](#qc-and-orf-prediction-1)
 ###### [Functional and Taxonomic Annotation](#functional-and-taxonomic-annotation-1)
@@ -37,28 +36,43 @@ Details regarding MetaPathways v1.0 can be found in it's [associated publication
 ###### [ePGDB Creation](#epgdb-creation-1)
 ###### [Export Pathways](#export-pathways-1)
 
-![MP_image](http://i.imgur.com/vRn0jsf.png)
-
 ##### *QC and ORF Prediction* 
-MetaPathways is capable of conducting intelligent QC and ORF prediction using GeneMark, Prodigal and carefully written and highly optimized scripts for quality control. The following MetaPathways stages are included in this step: ***PREPROCESS INPUT***, ***ORF PREDICTION***, ***ORF TO AMINO*** and ***FILTER AMINOS***.
+MetaPathways is capable of conducting intelligent QC and ORF prediction using GeneMark, Prodigal and carefully written and highly optimized scripts for quality control. The following MetaPathways stages are included in this step: PREPROCESS INPUT, ORF PREDICTION, ORF TO AMINO and FILTER AMINOS.
 
 ##### *Functional and Taxonomic Annotation* 
-Using (B)LAST, MetaPathways can be used to conduct sequence homology searches. Backed by Functional and Taxonomic databases listed [here](#reference-databases) ORF and sequence annotation is done. The following MetaPathways stages are included in this step: ***COMPUTE REFSCORES***, ***FUNC SEARCH***, ***PARSE FUNC SEARCH***, ***SCAN rRNA***, ***SCAN tRNA*** and ***ANNOTATE ORFS***.
+Using (B)LAST, MetaPathways can be used to conduct sequence homology searches backed by Functional and Taxonomic databases listed [here](#reference-databases). Furthermore MetaPathways is capable of conducting ORF and sequence annotation using Prodigal/GeneMark and (B)LAST executables. The following MetaPathways stages are included in this step: COMPUTE REFSCORES, FUNC SEARCH, PARSE FUNC SEARCH, SCAN rRNA, SCAN tRNA and ANNOTATE ORFS.
 
 ##### *Analysis* 
-The following MetaPathways stages are included in this step: ***PATHOLOGIC INPUT***, ***CREATE GENBANK FILE***, ***CREATE ANNOT REPORTS***, ***MLTREEMAP CALCULATION***, ***BUILD ePGDB*** and ***COMPUTE RPKM***
+After ORF prediction and annotation, MetaPathways is capable of analyzing the sample data with a variety of algorithms, which are listed below, to apply taxonomic and functional annotations. The following MetaPathways stages are included in this step: PATHOLOGIC INPUT, CREATE GENBANK FILE, CREATE ANNOT REPORTS, MLTREEMAP CALCULATION, BUILD ePGDB and COMPUTE RPKM.
 
-LCA (Create Reports)
-Lowest Common Ancestor (LCA) is an algorithm which identifies to most recent point of speciation divergence between two species using a tree of phylogenies, an example being NCBI's tree of life.
+LCA 
+Lowest Common Ancestor (LCA) is an algorithm which identifies to most recent point of speciation divergence between two species using a tree of phylogenies, an example being NCBI's tree of life. 
+> Reference Paper
+> Algorithm details
+> Corresponding MetaPathways Stages
 
 ML-TreeMap 
-Maximum Likelihood TreeMaps are a way to identify the most likely phylogenies of sequences using trees. The paper regarding ML-TreeMap can be found [here]() and the project home page is at [http://mltreemap.org/](http://mltreemap.org/).
+Maximum Likelihood TreeMaps are a way to identify the most likely phylogenies of sequences using trees. The paper regarding ML-TreeMap can be found [here](#references-1) and the project home page is at [http://mltreemap.org/](http://mltreemap.org/).
+> Algorithm details
+> Corresponding MetaPathways Stages
+
 
 tRNA Scan
+> Reference Paper
+> Algorithm details
+> Corresponding MetaPathways Stages
+
+rRNA Scan
+> Reference Paper
+> Algorithm details
+> Corresponding MetaPathways Stages
 
 RPKM (Reads per Kilobase Map)
+> Reference Paper
+> Algorithm details
+> Corresponding MetaPathways Stages
 
-"a transcript of 1 RPKM corresponds to approximately one transcript per cell"
+RPKM is a validity check because if we just gave ORF numbers, we don't know how reliable these ORF predictions are. If we had really lucky reads then we can produce good ORFs but if our reads are terrible our ORFs would also be not as great. So lots of reads mitigates the the chance and is a sign of good sequencing.
 
 ![RPKM1](http://i.imgur.com/WeNAGuD.png)
 
@@ -68,16 +82,14 @@ RPKM (Reads per Kilobase Map)
 
 ![RPKM](http://i.imgur.com/rK2S8cM.png)
 
-RPKM is a validity check because if we just gave ORF numbers, we don't know how reliable these ORF predictions are. If we had really lucky reads then we can produce good ORFs but if our reads are terrible our ORFs would also be not as great. So lots of reads mitigates the the chance and is a sign of good sequencing.
-
 ##### *ePGDB Creation* 
 The MetaPathways pipeline consists of five operational stages including (1) Quality control (QC) and open reading frame (ORF) prediction (2) ORF annotation, (3) Modular analysis (4) ePGDB construction, and (5) Pathway Export. Inputs and executables are depicted on the left with corresponding output directories and exported files on the right.
 
 ##### *Export Pathways* 
-
-> What exactly does this mean?
-
-Inspired by Pathway Tools, MetaPathways generates ePGDBs as a final product which enclose genetic, phylogenetic and metabolic information into a standardized format. Unfortunately the full ePGDB is not available for export, a breakdown of what can and cannot be exported can be found [here]().  
+Inspired by Pathway Tools, MetaPathways generates ePGDBs as a final product which enclose genetic, phylogenetic and metabolic information into a standardized format. Unfortunately the full ePGDB is not available for export, a breakdown of what can and cannot be exported can be found [here](#data-export-1).  
+> Reference Paper
+> Algorithm details
+> Corresponding MetaPathways Stages
 
 ## Setup, Installation, Configuration and Maintenance
 ###### [Installing Files](#installing-files-1)
@@ -334,7 +346,7 @@ Here we will be putting some MetaPathways v2.0 cases and tutorials. These will f
 
 ###### [Obtaining Different Protein Sequence Databases](#obtaining-different-protein-sequence-databases)
 ###### [Setting Up Multiple Grids](#setting-up-multiple-grids-1)
-###### [Data Export](#data-export)
+###### [Data Export](#data-export-1)
 ###### [Downstream Analysis](#downstream-analysis)
 ###### [MetaPathways GUI Walkthrough](#metapathways-gui-example)
 ###### [MetaPathways Command Line Example](#metapathways-command-line-example-1)
