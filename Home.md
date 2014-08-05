@@ -309,6 +309,19 @@ The results are dropped in the results/rpkm folder are used by the tool for repo
 
 Unfortunately not all of MetaPathways output can be exported, a tutorial on exporting output from Results can be found [here](#data-export).
 
+## Running MetaPathways With a Shell
+MetaPathways does not explicitly require the GUI to run the underlying code. The pipeline can be run directly by configuring the template_config.txt and template_param.txt files with desired parameters, as specified in [Configurations](#configuration-1), and then issuing the following commands from MetaPathways' root directory. As the shells are different for Unix and Windows OSs, please follow the guide which corresponds to your system's OS.
+
+#### Linux / OS X Users
+> Ask Niels and Kishori to help with this
+
+#### Windows Users
+> Ask Niels and Kishori to help with this
+
+`python MetaPathways.py -c template_config.txt -p template_param.txt -i /path/to/input/folder -o /path/to/output/folder -v -r overlay/overwrite`
+
+Veterans of MetaPathways may be familiar with this format, as it hasn't changed at all. If this all seems rather abstract, please visit [this document](https://github.com/hallamlab/MetaPathways/wiki/MetaPathways-v1.0-Installation#wiki-5-configuring-the-template_configtxt).
+
 ## Examples Tutorials and Walkthroughs
 ###### [Sample Input/Output](#sample-inputoutput)
 ###### [Tutorials, Use Cases and Demonstrations](#tutorials-and-use-cases-1)
