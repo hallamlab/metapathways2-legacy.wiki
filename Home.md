@@ -139,20 +139,19 @@ If you have previously ran MetaPathways2 on your system, you must purge your set
 
 #### Reference Databases
 
-MetaPathways primarily uses COG, KEGG, MetaCyc and RefSeq databases for ORF and RNA annotation. MetaPathways provides full support to these four databases for metagenomic analysis as well as table creation. MetaPathways also uses the LSU and SSU databases of GREENGENES, and the Silva database. A tutorial on obtaining these databases can be found in [Obtaining Different Protein Sequence Databases](#obtaining-different-protein-sequence-databases-1).
+MetaPathways primarily uses COG, KEGG, MetaCyc and RefSeq databases for ORF and RNA annotation. MetaPathways provides full support to these four databases for metagenomic analysis as well as table creation with lesser support for the GREENGENES and Silva databases. A tutorial on obtaining these databases can be found in [Obtaining Different Protein Sequence Databases](#obtaining-different-protein-sequence-databases-1).
 
 To configure the reference databases, the following example structure should be adhered to.
 ![Imgur](http://i.imgur.com/o31yQ4R.png)
 
-To use a database for ORF Annotation, said database must be placed within the `functional` folder. If it is unformatted, MetaPathways2 will automatically format the database and place the formatted database files into the `functional/formatted` folder. (So, if you have already formatted database files, you simply have to place the formatted files into the `functional/formatted` folder, and ensure that the original database file sits within the `functional` folder for MetaPathways2 to pick it up and begin using it immediately without formatting it again).
+To use a database for ORF Annotation, said database must be placed within the `functional` folder. If it is unformatted, MetaPathways2 will automatically format the database and place the formatted database files into the `functional/formatted` folder.
+To use a database for rRNA Annotation, it must be placed within the `taxonomic` folder. If it is unformatted, MetaPathways2 will automatically format the database and place the formatted database files into the `taxonomic/formatted` folder.
 
-To use a database for rRNA Annotation, it must be placed within the `taxonomic` folder. If it is unformatted, MetaPathways2 will automatically format the database and place the formatted database files into the `taxonomic/formatted` folder. (So, if you have already formatted database files, you simply have to place the formatted files into the `taxonomic/formatted` folder, and ensure that the original database file sits within the `taxonomic` folder for MetaPathways2 to pick it up and begin using it immediately without formatting it again).
-
-*Note :* This `blastDB` folder does not have to sit with the Python code, as long as you've specified a folder for the setup , it will happily work (in case you like to keep your databases in one particular hard drive and the like).
+*Note :* This `blastDB` directory may be placed anywhere, as long as the path is specified in [Setup](i#setup-1).
 
 ## Running MetaPathways with a GUI
 
-The MetaPathways GUI is a Python based application written using the [QT framework](http://qt.digia.com/). It consists of 5 tabs from which to navigate MetaPathways. The 5 tabs, their options and effects are discussed below.
+The MetaPathways GUI is a Python and C++ based application written using the [QT framework](http://qt.digia.com/). It consists of 5 tabs from which to navigate MetaPathways. The 5 tabs, their options and effects are discussed below.
 An walkthrough on the installation, startup and usage of MetaPathways via the GUI can be found [here](#metapathways-gui-example).
 
 ###### [Setup](#setup-1)
