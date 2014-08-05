@@ -88,9 +88,11 @@ Inspired by Pathway Tools, MetaPathways generates ePGDBs as a final product whic
 
 #### Installing Files
 
-In order for MetaPathways to operate, the following dependencies must be installed and correctly configured. 
-*[Python 2.7](https://www.python.org/download/releases/2.7/), 
-*[Pathway Tools](http://biocyc.org/download.shtml)
+In order for MetaPathways to operate, the following dependencies must be installed and correctly configured.
+
+** [Python 2.7](https://www.python.org/download/releases/2.7/) **
+
+** [Pathway Tools](http://biocyc.org/download.shtml) **
 
 MetaPathways v2.0 is distributed in two independent parts which can be obtained from the links below:
 
