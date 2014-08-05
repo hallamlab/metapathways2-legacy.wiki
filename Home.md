@@ -89,9 +89,11 @@ Inspired by Pathway Tools, MetaPathways generates ePGDBs as a final product whic
 #### Installing Files
 MetaPathways v2.0 is distributed in two independent parts which can be obtained from the links below:
 
-1. **Python Code** - the latest release can be found on the [HallamLab GitHub]().
+1. **Python Code** - the latest release can be found on the [HallamLab GitHub](https://github.com/kishori82/metapathways2/).
 2. **Graphical User Interface (GUI)** - used to configure and drive pipeline runs, and visualize results.
-The Python code folder contains all the libraries and reference resources for the pipeline for function properties, and can be installed in any directory. In this guide we will default to the user's home directory (~) on Linux and Mac OSX systems. Reference protein or RNA databases **are not** included in the MetaPathways  download due to their ever growing size, however advice and details for obtaining databases for MetaPathways can be found [here](#obtaining-different-protein-sequence-databases-1). The GUI installation guides for Mac OSX, Linux-based and Windows-based distributions can be found [here](#for-mac-osx), [here](#for-linux-based-systems) and [here](#for-windows-based-systems) respectively.
+The Python code folder contains all the libraries and reference resources for the pipeline for function properties, and can be installed in any directory. In this guide we will default to the user's home directory (~) on Linux and Mac OS X systems. The GUI installation guides for Mac OS X, Linux-based and Windows-based distributions can be found [here](#for-mac-osx), [here](#for-linux-based-systems) and [here](#for-windows-based-systems) respectively.
+
+** Note. Reference protein or RNA databases **are not** included in the MetaPathways  download due to their ever growing size, however advice and details for obtaining databases for MetaPathways can be found [here](#obtaining-different-protein-sequence-databases-1).
 
 MetaPathways also requires a variety of executables in order to run. A list of the executables required and where they can be found can be found below in Configurations.
 
