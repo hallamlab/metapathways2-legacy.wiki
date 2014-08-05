@@ -87,6 +87,11 @@ Inspired by Pathway Tools, MetaPathways generates ePGDBs as a final product whic
 ###### [Tips and Tricks](#tips-and-tricks-1)
 
 #### Installing Files
+
+In order for MetaPathways to operate, the following dependencies must be installed and correctly configured. 
+*[Python 2.7](https://www.python.org/download/releases/2.7/), 
+*[Pathway Tools](http://biocyc.org/download.shtml)
+
 MetaPathways v2.0 is distributed in two independent parts which can be obtained from the links below:
 
 1. **Python Code** - the latest source code of the release can be found on the [HallamLab GitHub](https://github.com/kishori82/metapathways2/).
@@ -109,10 +114,6 @@ The Python code folder contains all the libraries and reference resources for th
 
 1. Download the Python codebase found [here](https://dl.dropboxusercontent.com/u/165423087/MetaPathways2/win/win_v2.rar)
 2. Unzip to a folder of your choosing and execute `MetaPathways2.exe` to begin using.
-
-Furthermore in order for MetaPathways to run, the following dependencies must be installed and correctly configured. 
-[Python 2.7](https://www.python.org/download/releases/2.7/), 
-[Pathway Tools](http://biocyc.org/download.shtml)
 
 **Note :** Reference protein or RNA databases **are not** included in the MetaPathways downloads due to their ever growing size, however advice and details for obtaining databases for MetaPathways can be found [here](#obtaining-different-protein-sequence-databases-1).
 
