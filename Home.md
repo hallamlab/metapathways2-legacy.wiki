@@ -126,6 +126,12 @@ The Python code folder contains all the libraries and reference resources for th
 
 MetaPathways requires a machine specific configuration file to inform itself of where the executables to use are. This configuration found must be set before MetaPathways is run or failures will occurs. Generally the path to the configuration file will be /MetaPathwaysPath/MetaPathways_Python/config/ which will include a file named template_config.txt. This file must be updated with the correct executable paths for MetaPathways to run. The default configuration which comes with MetaPathways will generally work but may have to be modified to meet MetaPathways' demands.
 
+MetaPathways comes with the following executables: 
+* BLAST: blastp blastn makeblastdb 
+* LAST: lastal lastdb
+* Prodigal: prodigal
+* Genewise
+
 ![EXCONFIG](http://imgur.com/SWBb0gA.png)
 
 #### Upgrading
