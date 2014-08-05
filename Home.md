@@ -430,4 +430,4 @@ In Comparative Mode ...
 
 * [GENEMARK](http://nar.oxfordjournals.org/content/29/12/2607.long)
 
-* [citation required](http://www.biomedcentral.com/content/pdf/1471-2105-14-202.pdf)
+* [Konwar et al.: MetaPathways: a modular pipeline for constructing pathway/genome databases from environmental sequence information. BMC Bioinformatics 2013 14:202.](http://www.biomedcentral.com/content/pdf/1471-2105-14-202.pdf)
