@@ -351,14 +351,14 @@ Due to the computational demands of sequence homology searches, MetaPathways all
 ![GRIDS](http://i.imgur.com/MBoAu53.png)
 
 1. This option allows the creation and deletion of configured grids using the + and - buttons with selection of a grid resource using the bar.
-2. If Enable Grid Service is checked, then the configured grid resource will always be used for all BLAST/LAST jobs, regardless of which MetaPathway job the BLAST/LAST computation is from.
+2. If **Enable Grid Service** is checked, then the configured grid resource will always be used for all (B)LAST jobs, regardless of which MetaPathway job the (B)LAST computation is from.
 3. This setting specifies the number of jobs allowed by the head node of the grid resource.
-4. The Username is the account name for access to the grid resource.
-5. The Server Address corresponds to the public ip address of the head node of the grid resource.
-6. SSH key file should be a path to the file which contains the SSH key for the head node of the grid resource. This is to allow SSH to the head-node without the burden of security checks each login. The path should take the form /path/to/ssh/key.
-7. The Option String is the string of configuration keys for the head node prior to launching a BLAST/LAST job. An example of an Option String would be ??????????????????????
-8. The operation system (OS) of the specified grid resources' computers. The currently supported options are Linux and Mac OS X
-9. The bit type (32 bit or 64 bit) of the specified grid resources' computers.
+4. The **Username** is the account name for access to the grid resource.
+5. The **Server Address** corresponds to the public ip address of the head node of the grid resource.
+6. **SSH key file** should be a path to the file which contains the SSH key for the head node of the grid resource. This is to allow SSH to the head-node without the burden of security checks each login. The path should take the form /path/to/ssh/key.
+7. The **Option String** is the string of configuration keys for the head node prior to launching a BLAST/LAST job. An example of an Option String would be ??????????????????????
+8. The **Operation System** (OS) of the specified grid resources' computers. The currently supported options are Linux and Mac OS X
+9. The *System Bit Type** is wether the grid computers are running 32 bit or 64 bit OSs.
 
 ##### Data Export
 
@@ -373,7 +373,7 @@ In MetaPathways it is possible to export the tables from Results in column/table
 
 ##### MetaPathways GUI example
 
-In this example we will walk a MacOSX user from the setup of MetaPathways to a single full pass of the pipeline. We shall be using a Regression Test, the input files for which can be found [here](https://github.com/kishori82/metapathways2/tree/master/regtests).
+In this example we will walk a Mac OS X user from the setup of MetaPathways to a single full pass of the pipeline. The input files for the walkthrough are delivered as part of the MetaPathways download as the regtest directory. 
 
 1. Setting up MetaPathways
 
@@ -396,22 +396,20 @@ When selecting the stages, there are three options available: Run, Skip and Redo
 
 ![RunSpecifications](http://i.imgur.com/3kCQDAh.png)
 
-Stay Tuned! In the meantime you may want to check out the repository [mp_tutorial](https://github.com/nielshanson/mp_tutorial/wiki), which contains lots of great information, tutorials, analysis scripts for downstream analysis, and information about environmental sequencing in general.
-
 ##### MetaPathways Command Line example
 
 > Ask Niels and Kishori to go over this part of MetaPathways for me. I don't know the commands.
-
-## Known Issues and Support
-* If there are spaces in paths, the GUI and Python code may break. For now, please ensure there are no spaces in your paths.
-* The Windows version is unable to drive the Python codebase.
-* It is not recommended that the users attempt to use MLTreeMap with this version of MetaPathways released. A better revision is currently in development, and pipeline stages that involve it in this version may be broken.
-* Please file bug reports under the [issues](https://github.com/nielshanson/mp_tutorial/issues) section of the GitHub page.
 
 ##### Comparative Mode
 
 In Comparative Mode ... ??????
 > Ask Niels/Kishori to go over this with me
+
+## Known Issues and Support
+* If there are spaces in paths, the GUI and Python code may break. For now please ensure there are no spaces in your paths.
+* The Windows version is currently unable to drive the Python codebase therefore must be ran through the command line.
+* It is not recommended that the users attempt to use MLTreeMap with this version of MetaPathways released. A better revision is currently in development, and pipeline stages that involve it in this version may be broken.
+* Please file bug reports under the [issues](https://github.com/nielshanson/mp_tutorial/issues) section of the GitHub page.
 
 ## References
 
