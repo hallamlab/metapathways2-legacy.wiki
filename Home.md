@@ -84,7 +84,6 @@ Inspired by Pathway Tools, MetaPathways generates ePGDBs as a final product whic
 ###### [Configuration](#configuration-1)
 ###### [Upgrading](#upgrading)
 ###### [Reference Databases](#reference-databases-1)
-###### [Tips and Tricks](#tips-and-tricks-1)
 
 #### Installing Files
 
@@ -144,16 +143,6 @@ To use a database for ORF Annotation, said database must be placed within the `f
 To use a database for rRNA Annotation, it must be placed within the `taxonomic` folder. If it is unformatted, MetaPathways2 will automatically format the database and place the formatted database files into the `taxonomic/formatted` folder. (So, if you have already formatted database files, you simply have to place the formatted files into the `taxonomic/formatted` folder, and ensure that the original database file sits within the `taxonomic` folder for MetaPathways2 to pick it up and begin using it immediately without formatting it again).
 
 *Note :* This `blastDB` folder does not have to sit with the Python code, as long as you've specified a folder for the setup , it will happily work (in case you like to keep your databases in one particular hard drive and the like).
-
-#### Tips and Tricks
-* On most systems the location of `Python` is locatable by the `$PATH` variable. The command `which` can be used on most systems to locate them:
-```{bash}
-$ which python
-/usr/local/bin/python
-```
-* If you are looking for the `Terminal` app on OSX, is it usually found in : Applications > Utilities > Terminal.app.
-* You should create a folder to store your reference protein databases. In this tutorial we'll use `~/sequenceDB` See the section on Obtaining Reference Sequence Databases for more information.
-* The [Pathway Tools software](http://bioinformatics.ai.sri.com/ptools/) by default installs itself in `~/pathway-tools/`, and by default the executable to launch the program is `/Users/[myusername]/pathway-tools/pathway-tools`.
 
 ## Running MetaPathways with a GUI
 
