@@ -164,10 +164,10 @@ An walkthrough on the installation, startup and usage of MetaPathways via the GU
 
 ![SETUP](http://i.imgur.com/UUIm5Xj.png)
 
-1. MetaPathways wants to know where the Python executable is installed on the computer. For Linux and Mac OS X machines this is generally /usr/bin/python
+1. MetaPathways needs to know where the Python executable is installed on the computer. For Linux and Mac OS X machines this is generally /usr/bin/python
 2. The path to the pgdb folder is required by MetaPathways. This path is found inside the Pathway Tools directory and is generally ~/ptools/ptools-local/pgdbs/user
 3. This field requires the root directory of the MetaPathways Python installation. This is generally ~/MetaPathways_Python
-4. This path corresponds to the databases required by MetaPathways for BLAST and LAST. The root directory of the database directory is required while the directories themselves should be formatted according to [this](#reference-databases-1). The path should generally take the form of ~/blastDB
+4. This path corresponds to the databases required by MetaPathways for BLAST and LAST. The root directory of the database directory is required while the directories themselves should be formatted according to [this structure](#reference-databases-1). The path should generally take the form of ~/blastDB
 5. This path is to the Pathway Tools executable which is generally ~/pathway-tools/pathway-tools
 
 #### Parameters
@@ -176,26 +176,26 @@ An walkthrough on the installation, startup and usage of MetaPathways via the GU
 
 1. Based on the **Minimum Length** value, MetaPathways will filter the sequences in the files chosen in [Stages](#stages-1) based on a length. All sequences below the Minimum Length value will not be used in subsequent MetaPathways computation.
 2. If **Delete Replicates** is selected to be "yes", then MetaPathways will delete duplicate sequences on a per sample pool basis. In other words MetaPathways will stitch together all the input files then delete duplicates found in the total pool.
-3. **ORF Prediction** in MetaPathways can be done for both eukaryotic and prokaryotic organisms with [GeneMark](http://exon.gatech.edu/GeneMark/) and [Prodigal](http://prodigal.ornl.gov/) executables respectively.
-4. MetaPathways will filter sequences for ORF prediction based on a specified Minimum Length. Sequences below this threshold will not be used for Prodigal/GeneMark ORF predictions.
-5. Of the databases provided in Setup part 4, MetaPathways can conduct a sequence homology search using the algorithm chosen in Section 6. For ORF Annotation BLAST and LAST can use databases from both functional and taxonomic sections of the database directory. This step may be computationally intensive so it is suggested that if grid resources are available, they are used to speed up the homology search as discussed in Stages Section 7
-6. BLAST or LAST can be chosen as the executable for sequence homology search. Subsequent sections (7,8,9,10,11) refer to the parameters fed to the BLAST or LAST executables.
-7. Depending on the **Maximum Hits** parameters BLAST or LAST will return the top specified number of sequences.
-8. The **[BitScoreRatio]()** (BSR) is a normalized score for sequence homology comparison. 
-9. Depending on the **Minimum Length** value, BLAST or LAST will filter the hypothetical ORFs from Prodigal output. All ORFs below the specific value will not be used for the sequence homology search. 
-10. **Minimum BLAST/LAST Score** to be considered as a hit, filtered out in MetaPathways
-11. The **Maximum EValue** allows the user to set the evalue to use as a parameter for BLAST.
-12. BLAST or LAST can also do rRNA sequence homology searches. Databases which are filed under the taxonomic section of the database directory for MetaPathways will be available for this task. 
-13. **Minimum Identity** is the minimum similarity to be further processed in MetaPathways
-14. **Minimum Bitscore** BitScore Ratio, filter for further steps to be considered a biut
-15. Same as 11.
-16. If this flag is on while building the ePGDB in Pathway Tools it will apply Taxonomic Pruning to prune out the pathways in MetaCyc that are seemingly from unrelated organism. For example a pathway a PGDB probably would not allow on the same ePGDB pathways from distantly related organisms. However we are dealing with metagenomic samples this feature is always turned off, instead the WTTD algorithm [cite]() is applied to see such hazards.
+3. **ORF Prediction** in MetaPathways can be done for both eukaryotic and prokaryotic organisms with GeneMark and Prodigal executables respectively.
+4. MetaPathways will filter sequences for ORF prediction based on a specified **Minimum Length**. Sequences below this threshold will not be used for Prodigal/GeneMark ORF predictions.
+5. Of the databases provided in Setup Section 4, MetaPathways can conduct a sequence homology search using the algorithm chosen in Setup Section 6. For ORF Annotation (B)LAST can use databases from both functional and taxonomic sections of the database directory. This step may be computationally intensive so it is suggested that if grid resources are available, they are used to speed up the homology search as discussed in [Stages](#stages-1) Section 7.
+6. BLAST or LAST can be chosen as the executable for sequence homology search. Subsequent sections (7,8,9,10,11) refer to the parameters fed to the (B)LAST executables.
+7. Depending on the **Maximum Hits** parameters (B)LAST will return the top specified number of sequences for each homology search.
+8. The **Bit Score Ratio** (BSR) is a normalized score for comparison in sequence homology. 
+9. Depending on the **Minimum Length** value, (B)LAST will filter the hypothetical ORFs from Prodigal output. All ORFs below the specific value will not be used for the sequence homology search. 
+10. **Minimum (B)LAST Score** sets the score required for a reference sequence to be considered as a hit in (B)LAST.
+11. The **Maximum EValue** allows the user to set the e-value to use as a parameter for BLAST.
+12. (B)LAST can also conduct rRNA sequence homology searches. Databases which are filed under the taxonomic section of the database directory for MetaPathways will be available for this task. 
+13. **Minimum Identity** is the minimum similarity to be further processed in MetaPathways.
+14. **Minimum BitScore** is a filter for further steps to be considered a hit.
+15. Identical to 11.
+16. If this flag is selected while building the ePGDB in Pathway Tools, MetaPathways will apply Taxonomic Pruning to prune out the pathways in MetaCyc that are from organisms which are unrelated from the target organism. As we are dealing with metagenomic samples this feature is generally left off.
 
 #### Stages
 
 ![STAGES](http://i.imgur.com/mK2BdIX.png)
 
-1. This path corresponds to the directory which holds the inputs for the a MetaPathways run. Only the root directory is required, therefore the path should generally look like this ~/filesDirectory
+1. This path corresponds to the directory which holds the inputs for the a MetaPathways run. Only the root directory is required, therefore the path should generally look like this ~/files.
 2. The output directory path should be here. The directory must be pre-existing for MetaPathways to generate outputs. The form of the path is generally ~/output
 3. Using this button it is possible to narrow the number of inputs based on file extensions. MetaPathways accepts three general file extensions in a case insensitive format: fasta, gbk-annotated and gbk-unannotated. 
  * fasta: fasta, fna, faa and fsa file extensions are all available under the fasta file extension in MetaPathways.
