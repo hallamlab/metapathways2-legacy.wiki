@@ -100,7 +100,7 @@ The Python code folder contains all the libraries and reference resources for th
 4. Launch the MetaPathways2 application through Finder to begin. 
 
 ##### *For Linux-based systems*
-1. Download the Python codebase found [here].(https://dl.dropboxusercontent.com/u/165423087/MetaPathways2/linux/linux_v1.1.tar)
+1. Download the Python codebase found [here](https://dl.dropboxusercontent.com/u/165423087/MetaPathways2/linux/linux_v1.1.tar).
 2. Decompress to a location of choice.
 3. Run ./MetaPathways2.sh in a shell to begin. The libraries required for MetaPathways2 will not load if you attempt to launch via the executable 'MetaPathways2' directly. The bash script is required to install and configure the MetaPathways application.
 
