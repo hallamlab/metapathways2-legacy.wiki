@@ -416,9 +416,9 @@ In Comparative Mode ...
 
 * [Hanson, N. W., Konwar, K. M., Hawley, A. K., Altman, T., Karp, P. D., & Hallam, S. J. (2014). Metabolic pathways for the whole community. BMC Genomics, 15(1), 619.](http://www.biomedcentral.com/1471-2164/15/619/abstract)
 
-* [Konwar, K. M., Hanson, N. W., Pagé, A. P., & Hallam, S. J. (2013). MetaPathways: a modular pipeline for constructing pathway/genome databases from environmental sequence information. BMC Bioinformatics, 14, 202.](http://www.biomedcentral.com/1471-2105/14/202) 
-
 * [Hanson _et al._, _MetaPathways v2.0: A master-worker model for environmental Pathway/Genome Database construction on grids and clouds_, Proceedings of the 2014 IEEE Conference on Computational Intelligence in Bioinformatics and Computational Biology (CIBCB 2014), Honolulu, HI, USA, May 21-24, 2014.](http://ieeexplore.ieee.org/xpl/articleDetails.jsp?arnumber=6845516)
+
+* [Konwar et al.: MetaPathways: a modular pipeline for constructing pathway/genome databases from environmental sequence information. BMC Bioinformatics 2013 14:202.](http://www.biomedcentral.com/content/pdf/1471-2105-14-202.pdf)
 
 * [Pruitt, K. D., Tatusova, T., & Maglott, D. R. (2005). NCBI Reference Sequence (RefSeq): a curated non-redundant sequence database of genomes, transcripts and proteins. Nucleic Acids Research, 33(Database issue), D501–4.](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC1716718/) 
 
@@ -429,5 +429,3 @@ In Comparative Mode ...
 * [D. Hyatt, G.-L. Chen, P. F. Locascio, M. L. Land, F. W. Larimer, and L. J. Hauser, “Prodigal: prokaryotic gene recognition and translation initiation site identification.” BMC Bioinformatics, vol. 11, p. 119, 2010.](http://www.biomedcentral.com/1471-2105/11/119)
 
 * [GENEMARK](http://nar.oxfordjournals.org/content/29/12/2607.long)
-
-* [Konwar et al.: MetaPathways: a modular pipeline for constructing pathway/genome databases from environmental sequence information. BMC Bioinformatics 2013 14:202.](http://www.biomedcentral.com/content/pdf/1471-2105-14-202.pdf)
