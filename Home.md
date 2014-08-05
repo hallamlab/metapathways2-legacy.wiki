@@ -95,7 +95,7 @@ In order for MetaPathways to operate, the following dependencies must be install
 
 MetaPathways v2.0 is distributed in two independent parts which can be obtained from the links below:
 
-1. **Python Code** - the latest source code of the release can be found on the [HallamLab GitHub](https://github.com/kishori82/metapathways2/).
+**1.** **Python Code** - the latest source code of the release can be found on the [HallamLab GitHub](https://github.com/kishori82/metapathways2/).
 2. **Graphical User Interface (GUI)** - used to configure and drive pipeline runs, and visualize results.
 The Python code folder contains all the libraries and reference resources for the pipeline for function properties, and can be installed in any directory. In this guide we will default to the user's home directory (~) on Linux and Mac OS X systems. The GUI installation guides for Mac OS X, Linux-based and Windows-based distributions can be found [here](#for-mac-osx), [here](#for-linux-based-systems) and [here](#for-windows-based-systems) respectively.
 
