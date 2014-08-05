@@ -93,33 +93,13 @@ MetaPathways v2.0 is distributed in two independent parts which can be obtained 
 2. **Graphical User Interface (GUI)** - used to configure and drive pipeline runs, and visualize results.
 The Python code folder contains all the libraries and reference resources for the pipeline for function properties, and can be installed in any directory. In this guide we will default to the user's home directory (~) on Linux and Mac OS X systems. The GUI installation guides for Mac OS X, Linux-based and Windows-based distributions can be found [here](#for-mac-osx), [here](#for-linux-based-systems) and [here](#for-windows-based-systems) respectively.
 
-**Note.** Reference protein or RNA databases **are not** included in the MetaPathways  download due to their ever growing size, however advice and details for obtaining databases for MetaPathways can be found [here](#obtaining-different-protein-sequence-databases-1).
-
-MetaPathways also requires a variety of executables in order to run. A list of the executables required and where they can be found can be found below in Configurations.
-
-#### Configuration
-MetaPathways requires [Python 2.7](https://www.python.org/download/releases/2.7/), and the latest version of [Pathway Tools](http://biocyc.org/download.shtml) to be installed on the system in order for MetaPathways to function as intended.
-To begin configuration, click on the `MetaPathways.app` application file. The GUI should launch and show a few warning messages about the configuration not being setup. Here you will have to provide the locations of a few resources on your system in order for MetaPathways to function properly:
-* Python (>v2.5) (e.g., `/usr/bin/python`)
-* MetaPathways Python code location (e.g., `/Users/[myusername]/MetaPathways_Python`)
-* (B)LAST database directory location (e.g., `/Users/[myusername]/sequenceDB`)
-which should be setup in [this](#reference-databases-1) format.
-* Pathway Tools Executable (e.g., `/Users/[myusername]/pathway-tools/pathway-tools`)
-
-* BLAST: blastp blastn makeblastdb
-* LAST: lastal lastdb
-* Prodigal: prodigal
-* GeneWise??? 
-
-MetaPathways requires a machine specific configuration file to inform itself of where the executables to use are. This configuration found must be set before MetaPathways is run or failures will occurs. Generally the path to the configuration file will be /MetaPathwaysPath/MetaPathways_Python/config/ which will include a file named template_config.txt. This file must be updated with the correct executable paths for MetaPathways to run. The default configuration after Setup is completed is shown below.
-
-![EXCONFIG](http://imgur.com/SWBb0gA.png)
-
 #####  *For Mac OS X*
 1. Download the Python codebase found [here](https://dl.dropboxusercontent.com/u/165423087/MetaPathways2/mac/mac.zip) and the MetaPathways2.dmg file which is found [here]().
 2. Mount the MetaPathways2.dmg file and drag and drop the MetaPathways2 application to your Applications directory to install it. 
 3. Move the contents of the extracted archive, which contains the Python codebase, to a location of your choice (eg. ~/MetaPathways2)
 4. Launch the MetaPathways2 application through Finder to begin. 
+
+To begin configuration, click on the `MetaPathways.app` application file. The GUI should launch and show a few warning messages about the configuration not being setup. Here you will have to provide the locations of a few resources on your system in order for MetaPathways to function properly:
 
 ##### *For Linux-based systems*
 1. Download the Python codebase found [here](https://dl.dropboxusercontent.com/u/165423087/MetaPathways2/linux/linux_v1.1.tar)
@@ -131,6 +111,22 @@ MetaPathways requires a machine specific configuration file to inform itself of 
 
 1. Download the Python codebase found [here](https://dl.dropboxusercontent.com/u/165423087/MetaPathways2/win/win_v2.rar)
 2. Unzip to a folder of your choosing and execute `MetaPathways2.exe` to begin using.
+
+Furthermore in order for MetaPathways to run, the following dependencies must be installed and correctly configured. 
+[Python 2.7](https://www.python.org/download/releases/2.7/), 
+[Pathway Tools](http://biocyc.org/download.shtml)
+
+**Note.** Reference protein or RNA databases **are not** included in the MetaPathways downloads due to their ever growing size, however advice and details for obtaining databases for MetaPathways can be found [here](#obtaining-different-protein-sequence-databases-1).
+
+**Note.** MetaPathways also requires a variety of executables in order to run. MetaPathways comes with the executables as part of the Python code download. A list of the executables used in MetaPathways can be found below in Configurations.
+
+**Note.** Aside from these executables MetaPathways also requires that the database directories are [formatted in a specific manner](#reference-databases-1).
+
+#### Configuration
+
+MetaPathways requires a machine specific configuration file to inform itself of where the executables to use are. This configuration found must be set before MetaPathways is run or failures will occurs. Generally the path to the configuration file will be /MetaPathwaysPath/MetaPathways_Python/config/ which will include a file named template_config.txt. This file must be updated with the correct executable paths for MetaPathways to run. The default configuration which comes with MetaPathways will generally work but may have to be modified to meet MetaPathways' demands.
+
+![EXCONFIG](http://imgur.com/SWBb0gA.png)
 
 #### Upgrading
 If you have previously ran MetaPathways2 on your system, you must purge your settings to start fresh on the first time the program is executed for an updated installation. You can do so by running MetaPathways from the command line with the additional parameter of "purge". On Linux, this command is `./MetaPathways2 purge`, and on Mac OS X, you will have to navigate to `/Applications/MetaPathways2/MetaPathways2.app/Contents/MacOS/` and then similarly, execute `./MetaPathways2 purge`. On Windows, you will have to do so through the command prompt. Simply navigate to the folder with MetaPathways2.exe, and execute `MetaPathways2.exe purge`. You do not have to repeat this step after the initial upgrade.
