@@ -89,7 +89,7 @@ Inspired by Pathway Tools, MetaPathways generates ePGDBs as a final product whic
 #### Installing Files
 MetaPathways v2.0 is distributed in two independent parts which can be obtained from the links below:
 
-1. **Python Code** - the latest release can be found on the [HallamLab GitHub](https://github.com/kishori82/metapathways2/).
+1. **Python Code** - the latest source code of the release can be found on the [HallamLab GitHub](https://github.com/kishori82/metapathways2/).
 2. **Graphical User Interface (GUI)** - used to configure and drive pipeline runs, and visualize results.
 The Python code folder contains all the libraries and reference resources for the pipeline for function properties, and can be installed in any directory. In this guide we will default to the user's home directory (~) on Linux and Mac OS X systems. The GUI installation guides for Mac OS X, Linux-based and Windows-based distributions can be found [here](#for-mac-osx), [here](#for-linux-based-systems) and [here](#for-windows-based-systems) respectively.
 
@@ -99,15 +99,13 @@ The Python code folder contains all the libraries and reference resources for th
 3. Move the contents of the extracted archive, which contains the Python codebase, to a location of your choice (eg. ~/MetaPathways2)
 4. Launch the MetaPathways2 application through Finder to begin. 
 
-To begin configuration, click on the `MetaPathways.app` application file. The GUI should launch and show a few warning messages about the configuration not being setup. Here you will have to provide the locations of a few resources on your system in order for MetaPathways to function properly:
-
 ##### *For Linux-based systems*
-1. Download the Python codebase found [here](https://dl.dropboxusercontent.com/u/165423087/MetaPathways2/linux/linux_v1.1.tar)
+1. Download the Python codebase found [here].(https://dl.dropboxusercontent.com/u/165423087/MetaPathways2/linux/linux_v1.1.tar)
 2. Decompress to a location of choice.
-3. Run ./MetaPathways2.sh to begin. The libraries required for MetaPathways2 will not load if you attempt to launch via the executable 'MetaPathways2' directly. The bash script is required to install and configure the MetaPathways application.
+3. Run ./MetaPathways2.sh in a shell to begin. The libraries required for MetaPathways2 will not load if you attempt to launch via the executable 'MetaPathways2' directly. The bash script is required to install and configure the MetaPathways application.
 
 ##### *For Windows-based systems* 
-*NOTE* : The Windows version of MetaPathways currently does not support running the pipeline with the GUI. However, results can still be visualized using the GUI. Therefore in Windows, the pipeline must be run through the command line, and results can be subsequently viewed with the GUI. Aforementioned methods are discussed in [Running MetaPathways By Hand](##running-metapathways-by-hand), and [Visualization of Results](#visualization-of-results-1).
+**NOTE :** The Windows version of MetaPathways currently does not support running the pipeline with the GUI. However, results can still be visualized using the GUI, therefore in Windows, the pipeline must be run through the command line, and results can be subsequently viewed with the GUI. Aforementioned methods are discussed in [Running MetaPathways By Hand](##running-metapathways-by-hand).
 
 1. Download the Python codebase found [here](https://dl.dropboxusercontent.com/u/165423087/MetaPathways2/win/win_v2.rar)
 2. Unzip to a folder of your choosing and execute `MetaPathways2.exe` to begin using.
