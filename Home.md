@@ -349,7 +349,7 @@ Here we will be putting some MetaPathways v2.0 cases and tutorials. These will f
 ###### [MetaPathways Command Line Example](#metapathways-command-line-example-1)
 ###### [Comparative Mode](#comparative-mode-1)
 
-##### Obtaining different protein sequence databases
+##### Obtaining Different Protein Sequence Databases
 BLAST and LAST sequence homology searches require curated taxonomic or functional reference databases to conduct ORF Annotation or rRNA Annotation. In this tutorial we will help the user get started on obtaining the reference databases used in MetaPathways.
 
 RefSeq is a curated non-redundant set of genes from cultivated species maintained by the NCBI. RefSeq is available for free from [ftp://ftp.ncbi.nlm.nih.gov/refseq/](ftp://ftp.ncbi.nlm.nih.gov/refseq). Further information can be found at [http://www.ncbi.nlm.nih.gov/refseq/](http://www.ncbi.nlm.nih.gov/refseq/).
