@@ -330,23 +330,23 @@ Here we will be putting some MetaPathways v2.0 cases and tutorials. These will f
 ##### Obtaining Different Protein Sequence Databases
 BLAST and LAST sequence homology searches require curated taxonomic or functional reference databases to conduct ORF Annotation or rRNA Annotation. In this tutorial we will help the user get started on obtaining the reference databases used in MetaPathways.
 
-RefSeq is a curated non-redundant set of genes from cultivated species maintained by the NCBI. RefSeq is available for free from [ftp://ftp.ncbi.nlm.nih.gov/refseq/](ftp://ftp.ncbi.nlm.nih.gov/refseq). Further information can be found at [http://www.ncbi.nlm.nih.gov/refseq/](http://www.ncbi.nlm.nih.gov/refseq/).
+* RefSeq is a curated non-redundant set of genes from cultivated species maintained by the NCBI. RefSeq is available for free from [ftp://ftp.ncbi.nlm.nih.gov/refseq/](ftp://ftp.ncbi.nlm.nih.gov/refseq). Further information can be found at [http://www.ncbi.nlm.nih.gov/refseq/](http://www.ncbi.nlm.nih.gov/refseq/).
 
-The COG database is used for homology searches amongst orthologs and is available free from [ftp://ftp.ncbi.nih.gov/pub/wolf/COGs/COG0303](ftp://ftp.ncbi.nih.gov/pub/wolf/COGs/COG0303). Further information can be found at [http://www.ncbi.nlm.nih.gov/COG/](http://www.ncbi.nlm.nih.gov/COG/).
+* The COG database is used for homology searches amongst orthologs and is available free from [ftp://ftp.ncbi.nih.gov/pub/wolf/COGs/COG0303](ftp://ftp.ncbi.nih.gov/pub/wolf/COGs/COG0303). Further information can be found at [http://www.ncbi.nlm.nih.gov/COG/](http://www.ncbi.nlm.nih.gov/COG/).
  
-MetaCyc is a collection of metabolic pathways, genes and proteins and is part of the BioCyc collection. MetaCyc can be obtained for free from [http://metacyc.org/](http://metacyc.org/).
+* MetaCyc is a collection of metabolic pathways, genes and proteins and is part of the BioCyc collection. MetaCyc can be obtained for free from [http://metacyc.org/](http://metacyc.org/).
 
-KEGG (Kyoto Encyclopedia of Genes and Genomes) is available through the KEGG api, but is otherwise not available in the database form (??? paywall ??? Cant find it)
+* KEGG (Kyoto Encyclopedia of Genes and Genomes) is available through the KEGG api, but is otherwise not available in the database form (??? paywall ??? Cant find it)
 
-GreenGenes is an RNA database for ARB and can be downloaded for free from [http://greengenes.lbl.gov/Download/](http://greengenes.lbl.gov/Download/). Further information can be found at [http://greengenes.lbl.gov/cgi-bin/nph-index.cgi](http://greengenes.lbl.gov/cgi-bin/nph-index.cgi).
+* GreenGenes is an RNA database for ARB and can be downloaded for free from [http://greengenes.lbl.gov/Download/](http://greengenes.lbl.gov/Download/). Further information can be found at [http://greengenes.lbl.gov/cgi-bin/nph-index.cgi](http://greengenes.lbl.gov/cgi-bin/nph-index.cgi).
 
-Silva is another rRNA database for ARB which can be downloaded for free. The LSU (large sub unit) rRNA database and the SSU (small sub unit) database both be found from [http://www.arb-silva.de/download/arb-files/](http://www.arb-silva.de/download/arb-files/). Further information regarding the Silva database is found on [http://www.arb-silva.de/](http://www.arb-silva.de/).
+* Silva is another rRNA database for ARB which can be downloaded for free. The LSU (large sub unit) rRNA database and the SSU (small sub unit) database both be found from [http://www.arb-silva.de/download/arb-files/](http://www.arb-silva.de/download/arb-files/). Further information regarding the Silva database is found on [http://www.arb-silva.de/](http://www.arb-silva.de/).
 
-The SEED database, popularized in the MG-RAST online sequencing service, is available from [ftp://ftp.theseed.org/](ftp://ftp.theseed.org/). With information regarding the database found on their website [http://www.theseed.org/wiki/Main_Page](http://www.theseed.org/wiki/Main_Page).
+* The SEED database, popularized in the MG-RAST online sequencing service, is available from [ftp://ftp.theseed.org/](ftp://ftp.theseed.org/). With information regarding the database found on their website [http://www.theseed.org/wiki/Main_Page](http://www.theseed.org/wiki/Main_Page).
 
-##### Setting up multiple grids
+##### Setting Up Multiple Grids
 
-Due to the computational demands of sequence homology searches, MetaPathways allows the option to configure grids of computational resources to assist in BLAST and LAST jobs. To compute with grid resources check the "Compute BLAST with grids" box found in [Stages](#stages-1) and then configure the grid resources available to you. Full explanation and disclosure the grid resource management mechanisms can be found in the [MetaPathways v2.0 paper](http://ieeexplore.ieee.org/xpl/articleDetails.jsp?arnumber=6845516).
+Due to the computational demands of sequence homology searches, MetaPathways allows the option to configure grids of computational resources to assist in BLAST and LAST jobs. To compute with grid resources check the "Compute BLAST with grids" box found in [Stages Section 7](#stages-1) and then configure the grid resources available to you. Full explanation and disclosure the grid resource management mechanisms can be found in the [MetaPathways v2.0 paper](http://ieeexplore.ieee.org/xpl/articleDetails.jsp?arnumber=6845516).
 
 ![GRIDS](http://i.imgur.com/MBoAu53.png)
 
@@ -357,7 +357,7 @@ Due to the computational demands of sequence homology searches, MetaPathways all
 5. The Server Address corresponds to the public ip address of the head node of the grid resource.
 6. SSH key file should be a path to the file which contains the SSH key for the head node of the grid resource. This is to allow SSH to the head-node without the burden of security checks each login. The path should take the form /path/to/ssh/key.
 7. The Option String is the string of configuration keys for the head node prior to launching a BLAST/LAST job. An example of an Option String would be ??????????????????????
-8. The operation system (OS) of the specified grid resources' computers. The currently supported options are Linux and MacOSX
+8. The operation system (OS) of the specified grid resources' computers. The currently supported options are Linux and Mac OS X
 9. The bit type (32 bit or 64 bit) of the specified grid resources' computers.
 
 ##### Data Export
@@ -410,7 +410,8 @@ Stay Tuned! In the meantime you may want to check out the repository [mp_tutoria
 
 ##### Comparative Mode
 
-In Comparative Mode ...
+In Comparative Mode ... ??????
+> Ask Niels/Kishori to go over this with me
 
 ## References
 
