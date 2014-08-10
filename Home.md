@@ -86,7 +86,6 @@ Here MetaCyc pathways or reactions are exported in a tabular format for down-str
 In order for MetaPathways to operate, the following dependencies must be installed and correctly configured.
 
 * [Python 2.7](https://www.python.org/download/releases/2.7/) 
-
 * [Pathway Tools](http://biocyc.org/download.shtml) 
 
 MetaPathways v2.0 is distributed in two parts which can be obtained from the links below:
@@ -105,7 +104,7 @@ The Python code folder contains all the libraries and reference resources for th
 ##### *For Linux-based systems*
 1. Download the Python codebase found [here](https://dl.dropboxusercontent.com/u/165423087/MetaPathways2/linux/linux_v1.1.tar).
 2. Decompress to a location of choice.
-3. Run ./MetaPathways2.sh in a shell to begin. The libraries required for MetaPathways2 will not load if you attempt to launch via the executable 'MetaPathways2' directly. A Borne-again shell (bash) shell is required to install and configure the MetaPathways application.
+3. Run `./MetaPathways2.sh` in a shell to begin. The libraries required for MetaPathways2 will not load if you attempt to launch via the executable 'MetaPathways2' directly. A Borne-again shell (bash) shell is required to install and configure the MetaPathways application.
 
 ##### *For Windows-based systems* 
 **NOTE :** The Windows version of MetaPathways currently does not support running the pipeline with the GUI. However, results can still be visualized using the GUI, therefore in Windows, the pipeline must be run through the command line, and results can be subsequently viewed with the GUI. Aforementioned methods are discussed in [Running MetaPathways By Hand](##running-metapathways-by-hand).
@@ -113,7 +112,7 @@ The Python code folder contains all the libraries and reference resources for th
 1. Download the Python codebase found [here](https://dl.dropboxusercontent.com/u/165423087/MetaPathways2/win/win_v2.rar)
 2. Unzip to a folder of your choosing and execute `MetaPathways2.exe` to begin using.
 
-**Note :** Reference protein or RNA databases **are not** included in the MetaPathways downloads due to their ever growing size, however advice and details for obtaining databases for MetaPathways can be found [here](#obtaining-different-protein-sequence-databases-1).
+**Note :** Reference protein or RNA databases **are not** included in the MetaPathways downloads due to their ever-growing size, however advice and details for obtaining databases for MetaPathways can be found [here](#obtaining-different-protein-sequence-databases-1).
 
 **Note :** MetaPathways also requires a variety of executables in order to run. MetaPathways comes with the executables as part of the Python code download. A list of the executables used in MetaPathways can be found below in Configurations.
 
@@ -128,9 +127,7 @@ MetaPathways comes packed with the following executables:
 * [LAST](http://last.cbrc.jp/): lastal lastdb
 * [Prodigal](http://prodigal.ornl.gov/): prodigal
 * [GeneMark](http://exon.gatech.edu/GeneMark/): genemark
-* [tRNA Scan](): 
-
-![EXCONFIG](http://imgur.com/SWBb0gA.png)
+* [tRNA Scan](http://lowelab.ucsc.edu/tRNAscan-SE/): trnascan-1.x
 
 #### Upgrading
 If you have previously run MetaPathways2 on your system, you must purge your settings to start fresh the first time the program is executed for an updated installation. You can do so by running MetaPathways from the command line with the additional parameter of "purge". On Linux, this command is `./MetaPathways2 purge`, and on Mac OS X, you will have to navigate to `/Applications/MetaPathways2/MetaPathways2.app/Contents/MacOS/` and then similarly, execute `./MetaPathways2 purge`. On Windows, you will have to do so through the command prompt. Simply navigate to the folder with MetaPathways2.exe, and execute `MetaPathways2.exe purge`. You do not have to repeat this step after the initial upgrade.
