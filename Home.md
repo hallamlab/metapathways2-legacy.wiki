@@ -308,25 +308,29 @@ This tab allows you to query and interact with the pipeline results.
 
 ![RESULTS](http://i.imgur.com/lVeIbgJ.png)
 
-1. MetaPathways uses the Knowledge Engine data structure to drive multi sample comparisons on KEGG, COG, MetaCyc and Seed taxonomies. Enabling **Comparative Mode** will allow the user to view these comparisons in real time. A tutorial on Comparative Mode can be found [here](#comparative-mode-1).
-2. The user can select the samples for usage in **Comparative Mode** using this button.
-3. This bar is for selecting a sample in the non-comparative mode.
-4. Simplify a way of indexing the `.fasta` files for faster access. Is done automatically. Should not be turned on by default.
-5. View the real-time results of a certain sample.
-6. The output display.
+1. MetaPathways uses a custom 'Knowledge Engine' data structure to drive multi-sample comparisons on the KEGG, COG, MetaCyc and Seed hierarchies. Enabling **Comparative Mode** will allow the user to view these comparisons in real-time. The comparative mode has a number of features, a tutorial on its use can be found [here](#comparative-mode-1).
+2. Button to select the samples for **Comparative Mode**.
+3. Drop-down allows the selection of an individual sample
+4. Re-indexes the underlying data structure if it becomes to large, should be done automatically
+5. Loads result files from the output folder specified in the Stages tab.
+6. Output area to display tables and results.
 
-Unfortunately not all of MetaPathways output can be exported, a tutorial on exporting output from Results can be found [here](#data-export).
+A number of data products can be exported from MetaPathways, a tutorial on exporting output from the Results tab can be found [here](#data-export).
 
-## Running MetaPathways With a Shell
-MetaPathways does not explicitly require the GUI to run the underlying code. The pipeline can be run directly by configuring the template_config.txt and template_param.txt files with desired parameters, as specified in [Configurations](#configuration-1), and then issuing the following commands from MetaPathways' root directory. As the shells are different for Unix and Windows OSs, please follow the guide which corresponds to your system's OS.
+## Running MetaPathways from the Command Line
+MetaPathways does not explicitly require the GUI to run the underlying code. The pipeline can be run directly by configuring the `template_config.txt` and `template_param.txt` files with desired parameters, as specified in [Configurations](#configuration-1), and then executing the `MetaPathways.py` script directly. As the shells are different for Unix and Windows OSs, please follow the guide which corresponds to your system's OS.
 
 #### Linux / OS X Users
-> Ask Niels and Kishori to help with this
+
+```
+$ MetaPathways.py -i input_folder/ -o output_folder/ -c template_config.txt -p tempate_param.txt [-v] [-r overlay] [-s samplename]
+```
 
 #### Windows Users
-> Ask Niels and Kishori to help with this
 
-`python MetaPathways.py -c template_config.txt -p template_param.txt -i /path/to/input/folder -o /path/to/output/folder -v -r overlay/overwrite`
+```
+python MetaPathways.py -c template_config.txt -p template_param.txt -i /path/to/input/folder -o /path/to/output/folder -v -r overlay/overwrite
+```
 
 Veterans of MetaPathways may be familiar with this format, as it hasn't changed at all. If this all seems rather abstract, please visit [this document](https://github.com/hallamlab/MetaPathways/wiki/MetaPathways-v1.0-Installation#wiki-5-configuring-the-template_configtxt).
 
