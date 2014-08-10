@@ -342,12 +342,12 @@ You may find sample input and output files at [here](https://www.dropbox.com/hom
 Here we will be putting some MetaPathways v2.0 cases and tutorials. These will focus on:
 
 ###### [Obtaining Different Protein Sequence Databases](#obtaining-different-protein-sequence-databases)
-###### [Setting Up Multiple Grids](#setting-up-multiple-grids-1)
+###### [MetaPathways GUI Walkthrough](#metapathways-gui-example)
+###### [Comparative Mode](#comparative-mode-1)
 ###### [Data Export](#data-export-1)
 ###### [Downstream Analysis](#downstream-analysis)
-###### [MetaPathways GUI Walkthrough](#metapathways-gui-example)
-###### [MetaPathways Command Line Example](#metapathways-command-line-example-1)
-###### [Comparative Mode](#comparative-mode-1)
+###### [Setting Up Multiple Grids](#setting-up-multiple-grids-1)
+
 
 ##### Obtaining Different Protein Sequence Databases
 BLAST and LAST sequence homology searches require curated taxonomic or functional reference databases to conduct ORF Annotation or rRNA Annotation. In this tutorial we will help the user get started on obtaining the reference databases used in MetaPathways.
@@ -358,40 +358,13 @@ BLAST and LAST sequence homology searches require curated taxonomic or functiona
  
 * MetaCyc is a collection of metabolic pathways, genes and proteins and is part of the BioCyc collection. MetaCyc can be obtained for free from [http://metacyc.org/](http://metacyc.org/).
 
-* KEGG (Kyoto Encyclopedia of Genes and Genomes) is available through the KEGG api, but is otherwise not available in the database form (??? paywall ??? Cant find it)
+* KEGG (Kyoto Encyclopedia of Genes and Genomes) since 2011 requires a licence to obtain, but is considered one of the primary sequence databases. It can be obtained from [http://www.genome.jp/kegg/pathway.html](http://www.genome.jp/kegg/pathway.html).
+
+* The SEED database, popularized in the MG-RAST online sequencing service, is available from [ftp://ftp.theseed.org/](ftp://ftp.theseed.org/). With information regarding the database found on their website [http://www.theseed.org/wiki/Main_Page](http://www.theseed.org/wiki/Main_Page).
 
 * GreenGenes is an RNA database for ARB and can be downloaded for free from [http://greengenes.lbl.gov/Download/](http://greengenes.lbl.gov/Download/). Further information can be found at [http://greengenes.lbl.gov/cgi-bin/nph-index.cgi](http://greengenes.lbl.gov/cgi-bin/nph-index.cgi).
 
 * Silva is another rRNA database for ARB which can be downloaded for free. The LSU (large sub unit) rRNA database and the SSU (small sub unit) database both be found from [http://www.arb-silva.de/download/arb-files/](http://www.arb-silva.de/download/arb-files/). Further information regarding the Silva database is found on [http://www.arb-silva.de/](http://www.arb-silva.de/).
-
-* The SEED database, popularized in the MG-RAST online sequencing service, is available from [ftp://ftp.theseed.org/](ftp://ftp.theseed.org/). With information regarding the database found on their website [http://www.theseed.org/wiki/Main_Page](http://www.theseed.org/wiki/Main_Page).
-
-##### Setting Up Multiple Grids
-
-Due to the computational demands of sequence homology searches, MetaPathways allows the option to configure grids of computational resources to assist in BLAST and LAST jobs. To compute with grid resources check the "Compute BLAST with grids" box found in [Stages Section 7](#stages-1) and then configure the grid resources available to you. Full explanation and disclosure the grid resource management mechanisms can be found in the [MetaPathways v2.0 paper](http://ieeexplore.ieee.org/xpl/articleDetails.jsp?arnumber=6845516).
-
-![GRIDS](http://i.imgur.com/MBoAu53.png)
-
-1. This option allows the creation and deletion of configured grids using the + and - buttons with selection of a grid resource using the bar.
-2. If **Enable Grid Service** is checked, then the configured grid resource will always be used for all (B)LAST jobs, regardless of which MetaPathway job the (B)LAST computation is from.
-3. This setting specifies the number of jobs allowed by the head node of the grid resource.
-4. The **Username** is the account name for access to the grid resource.
-5. The **Server Address** corresponds to the public ip address of the head node of the grid resource.
-6. **SSH key file** should be a path to the file which contains the SSH key for the head node of the grid resource. This is to allow SSH to the head-node without the burden of security checks each login. The path should take the form /path/to/ssh/key.
-7. The **Option String** is the string of configuration keys for the head node prior to launching a BLAST/LAST job. An example of an Option String would be ??????????????????????
-8. The **Operation System** (OS) of the specified grid resources' computers. The currently supported options are Linux and Mac OS X
-9. The **System Bit Type** is wether the grid computers are running 32 bit or 64 bit OSs.
-
-##### Data Export
-
-In MetaPathways it is possible to export the tables from Results in column/table format. 
-
-> Include pictures
-> Include numbers, explain the numbers as I go.
-
-##### Downstream Analysis
-
-> Ask Niels for Downstream Analysis scripts later, add them into a special GitHub repository on HallamLab and then write a bunch of tutorials for them later
 
 ##### MetaPathways GUI example
 
@@ -418,14 +391,41 @@ When selecting the stages, there are three options available: Run, Skip and Redo
 
 ![RunSpecifications](http://i.imgur.com/3kCQDAh.png)
 
-##### MetaPathways Command Line example
+##### Data Export
 
-> Ask Niels and Kishori to go over this part of MetaPathways for me. I don't know the commands.
+In MetaPathways it is possible to export the tables from Results in column/table format. 
+
+> Include pictures
+> Include numbers, explain the numbers as I go.
+
+##### Downstream Analysis
+
+> Ask Niels for Downstream Analysis scripts later, add them into a special GitHub repository on HallamLab and then write a bunch of tutorials for them later
+
+
 
 ##### Comparative Mode
 
 In Comparative Mode ... ??????
 > Ask Niels/Kishori to go over this with me
+
+
+
+##### Setting Up Multiple Grids
+
+Due to the computational demands of sequence homology searches, MetaPathways allows the option to configure grids of computational resources to assist in BLAST and LAST jobs. To compute with grid resources check the "Compute BLAST with grids" box found in [Stages Section 7](#stages-1) and then configure the grid resources available to you. Full explanation and disclosure the grid resource management mechanisms can be found in the [MetaPathways v2.0 paper](http://ieeexplore.ieee.org/xpl/articleDetails.jsp?arnumber=6845516).
+
+![GRIDS](http://i.imgur.com/MBoAu53.png)
+
+1. This option allows the creation and deletion of configured grids using the + and - buttons with selection of a grid resource using the bar.
+2. If **Enable Grid Service** is checked, then the configured grid resource will always be used for all (B)LAST jobs, regardless of which MetaPathway job the (B)LAST computation is from.
+3. This setting specifies the number of jobs allowed by the head node of the grid resource.
+4. The **Username** is the account name for access to the grid resource.
+5. The **Server Address** corresponds to the public ip address of the head node of the grid resource.
+6. **SSH key file** should be a path to the file which contains the SSH key for the head node of the grid resource. This is to allow SSH to the head-node without the burden of security checks each login. The path should take the form /path/to/ssh/key.
+7. The **Option String** is the string of configuration keys for the head node prior to launching a BLAST/LAST job. An example of an Option String would be ??????????????????????
+8. The **Operation System** (OS) of the specified grid resources' computers. The currently supported options are Linux and Mac OS X
+9. The **System Bit Type** is wether the grid computers are running 32 bit or 64 bit OSs.
 
 ## Known Issues and Support
 * If there are spaces in paths, the GUI and Python code may break. For now please ensure there are no spaces in your paths.
