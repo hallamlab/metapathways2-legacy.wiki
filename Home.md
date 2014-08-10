@@ -46,20 +46,20 @@ Using (B)LAST, MetaPathways can be used to conduct searches against [Functional 
 ##### *Analysis* 
 After sequence annotation, MetaPathways performs further taxonomic and pathway prediction analyses. The following MetaPathways stages are involved in this step: PATHOLOGIC INPUT, CREATE GENBANK FILE, CREATE ANNOT REPORTS, MLTREEMAP CALCULATION, BUILD ePGDB and COMPUTE RPKM.
 
-LCA
+*LCA*
 
 Lowest Common Ancestor (LCA) algorithm selects the lowest common ancestor of a set of taxa on the NCBI Taxonomy Tree. This is primarily used to provide ORFs with RefSeq annotations a measure of taxonomic origin. Usually the top-5 or top-10 best hits are used in this calculation.
 
-ML-TreeMap 
+*ML-TreeMap* 
 
 [Maximum Likelihood TreeMaps](#references-1) ([http://mltreemap.org/](http://mltreemap.org/)) are a way to identify the most likely phylogenies of sequences using phylogenetic trees. Sequences are searched for conserved clusters of orthologous genes (COGs), which are then combined into an existing multiple sequence alignment and placed on the tree using Maximum Likelihood. 
 
-tRNA Scan
+*tRNA Scan*
 
 Highly accurate software for the detection of eukaryotic and prokaryotic tRNA genes in the QC'ed nucleotide sequences.
 [http://selab.janelia.org/tRNAscan-SE/](http://selab.janelia.org/tRNAscan-SE/)
 
-RPKM (Reads per Kilobase Mapped)
+*RPKM (Reads per Kilobase Mapped)*
 
 Assembly of reads allows for the detection of larger ORFs; however, the process also confuses the quantitative nature of the resulting ORF annotations. Reads per Kilo-base Mapped (RPKM) [REF] is a proportional measure of the number of mapped reads to each ORF region, controlling for the length of the ORF itself. Single-end or Paired-end reads are mapped using the bwa software [REF] if they are provided with the assembled contig file.
 
@@ -67,13 +67,13 @@ Assembly of reads allows for the detection of larger ORFs; however, the process 
 
 ![RPKM2](http://i.imgur.com/YUJ3PJl.png)
 
-##### *ePGDB Creation* 
+*ePGDB Creation* 
 
-The penultimate step of MetaPathways is the prediction of MetaCyc pathways [REF] via the Pathway Tools software [REF]. Annotated ORFs (CDS sequences) prepared the Pathway Tools format and fed into the PathoLogic pathway prediction algorithm [], resulting in the creation of an environmental Pathway/Genome Database (ePGDB), a integrative data structure of sequences, genes, pathways, and literature annotations for convenient interpretation. 
+The penultimate step of MetaPathways is the prediction of MetaCyc pathways [REF] via the Pathway Tools software [REF]. Annotated ORFs (CDS sequences) prepared the Pathway Tools format and fed into the PathoLogic pathway prediction algorithm [REF], resulting in the creation of an environmental Pathway/Genome Database (ePGDB), a integrative data structure of sequences, genes, pathways, and literature annotations for convenient interpretation. 
 
-##### *Export Pathways* 
+*Export Pathways* 
 
-Here MetaCyc pathways or reactions are exported in a tabular format for down-stream pathway-level analysis. 
+Here MetaCyc pathways or reactions are exported in a tabular format for down-stream analysis. 
 
 ## Setup, Installation, and Configuration
 ###### [Installing Files](#installing-files-1)
@@ -89,11 +89,12 @@ In order for MetaPathways to operate, the following dependencies must be install
 
 * [Pathway Tools](http://biocyc.org/download.shtml) 
 
-MetaPathways v2.0 is distributed in two independent parts which can be obtained from the links below:
+MetaPathways v2.0 is distributed in two parts which can be obtained from the links below:
 
-1. **Python Code** - the latest source code of the release can be found on the [HallamLab GitHub](https://github.com/kishori82/metapathways2/).
-2. **Graphical User Interface (GUI)** - used to configure and drive pipeline runs, and visualize results.
-The Python code folder contains all the libraries and reference resources for the pipeline for function properties, and can be installed in any directory. In this guide we will default to the user's home directory (~) on Linux and Mac OS X systems. The GUI installation guides for Mac OS X, Linux-based and Windows-based distributions can be found [here](#for-mac-osx), [here](#for-linux-based-systems) and [here](#for-windows-based-systems) respectively.
+1. **Python Code** - the latest Python source code can be found on the [HallamLab GitHub](https://github.com/kishori82/metapathways2/).
+2. **Graphical User Interface (GUI)** - used to configure and drive pipeline runs and visualize results.
+
+The Python code folder contains all the libraries and reference resources for the pipeline to function and can be installed in any directory. In our examples we will default to the user's home directory (~) on Linux and Mac OS X systems. 
 
 #####  *For Mac OS X*
 1. Download the Python codebase found [here](https://dl.dropboxusercontent.com/u/165423087/MetaPathways2/mac/mac.zip) and the MetaPathways2.dmg file which is found [here]().
@@ -104,7 +105,7 @@ The Python code folder contains all the libraries and reference resources for th
 ##### *For Linux-based systems*
 1. Download the Python codebase found [here](https://dl.dropboxusercontent.com/u/165423087/MetaPathways2/linux/linux_v1.1.tar).
 2. Decompress to a location of choice.
-3. Run ./MetaPathways2.sh in a shell to begin. The libraries required for MetaPathways2 will not load if you attempt to launch via the executable 'MetaPathways2' directly. The bash script is required to install and configure the MetaPathways application.
+3. Run ./MetaPathways2.sh in a shell to begin. The libraries required for MetaPathways2 will not load if you attempt to launch via the executable 'MetaPathways2' directly. A Borne-again shell (bash) shell is required to install and configure the MetaPathways application.
 
 ##### *For Windows-based systems* 
 **NOTE :** The Windows version of MetaPathways currently does not support running the pipeline with the GUI. However, results can still be visualized using the GUI, therefore in Windows, the pipeline must be run through the command line, and results can be subsequently viewed with the GUI. Aforementioned methods are discussed in [Running MetaPathways By Hand](##running-metapathways-by-hand).
@@ -120,35 +121,36 @@ The Python code folder contains all the libraries and reference resources for th
 
 #### Configuration
 
-MetaPathways requires a machine specific configuration file to inform itself of where the executables to use are. This configuration found must be set before MetaPathways is run or failures will occurs. Generally the path to the configuration file will be /MetaPathwaysPath/MetaPathways_Python/config/ which will include a file named template_config.txt. This file must be updated with the correct executable paths for MetaPathways to run. The default configuration which comes with MetaPathways will generally work but may have to be modified to meet MetaPathways' demands.
+MetaPathways requires a machine-specific configuration file to inform itself of where the executables to use are, and must be set before MetaPathways is run. Generally the path to the configuration file will be `/[MetaPathwaysPath]/MetaPathways_Python/config/` and will be named `template_config.txt`. This file must be updated with the correct executable paths for MetaPathways to run. This configuration file can be created by the GUI on-the-fly, but should be double-checked if errors related to missing files or directories are thrown.
 
-MetaPathways comes with the following executables: 
+MetaPathways comes packed with the following executables:
 * [BLAST](http://blast.ncbi.nlm.nih.gov/Blast.cgi): blastp blastn makeblastdb 
-* LAST: lastal lastdb
+* [LAST](http://last.cbrc.jp/): lastal lastdb
 * [Prodigal](http://prodigal.ornl.gov/): prodigal
 * [GeneMark](http://exon.gatech.edu/GeneMark/): genemark
+* [tRNA Scan](): 
 
 ![EXCONFIG](http://imgur.com/SWBb0gA.png)
 
 #### Upgrading
-If you have previously ran MetaPathways2 on your system, you must purge your settings to start fresh on the first time the program is executed for an updated installation. You can do so by running MetaPathways from the command line with the additional parameter of "purge". On Linux, this command is `./MetaPathways2 purge`, and on Mac OS X, you will have to navigate to `/Applications/MetaPathways2/MetaPathways2.app/Contents/MacOS/` and then similarly, execute `./MetaPathways2 purge`. On Windows, you will have to do so through the command prompt. Simply navigate to the folder with MetaPathways2.exe, and execute `MetaPathways2.exe purge`. You do not have to repeat this step after the initial upgrade.
+If you have previously run MetaPathways2 on your system, you must purge your settings to start fresh the first time the program is executed for an updated installation. You can do so by running MetaPathways from the command line with the additional parameter of "purge". On Linux, this command is `./MetaPathways2 purge`, and on Mac OS X, you will have to navigate to `/Applications/MetaPathways2/MetaPathways2.app/Contents/MacOS/` and then similarly, execute `./MetaPathways2 purge`. On Windows, you will have to do so through the command prompt. Simply navigate to the folder with MetaPathways2.exe, and execute `MetaPathways2.exe purge`. You do not have to repeat this step after the initial upgrade.
 
 #### Reference Databases
 
-MetaPathways primarily uses COG, KEGG, MetaCyc and RefSeq databases for ORF and RNA annotation. MetaPathways provides full support to these four databases for metagenomic analysis as well as table creation with lesser support for the GREENGENES and Silva databases. A tutorial on obtaining these databases can be found in [Obtaining Different Protein Sequence Databases](#obtaining-different-protein-sequence-databases-1).
+MetaPathways is designed around the use of the COG, KEGG, MetaCyc and RefSeq protein databases for ORF annotations. Although other databases can be used, 16S rRNA searches are provided for the GreenGenes and Silva databases. These database are not distributed with the software due to their ever-growing size; however, a tutorials detailing how to obtained them can be found in [Obtaining Different Protein Sequence Databases](#obtaining-different-protein-sequence-databases-1).
 
-To configure the reference databases, the following example structure should be adhered to.
+The folder for reference databases has the following structure:
 ![Imgur](http://i.imgur.com/o31yQ4R.png)
 
-To use a database for ORF Annotation, said database must be placed within the `functional` folder. If it is unformatted, MetaPathways2 will automatically format the database and place the formatted database files into the `functional/formatted` folder.
-To use a database for rRNA Annotation, it must be placed within the `taxonomic` folder. If it is unformatted, MetaPathways2 will automatically format the database and place the formatted database files into the `taxonomic/formatted` folder.
+To use a protein database for ORF Annotation, raw protein `.fasta` sequence file with annotation headers must be placed within the `functional`. MetaPathways2 will automatically format the database and place the formatted database files into the `functional/formatted` folder. Hypothetically, any collection of `.fasta` sequences could be considered a sequence database and so additional sequences can be placed here.
+
+Similarity rRNA nucleotide databases must be placed within the `taxonomic` folder. If it is unformatted, MetaPathways2 will automatically format the database and place the formatted database files into the `taxonomic/formatted` folder.
 
 *Note :* This `blastDB` directory may be placed anywhere, as long as the path is specified in [Setup](i#setup-1).
 
 ## Running MetaPathways with a GUI
 
-The MetaPathways GUI is a Python and C++ based application written using the [QT framework](http://qt.digia.com/). It consists of 5 tabs from which to navigate MetaPathways. The 5 tabs, their options and effects are discussed below.
-An walkthrough on the installation, startup and usage of MetaPathways via the GUI can be found [here](#metapathways-gui-example).
+The MetaPathways GUI is a Python and C++ based application written using the [QT framework](http://qt.digia.com/). It consists of five tabs from which to navigate MetaPathways:
 
 ###### [Setup](#setup-1)
 ###### [Parameters](#parameters-1)
@@ -160,28 +162,28 @@ An walkthrough on the installation, startup and usage of MetaPathways via the GU
 
 ![SETUP](http://i.imgur.com/UUIm5Xj.png)
 
-1. MetaPathways needs to know where the Python executable is installed on the computer. For Linux and Mac OS X machines this is generally /usr/bin/python
-2. The path to the pgdb folder is required by MetaPathways. This path is found inside the Pathway Tools directory and is generally ~/ptools/ptools-local/pgdbs/user
-3. This field requires the root directory of the MetaPathways Python installation. This is generally ~/MetaPathways_Python
-4. This path corresponds to the databases required by MetaPathways for (B)LAST and LAST. The root directory of the database directory is required while the directories themselves should be formatted according to [this structure](#reference-databases-1). The path should generally take the form of ~/blastDB
-5. This path is to the Pathway Tools executable which is generally ~/pathway-tools/pathway-tools
+1. MetaPathways needs to know where the Python executable is installed on the computer. For Linux and Mac OS X machines this is generally something like `/usr/bin/python`
+2. The path to the pgdb folder is required by MetaPathways. This path is found inside the Pathway Tools directory and is generally `~/ptools/ptools-local/pgdbs/user`
+3. This field requires the root directory of the MetaPathways Python installation. This is generally `~/MetaPathways_Python`
+4. This path corresponds to the databases required by MetaPathways for (B)LAST and LAST. The root directory of the database directory is required while the directories themselves should be formatted according to [this structure](#reference-databases-1). The path should generally take the form of `~/blastDB`
+5. This path is to the Pathway Tools executable which is generally `~/pathway-tools/pathway-tools`
 
 #### Parameters
 
 ![PARAMETERS](http://i.imgur.com/jTPR1iW.png)
 
-1. Based on the **Minimum Length** value, MetaPathways will filter the sequences in the files chosen in [Stages](#stages-1) based on a length. All sequences below the Minimum Length value will not be used in subsequent MetaPathways computation.
-2. If **Delete Replicates** is selected to be "yes", then MetaPathways will delete duplicate sequences on a per sample pool basis. In other words MetaPathways will stitch together all the input files then delete duplicates found in the total pool.
-3. **ORF Prediction** in MetaPathways can be done for both eukaryotic and prokaryotic organisms with GeneMark and Prodigal executables respectively.
+1. Based on the **Minimum Length** value, MetaPathways will filter nucleotide sequences [Stages](#stages-1) based on length. All sequences below the Minimum Length value will not be used in subsequent MetaPathways computation.
+2. If **Delete Replicates** is selected to be "yes", then MetaPathways will delete duplicate sequences on a per-sample basis.
+3. **ORF Prediction** in MetaPathways can be done for both eukaryotic and prokaryotic organisms with GeneMark and Prodigal executables. Prodigal is recommend for prokaryotic sequences, while GeneMark is specialized for eukaryotes.
 4. MetaPathways will filter sequences for ORF prediction based on a specified **Minimum Length**. Sequences below this threshold will not be used for Prodigal/GeneMark ORF predictions.
-5. Of the databases provided in Setup Section 4, MetaPathways can conduct a sequence homology search using the algorithm chosen in Setup Section 6. For ORF Annotation (B)LAST can use databases from both functional and taxonomic sections of the database directory. This step may be computationally intensive so it is suggested that if grid resources are available, they are used to speed up the homology search as discussed in [Stages](#stages-1) Section 7.
+5. Lists the current functional and taxonomic databases detected in the functional database folder.  This step may be computationally intensive so it is suggested that if grid resources are available, they can used as discussed in [Stages](#stages-1) Section 7.
 6. BLAST or LAST can be chosen as the executable for sequence homology search. Subsequent sections (7,8,9,10,11) refer to the parameters fed to the (B)LAST executables.
-7. Depending on the **Maximum Hits** parameters (B)LAST will return the top specified number of sequences for each homology search.
-8. The **Bit Score Ratio** (BSR) is a normalized score for comparison in sequence homology. 
-9. Depending on the **Minimum Length** value, (B)LAST will filter the hypothetical ORFs from Prodigal output. All ORFs below the specific value will not be used for the sequence homology search. 
-10. **Minimum (B)LAST Score** sets the score required for a reference sequence to be considered as a hit in (B)LAST.
+7. Depending on the **Maximum Hits** parameters (B)LAST will return the top specified number of sequences for each sequence.
+8. The **Bit Score Ratio** (BSR) is a normalized bit-score, bit-score divided by a perfect score, measuring the quality of the homology hit.
+9. Depending on the **Minimum Length** value, (B)LAST will filter the hypothetical ORFs from the Prodigal output. All ORFs below the specific value will not be used for the sequence homology search.
+10. **Minimum (B)LAST Score** sets the minimum bit-score required for a reference sequence to be considered as a hit.
 11. The **Maximum EValue** allows the user to set the e-value to use as a parameter for BLAST.
-12. (B)LAST can also conduct rRNA sequence homology searches. Databases which are filed under the taxonomic section of the database directory for MetaPathways will be available for this task. 
+12. **rRNA sequence databases** to be searching from the `taxonomic` database folder
 13. **Minimum Identity** is the minimum similarity to be further processed in MetaPathways.
 14. **Minimum BitScore** is a filter for further steps to be considered a hit.
 15. Identical to 11.
@@ -299,7 +301,7 @@ The results are dropped in the results/rpkm folder are used by the tool for repo
 1. MetaPathways uses the Knowledge Engine data structure to drive multi sample comparisons on KEGG, COG, MetaCyc and Seed taxonomies. Enabling **Comparative Mode** will allow the user to view these comparisons in real time. A tutorial on Comparative Mode can be found [here](#comparative-mode-1).
 2. The user can select the samples for usage in **Comparative Mode** using this button.
 3. This bar is for selecting a sample in the non-comparative mode.
-4. Simplify a way of indexing the fasta files for faster access. Is done automatically. Should not be turned on by default.
+4. Simplify a way of indexing the `.fasta` files for faster access. Is done automatically. Should not be turned on by default.
 5. View the real-time results of a certain sample.
 6. The output display.
 
