@@ -160,6 +160,8 @@ The MetaPathways GUI is a Python and C++ based application written using the [QT
 
 #### Setup
 
+In this menu you can specify the required paths of resources for MetaPathways to run.
+
 ![SETUP](http://i.imgur.com/UUIm5Xj.png)
 
 1. MetaPathways needs to know where the Python executable is installed on the computer. For Linux and Mac OS X machines this is generally something like `/usr/bin/python`
@@ -170,6 +172,7 @@ The MetaPathways GUI is a Python and C++ based application written using the [QT
 
 #### Parameters
 
+Many of the MetaPathways pipeline steps have a number of parameters, thresholds, and databases that need to be set. Intelligent defaults are provided based on our experience and literature, but one should consider these settings in the context of their own research.
 ![PARAMETERS](http://i.imgur.com/jTPR1iW.png)
 
 1. Based on the **Minimum Length** value, MetaPathways will filter nucleotide sequences [Stages](#stages-1) less than the specified length.
@@ -183,7 +186,7 @@ The MetaPathways GUI is a Python and C++ based application written using the [QT
 9. **Minimum Length** filters homology search hits by length. All annotations matching the query sequence below the specified length will be dropped
 10. **Minimum Score** sets the minimum bit-score required for a reference sequence to be considered as a hit.
 11. The **Maximum EValue** allows the user to set the e-value to use as a parameter for BLAST (note that e-value is currently not a relevant parameter for LAST).
-12. **rRNA sequence databases** to be searching from the `taxonomic` database folder
+12. **Databases** specifies the rRNA sequence databases detected in the `taxonomic` database folder
 13. **Minimum Identity** is the minimum sequence identity of rRNA hits.
 14. **Minimum BitScore** is the minimum bit-score for rRNA hits.
 15. **Maximum EValue** is the maximum e-value for rRNA hits.
@@ -191,53 +194,62 @@ The MetaPathways GUI is a Python and C++ based application written using the [QT
 
 #### Stages
 
+This tab specifies which stages of MetaPathways to run. Each step has three settings:
+
+* `Run` - runs the step if no existing output is detected
+* `Skip` - skips the step
+* `Redo` - runs the step overwriting existing output if present
+
+Note: MetaPathways can pick up where it left off, but users should we wary of incomplete outputs if MetaPathways is stopped in the middle of a run.
+
 ![STAGES](http://i.imgur.com/mK2BdIX.png)
 
 1. This path corresponds to the directory which holds the input `.fasta` files for sequences to run.
 2. Specifies the output directory for MetaPathways to generate output. Subdirectories will be created for each sample run. 
 3. Using this button specifies the input filetype. MetaPathways accepts three general file extensions in a case insensitive format: fasta, gbk-annotated and gbk-unannotated. 
  * fasta: fasta, fna, faa and fsa file extensions are all available under the fasta file extension
-4. If **Run** is selected for a MetaPathways stage, MetaPathways will only compute the stage if output files are not found. In this way, MetaPathways can pick up where it left off, but users should we wary of incomplete outputs if MetaPathways is stopped in the middle of a run.
-5. If **Skip** is selected for a MetaPathways stage, MetaPathways will not compute the stage.
-6. If **Redo** is selected for a MetaPathways stage, MetaPathways will compute the stage, regardless of any existing output, deleting and recomputing output if it already exists.
-7. Due to the complexity of the (B)LAST algorithm, (B)LAST can become an enormous computational bottleneck. To remedy this, MetaPathways offers the ability to configure grid computing resources to speed up (B)LAST homology searches. A tutorial on how MetaPathways offers this feature can be found [here](#setting-up-multiple-grids-1) while implementation details can be found in the [MetaPathways v2.0 paper]().
-
-In MetaPathways Stages, each stage will display a tooltip detailing information regarding the stage when hovered over. The tooltips are as follows:
+4. If **Run All** sets all stages to the "Run" mode
+5. If **Skip All** sets all stages to the "Skip" mode
+6. If **Redo** sets all stages to the "Redo" mode
+7. Due to the complexity of the (B)LAST algorithm, (B)LAST can become an enormous computational bottleneck. To remedy this, MetaPathways offers the ability to configure grid computing resources to speed up (B)LAST homology searches. A tutorial on how MetaPathways offers this feature can be found [here](#setting-up-multiple-grids-1).
 
 ***PREPROCESS INPUT***
-Process step filters out the contigs based on the minimum length, presence of ambiguous nucleotide positions.
-The resulting filtered sequences are made available into the folder "preprocessed"
+Process step filters the input nucleotide sequences based on the minimum length, presence of ambiguous nucleotide positions, and duplicates if the option was specified in the Parameters tab.
+
+The resulting filtered sequences are made available into the folder `preprocessed`
 
 ***ORF PREDICTION***
 The filtered nucleotide sequences are used as input to a gene prediction algorithm, currently prodigal, to detect the gene coding regions.
-The output of the prodigal run is a set of untranslated and translated (into amino acid sequences). The resulting files are available in the "orf_prediction" folder. 
+
+The output of the prodigal run is a set of untranslated  open reading frame sequences. The resulting files are available in the `orf_prediction` folder. 
 
 ***ORF TO AMINO***
 The resulting GFF files produced by the gene prediction algorithm in the ORF Prediction step are used to translate into the amino acid sequences.
-The resulting file is in the orf_prediction folder with the extension .faa
+
+The resulting file is in the `orf_prediction` folder with the extension `.faa`
 
 ***FILTER AMINOS***
-The amino acid sequences in the folder orf_prediction produced by the GFF to Amino step are filtered by length. Unless the user changes, the default minimum length is 60 amino acid sequences.
+The amino acid ORF sequences are then filtered by the specified length parameter.
 
-The resulting sequences are put in the folder orf_prediction in a file names "samplename".qced.faa
+The resulting sequences are put in the folder `orf_prediction` in a file names `[samplename].qced.faa`
 
-***COMPUTER REFSCORES***
-The amino acid sequences in the orf_prediction folder are used to do a self BLAST, which will be used to compute the bit score ratio for the hits.
+***COMPUTE REFSCORES***
+The amino acid sequences in the `orf_prediction` are homology-searched against themselves to obtain a perfect bit-score. This is used in the calculation of the bit-score ratio (BSR) later.
 
-The resulting files are in the blast_results folder in a file named with `.refscore.algorithm` (where algorithm is LAST/BLAST depending on the software used 
+The resulting files are in the blast_results folder in a file named with `.refscore.[algorithm]` (where algorithm is LAST/BLAST) depending on the software used. 
 
 ***FUNC SEARCH***
-The filtered sequences "samplename"`.qced.faa`, in the folder `orf_prediction`, are used to BLAST/LAST against the functional reference database sequences, such as, MetaCyc, RefSeq, COG, KEGG, SEED, etc.
+The filtered sequences `[samplename].qced.faa`, in the folder `orf_prediction`, are used to BLAST/LAST against the functional reference database sequences, such as, MetaCyc, RefSeq, COG, KEGG, SEED, etc.
 
 This step of the computation can be done using multiple girds using a compatible batch processing system if configured.
 
-The results are put in a tabular form in the folder blast_results, with individual files for each of the databases. The files are named as "samplename.dbname.algorithmout"
+The results are put in a tabular form in the folder blast_results, with individual files for each of the databases. The files are named as `[samplename].[dbname].[algorithm]out`, e.g., `mysample.refseq_2013.BLASTout`.
 
 ***PARSE FUNC SEARCH***
-Raw Tabular BLAST/LAST results from the `blast_results` folder are parsed and filtered for criteria (e.g., BSR, e-value). The parsed results are put in the blast_results folder, and are named with the following convention: "samplename.dbname.algorithmout.parse.dtxt"
+Raw Tabular BLAST/LAST results from the `blast_results` folder are parsed and filtered for criteria (e.g., BSR, e-value). The parsed results are put in the blast_results folder, and are named with the following convention: `[samplename].[dbname].[algorithm]out.parsed.txt`, e.g., `mysample.refseq_2013.BLASTout.parsed.txt`.
 
 ***SCAN rRNA***
-The nucleotide sequences in the `preprocessed` folder in the step Preprocess FASTA are blasted against the selected rRNA databases such as Silva and GreenGenes. The hits with high bit scores are flagged as rRNA and the resulting taxonomy from the databases are assigned. The results from this step are put in the `results/rRNA folder`, with one tsv file for each rRNA database;
+The pre-processed nucleotide sequences in the `preprocessed` folder are blasted against the selected rRNA databases such as Silva and GreenGenes. The hits passing the specified quality thresholds (e.g., e-value, length, identify, bit-score, etc) are put in the `results/rRNA folder`.
 
 ***SCAN tRNA***
 The filtered nucleotide sequences from the `preprocessed` folder are scanned with tRNA-Scan to find the tRNAs. Results are placed in the `results/tRNA` folder.
