@@ -255,49 +255,46 @@ The pre-processed nucleotide sequences in the `preprocessed` folder are blasted 
 The filtered nucleotide sequences from the `preprocessed` folder are scanned with tRNA-Scan to find the tRNAs. Results are placed in the `results/tRNA` folder.
 
 ***ANNOTATE ORFS***
-Based on the annotations found by (B)LAST in the `FUNC SEARCH` step, the input for Pathologic (the pathway prediction algorithm in the Pathway Tools software) is computed.
-
-The resulting input files for the Pathologic are in the `ptools` folder (4 files): 
+Annotations found by (B)LAST in the `FUNC SEARCH` step are captures and placed into a `.gbk` file. The annotations in the `.parsed.txt` files are scanned, and for each ORF, all annotations are stored in a`.gff` file in the `orf_prediction` folder. This `.gff` file is used to create downstream reports and inputs in subsequent steps.
 
 ***PATHOLOGIC INPUT***
-The functional and taxonomic annotations created for the individual ORFs are used to create genbank files for each of the samples.
-
-The outputs are dropped in the genbank folder in files with .gbk extension.
+The functional annotations of the ORFs stored in the `.gff` file are reformatted into the pathologic format and placed in the `ptools` directory.
 
 ***CREATE GENBANK FILE***
-The functional and taxonomic annotations created for the individual ORFs are used to create genbank files for each of the samples.
-
-The outputs are dropped in the genbank folder in files with .gbk extension.
+The functional annotations of the ORFs stored in the `.gff` file are reformatted into the GenBank (`.gbk`) format and placed in the `genbank` directory.
 
 ***CREATE ANNOT REPORTS***
-Report tables summarizing and listing the functional and taxonomic annotation for all the ORFs in a sample are computed.
-The results are dropped in the folder results/annotation_table
+This is large step that summarizes the ORF annotations on the KEGG, COG, and MetaCyc functional hierarchies, as well as the NCBI Taxonomy Tree via the LCA algorithm. This step can take some time to run, but uses some out-of-core computing techniques to keep memory requirements to a minimum, and scale to large samples.
+
+The result files are placed in the folder `results/annotation_table`.
 
 ***MLTREEMAP CALCULATION***
- MLTreeMap step searches for a set of 40 universally present COGs as marker genes and taxonomically identifies some sequences as coming from some taxons in the Tree of Life.
+MLTreeMap step searches for a set of 40 universally present COGs as marker genes and taxonomically identifies some sequences as coming from some taxons in the Tree of Life.
 
 ***BUILD ePGDB***
-The pathway prediction algorithm, Pathologic in the Pathway Tools software, is run with the folder ptools as the input. The result of this step is an ePGDB (environmental pathway genome database).
-The resulting ePGDB is in the ~/ptools-local/pgdbs/user folder. They can be viewed using the Pathway Tools software.
+The pathway prediction algorithm Pathologic in the Pathway Tools software is run with the folder `ptools` as the input. The result of this step is an ePGDB (environmental pathway genome database).
+The resulting ePGDB is in the `~/ptools-local/pgdbs/user` folder. They can be viewed using the Pathway Tools software.
 
 ***COMPUTE RPKM***
-Based on the avialability of the sam files, in the folder results/rpkm resutling from the bwa run to recrut the short reads into the contigs the read per kilobase per milliion (RPKM) value for each orf is computed.
+Based on the availability of the sam files containg the original sequences sequence reads, MetaPathways will use bwa [REF] to recruit the short reads into the detect ORFs found in the input contigs using reads per kilobase per million mapped (RPKM) statistic.
 
-The results are dropped in the results/rpkm folder are used by the tool for reporting RPKM values values. 
+The results are dropped in the `results/rpkm` folder are used by the tool for reporting RPKM values values. 
 
 #### Run
 
+This tab is used to monitor a MetaPathways run in progress.
+
 ![RUN](http://i.imgur.com/x9b3ytc.png)
 
-1. MetaPathways will visualize the total percentage of the run's completion as a bar.
+1. MetaPathways will visualize the total percentage of the run's completion as a progress bar.
 2. Purges all the previous results, which is equivalent to selecting Redo on all the stages in Stages.
 3. Monitor progress of a specific sample in a MetaPathways run. 
-4. MetaPathways is built on a variety of executables and programming languages therefore will have many interesting interactions "under the hood". Enable **Verbose Run Log** to see the outputs of these interactions.
+4. **Verbose Run Log** provides a more verbose output describing each executed python command in detail.
 5. The **Execution Summary** portion of Run details the in progress components of MetaPathways.
 6. **Shows Errors** will display all errors encountered by MetaPathways in sequential format in a popup window.
 7. **Log file** is the real-time log file.
 8. MetaPathway stages are display here alongside their current statuses. Symbol explanations can be found below by hovering over the corresponding symbol to view it's tooltip.
-9. The command log  displays all MetaPathways output from it's executables and their interactions.
+9. The command log displays all MetaPathways output from it's executables and their interactions.
 
 #### Results
 
