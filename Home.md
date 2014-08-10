@@ -315,41 +315,23 @@ This tab allows you to query and interact with the pipeline results.
 A number of data products can be exported from MetaPathways, a tutorial on exporting output from the Results tab can be found [here](#data-export).
 
 ## Running MetaPathways from the Command Line
-MetaPathways does not explicitly require the GUI to run the underlying code. The pipeline can be run directly by configuring the `template_config.txt` and `template_param.txt` files with desired parameters, as specified in [Configurations](#configuration-1), and then executing the `MetaPathways.py` script directly. As the shells are different for Unix and Windows OSs, please follow the guide which corresponds to your system's OS.
-
-#### Linux / OS X Users
 
 ```
 $ MetaPathways.py -i input_folder/ -o output_folder/ -c template_config.txt -p tempate_param.txt [-v] [-r overlay] [-s samplename]
 ```
 
-#### Windows Users
-
-```
-python MetaPathways.py -c template_config.txt -p template_param.txt -i /path/to/input/folder -o /path/to/output/folder -v -r overlay/overwrite
-```
-
-Veterans of MetaPathways may be familiar with this format, as it hasn't changed at all. If this all seems rather abstract, please visit [this document](https://github.com/hallamlab/MetaPathways/wiki/MetaPathways-v1.0-Installation#wiki-5-configuring-the-template_configtxt).
-
 ## Examples Tutorials and Walkthroughs
-###### [Sample Input/Output](#sample-inputoutput)
-###### [Tutorials, Use Cases and Demonstrations](#tutorials-and-use-cases-1)
 
-#### Sample Input/Output
-You may find sample input and output files at [here](https://www.dropbox.com/home/Public/MetaPathways2/demo).
-
-#### Tutorials and Use Cases
 Here we will be putting some MetaPathways v2.0 cases and tutorials. These will focus on:
 
-###### [Obtaining Different Protein Sequence Databases](#obtaining-different-protein-sequence-databases)
-###### [MetaPathways GUI Walkthrough](#metapathways-gui-example)
-###### [Comparative Mode](#comparative-mode-1)
+###### [Obtaining Different Protein Sequence Databases](#obtaining-protein-sequence-databases)
+###### [Running the MetaPathways GUI](#running-the-metapathways-gui-1)
+###### [Interacting with Results](#interacting-with-results-1)
 ###### [Data Export](#data-export-1)
 ###### [Downstream Analysis](#downstream-analysis)
 ###### [Setting Up Multiple Grids](#setting-up-multiple-grids-1)
 
-
-##### Obtaining Different Protein Sequence Databases
+##### Obtaining Protein Sequence Databases
 BLAST and LAST sequence homology searches require curated taxonomic or functional reference databases to conduct ORF Annotation or rRNA Annotation. In this tutorial we will help the user get started on obtaining the reference databases used in MetaPathways.
 
 * RefSeq is a curated non-redundant set of genes from cultivated species maintained by the NCBI. RefSeq is available for free from [ftp://ftp.ncbi.nlm.nih.gov/refseq/](ftp://ftp.ncbi.nlm.nih.gov/refseq). Further information can be found at [http://www.ncbi.nlm.nih.gov/refseq/](http://www.ncbi.nlm.nih.gov/refseq/).
@@ -366,7 +348,7 @@ BLAST and LAST sequence homology searches require curated taxonomic or functiona
 
 * Silva is another rRNA database for ARB which can be downloaded for free. The LSU (large sub unit) rRNA database and the SSU (small sub unit) database both be found from [http://www.arb-silva.de/download/arb-files/](http://www.arb-silva.de/download/arb-files/). Further information regarding the Silva database is found on [http://www.arb-silva.de/](http://www.arb-silva.de/).
 
-##### MetaPathways GUI example
+##### Running the MetaPathways GUI
 
 In this example we will walk a Mac OS X user from the setup of MetaPathways to a single full pass of the pipeline. The input files for the walkthrough are delivered as part of the MetaPathways download as the regtest directory. 
 
@@ -391,11 +373,11 @@ When selecting the stages, there are three options available: Run, Skip and Redo
 
 ![RunSpecifications](http://i.imgur.com/3kCQDAh.png)
 
-##### Comparative Mode
+##### Interacting with Results
 
-In Comparative Mode ... ??????
-> Ask Niels/Kishori to go over this with me
+###### Individual Samples
 
+###### Comparative Mode
 
 ##### Data Export
 
