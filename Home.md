@@ -287,16 +287,24 @@ This tab is used to monitor a MetaPathways run in progress.
 ![RUN](http://i.imgur.com/x9b3ytc.png)
 
 1. MetaPathways will visualize the total percentage of the run's completion as a progress bar.
-2. Purges all the previous results, which is equivalent to selecting Redo on all the stages in Stages.
-3. Monitor progress of a specific sample in a MetaPathways run. 
-4. **Verbose Run Log** provides a more verbose output describing each executed python command in detail.
-5. The **Execution Summary** portion of Run details the in progress components of MetaPathways.
-6. **Shows Errors** will display all errors encountered by MetaPathways in sequential format in a popup window.
-7. **Log file** is the real-time log file.
-8. MetaPathway stages are display here alongside their current statuses. Symbol explanations can be found below by hovering over the corresponding symbol to view it's tooltip.
-9. The command log displays all MetaPathways output from it's executables and their interactions.
+2. Run and Cancel buttons executes and cancels the current MetaPathways with the specified settings in the Parameters and Stages tabs
+3. Drop-down menu of currently running samples. Switching samples will update the entire menu with the selected sample's progress.
+4. **Verbose Run Log** provides a more verbose output describing each executed python command in detail and **Overwrite** wipes out all current results to provide a clean-run, this is equivalent to running all steps with `redo`.
+5. **Execution Summary** shows logs and statuses for each stage of the currently selected sample
+6. **Shows Errors** will display all errors encountered by MetaPathways in sequential format in a popup window
+7. **Log file** is the real-time log file
+8. MetaPathways stages are displayed here alongside their current statuses. Each stage has the following statuses:
+    * checkmark - stage completed successfully
+    * ellipses - stage is currently running
+    * exclamation mark - results are likely incomplete
+    * question mark - unknown status
+    * red X - process returned an error
+    * A grey background represents a stage that is scheduled to execute in the current MetaPathways run. 
+9. The command log displays the standard out of the executables
 
 #### Results
+
+This tab allows you to query and interact with the pipeline results.
 
 ![RESULTS](http://i.imgur.com/lVeIbgJ.png)
 
