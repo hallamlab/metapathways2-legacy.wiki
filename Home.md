@@ -176,9 +176,9 @@ The MetaPathways GUI is a Python and C++ based application written using the [QT
 2. If **Delete Replicates** is selected to be "yes", then MetaPathways will delete duplicate sequences on a per-sample basis.
 3. **ORF Prediction** in MetaPathways can be done for both eukaryotic and prokaryotic organisms with GeneMark and Prodigal executables. Prodigal is recommend for prokaryotic sequences, while GeneMark is specialized for eukaryotes.
 4. MetaPathways will filter sequences for ORF prediction based on a specified **Minimum Length**. Sequences below this threshold will not be used for Prodigal/GeneMark ORF predictions.
-5. Lists the current functional and taxonomic databases detected in the functional database folder.  This step may be computationally intensive so it is suggested that if grid resources are available, they can used as discussed in [Stages](#stages-1) Section 7.
-6. BLAST or LAST can be chosen as the executable for sequence homology search. Sections 7, 8, 9, 10, and 11 below refer to parameters to be fed into the search executable.
-7. *Maximum Hits** specifies the number of results to return from a (B)LAST search
+5. **Databases** Lists the current functional and taxonomic databases detected in the functional database folder.  This step may be computationally intensive so it is suggested that if grid resources are available, they can used as discussed in [Stages](#stages-1) Section 7.
+6. **Algorithm** specifies the homology search algorithm to use for ORF annotation (e.g., BLAST or LAST). Sections 7, 8, 9, 10, and 11 below refer to parameters to be passed to the search executable.
+7. **Maximum Hits** specifies the number of results to return from a (B)LAST search
 8. The **Bit-Score Ratio** (BSR) [REF] is a normalized bit-score, the bit-score divided by a perfect score, measuring the quality of the homology hit.
 9. Depending on the **Minimum Length** value, (B)LAST will filter the hypothetical ORFs from the Prodigal output. All ORFs below the specific value will not be used for the sequence homology search.
 10. **Minimum (B)LAST Score** sets the minimum bit-score required for a reference sequence to be considered as a hit.
