@@ -177,32 +177,30 @@ The MetaPathways GUI is a Python and C++ based application written using the [QT
 3. **ORF Prediction** in MetaPathways can be done for both eukaryotic and prokaryotic organisms with GeneMark and Prodigal executables. Prodigal is recommend for prokaryotic sequences, while GeneMark is specialized for eukaryotes.
 4. MetaPathways will filter sequences for ORF prediction based on a specified **Minimum Length**. Sequences below this threshold will not be used for Prodigal/GeneMark ORF predictions.
 5. Lists the current functional and taxonomic databases detected in the functional database folder.  This step may be computationally intensive so it is suggested that if grid resources are available, they can used as discussed in [Stages](#stages-1) Section 7.
-6. BLAST or LAST can be chosen as the executable for sequence homology search. Subsequent sections (7,8,9,10,11) refer to the parameters fed to the (B)LAST executables.
-7. Depending on the **Maximum Hits** parameters (B)LAST will return the top specified number of sequences for each sequence.
-8. The **Bit Score Ratio** (BSR) is a normalized bit-score, bit-score divided by a perfect score, measuring the quality of the homology hit.
+6. BLAST or LAST can be chosen as the executable for sequence homology search. Sections 7, 8, 9, 10, and 11 below refer to parameters to be fed into the search executable.
+7. *Maximum Hits** specifies the number of results to return from a (B)LAST search
+8. The **Bit-Score Ratio** (BSR) [REF] is a normalized bit-score, the bit-score divided by a perfect score, measuring the quality of the homology hit.
 9. Depending on the **Minimum Length** value, (B)LAST will filter the hypothetical ORFs from the Prodigal output. All ORFs below the specific value will not be used for the sequence homology search.
 10. **Minimum (B)LAST Score** sets the minimum bit-score required for a reference sequence to be considered as a hit.
-11. The **Maximum EValue** allows the user to set the e-value to use as a parameter for BLAST.
+11. The **Maximum EValue** allows the user to set the e-value to use as a parameter for BLAST (note that e-value is currently not a relevant parameter for LAST).
 12. **rRNA sequence databases** to be searching from the `taxonomic` database folder
-13. **Minimum Identity** is the minimum similarity to be further processed in MetaPathways.
-14. **Minimum BitScore** is a filter for further steps to be considered a hit.
-15. Identical to 11.
-16. If this flag is selected while building the ePGDB in Pathway Tools, MetaPathways will apply Taxonomic Pruning to prune out the pathways in MetaCyc that are from organisms which are unrelated from the target organism. As we are dealing with metagenomic samples this feature is generally left off.
+13. **Minimum Identity** is the minimum sequence identity of rRNA hits.
+14. **Minimum BitScore** is the minimum bit-score for rRNA hits.
+15. **Maximum EValue** is the maximum e-value for rRNA hits.
+16. If this flag is selected while building the ePGDB in Pathway Tools, MetaPathways will apply Taxonomic Pruning to prune out the pathways in MetaCyc that are from organisms which are unrelated from the target organism. For metagenomic samples this feature is generally left off.
 
 #### Stages
 
 ![STAGES](http://i.imgur.com/mK2BdIX.png)
 
-1. This path corresponds to the directory which holds the inputs for the a MetaPathways run. Only the root directory is required, therefore the path should generally look like this ~/files.
-2. The output directory path should be here. The directory must be pre-existing for MetaPathways to generate outputs. The form of the path is generally ~/output.
-3. Using this button it is possible to narrow the number of inputs based on file extensions. MetaPathways accepts three general file extensions in a case insensitive format: fasta, gbk-annotated and gbk-unannotated. 
- * fasta: fasta, fna, faa and fsa file extensions are all available under the fasta file extension in MetaPathways.
- * gbk-annotated: gbk
- * gbk-unannotated: gbk 
-4. If **Run** is selected for a MetaPathways stage, MetaPathways will only compute the stage if the stage had not already been computed. Therefore if MetaPathways had already been given this stage to compute at an earlier time, then the same stage would not be computed again for optimization reasons.
+1. This path corresponds to the directory which holds the input `.fasta` files for sequences to run.
+2. Specifies the output directory for MetaPathways to generate output. Subdirectories will be created for each sample run. 
+3. Using this button specifies the input filetype. MetaPathways accepts three general file extensions in a case insensitive format: fasta, gbk-annotated and gbk-unannotated. 
+ * fasta: fasta, fna, faa and fsa file extensions are all available under the fasta file extension
+4. If **Run** is selected for a MetaPathways stage, MetaPathways will only compute the stage if output files are not found. In this way, MetaPathways can pick up where it left off, but users should we wary of incomplete outputs if MetaPathways is stopped in the middle of a run.
 5. If **Skip** is selected for a MetaPathways stage, MetaPathways will not compute the stage.
-6. If **Redo** is selected for a MetaPathways stage, MetaPathways will compute the stage, regardless of any prior computational work that may have been done on behalf of the stage.
-7. Due to the complexity of the (B)LAST algorithm, (B)LAST can become an enormous computational bottleneck. To remedy this, MetaPathways offers the ability to configure grid computing resources to speed up (B)LAST homology searches. A tutorial on how MetaPathways offers this feature can be found [here](#setting-up-multiple-grids-1) while implementation details can be found in the MetaPathways v2.0 paper.
+6. If **Redo** is selected for a MetaPathways stage, MetaPathways will compute the stage, regardless of any existing output, deleting and recomputing output if it already exists.
+7. Due to the complexity of the (B)LAST algorithm, (B)LAST can become an enormous computational bottleneck. To remedy this, MetaPathways offers the ability to configure grid computing resources to speed up (B)LAST homology searches. A tutorial on how MetaPathways offers this feature can be found [here](#setting-up-multiple-grids-1) while implementation details can be found in the [MetaPathways v2.0 paper]().
 
 In MetaPathways Stages, each stage will display a tooltip detailing information regarding the stage when hovered over. The tooltips are as follows:
 
@@ -226,33 +224,28 @@ The resulting sequences are put in the folder orf_prediction in a file names "sa
 ***COMPUTER REFSCORES***
 The amino acid sequences in the orf_prediction folder are used to do a self BLAST, which will be used to compute the bit score ratio for the hits.
 
-The resulting files are in the blast_results folder in a file named with a .refscore.algorithm (where algorith is LAST/BLAST depending on the algoirthm) extension 
+The resulting files are in the blast_results folder in a file named with `.refscore.algorithm` (where algorithm is LAST/BLAST depending on the software used 
 
 ***FUNC SEARCH***
-The filtered sequences "samplename".qced.faa, in the folder orf_prediction, are used to BLAST/LAST against the functional reference database sequences, such as, MetaCyc, RefSeq, COG, KEGG, SEED, etc.
+The filtered sequences "samplename"`.qced.faa`, in the folder `orf_prediction`, are used to BLAST/LAST against the functional reference database sequences, such as, MetaCyc, RefSeq, COG, KEGG, SEED, etc.
 
-This step of the computation can be done using multiple girds (to use batch processing system)
+This step of the computation can be done using multiple girds using a compatible batch processing system if configured.
 
 The results are put in a tabular form in the folder blast_results, with individual files for each of the databases. The files are named as "samplename.dbname.algorithmout"
 
 ***PARSE FUNC SEARCH***
-The BLAST/LAST results in the tabular form dropped in the folder blast_results folder are parsed to find out the BLAST/LAST hits for individual ORF with the minimum bit score ratio or e-value specified.
-
-The parsed results are put in the blast_results folder, with individual files for each of the databases. The files are named as "samplename.dbname.algorithmout.parse.dtxt"
+Raw Tabular BLAST/LAST results from the `blast_results` folder are parsed and filtered for criteria (e.g., BSR, e-value). The parsed results are put in the blast_results folder, and are named with the following convention: "samplename.dbname.algorithmout.parse.dtxt"
 
 ***SCAN rRNA***
-The nuceoltide sequences in the "preprocessed" folder in the step Preprocess FASTA are blasted against the selected rRNA databases such as silva, lsu and greengene. The hits with high bit scores are flagged as rRNA and the resulting taxonomy from the databases are assigned.
-The results from this step are put in the results/rRNA folder, with one tsv file for each rRNA database;
+The nucleotide sequences in the `preprocessed` folder in the step Preprocess FASTA are blasted against the selected rRNA databases such as Silva and GreenGenes. The hits with high bit scores are flagged as rRNA and the resulting taxonomy from the databases are assigned. The results from this step are put in the `results/rRNA folder`, with one tsv file for each rRNA database;
 
 ***SCAN tRNA***
-The filtered nucleotide sequences, in the preprocessed folder produced in the Preprocess FASTA step are scanned with tRNA-Scan to find the tRNAs
-
-The results are put in the results/tRNA folder
+The filtered nucleotide sequences from the `preprocessed` folder are scanned with tRNA-Scan to find the tRNAs. Results are placed in the `results/tRNA` folder.
 
 ***ANNOTATE ORFS***
-Based on the annotations created, for the ORFs, in the Annote step the input for Pathologic (the pathway prediction algorithm in the Pathway Tools software) are computed.
+Based on the annotations found by (B)LAST in the `FUNC SEARCH` step, the input for Pathologic (the pathway prediction algorithm in the Pathway Tools software) is computed.
 
-The resulting input files for the Pathologic are in the ptools folder (4 files)
+The resulting input files for the Pathologic are in the `ptools` folder (4 files): 
 
 ***PATHOLOGIC INPUT***
 The functional and taxonomic annotations created for the individual ORFs are used to create genbank files for each of the samples.
