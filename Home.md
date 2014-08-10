@@ -391,6 +391,12 @@ When selecting the stages, there are three options available: Run, Skip and Redo
 
 ![RunSpecifications](http://i.imgur.com/3kCQDAh.png)
 
+##### Comparative Mode
+
+In Comparative Mode ... ??????
+> Ask Niels/Kishori to go over this with me
+
+
 ##### Data Export
 
 In MetaPathways it is possible to export the tables from Results in column/table format. 
@@ -401,15 +407,6 @@ In MetaPathways it is possible to export the tables from Results in column/table
 ##### Downstream Analysis
 
 > Ask Niels for Downstream Analysis scripts later, add them into a special GitHub repository on HallamLab and then write a bunch of tutorials for them later
-
-
-
-##### Comparative Mode
-
-In Comparative Mode ... ??????
-> Ask Niels/Kishori to go over this with me
-
-
 
 ##### Setting Up Multiple Grids
 
