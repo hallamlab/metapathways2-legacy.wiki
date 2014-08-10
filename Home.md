@@ -320,6 +320,12 @@ A number of data products can be exported from MetaPathways, a tutorial on expor
 $ MetaPathways.py -i input_folder/ -o output_folder/ -c template_config.txt -p tempate_param.txt [-v] [-r overlay] [-s samplename]
 ```
 
+> Explanation of what the code does
+
+![CODE1](http://i.imgur.com/6hOglxR.png)
+
+> Possibly a snippet showing the results of the code?
+
 ## Examples Tutorials and Walkthroughs
 
 Here we will be putting some MetaPathways v2.0 cases and tutorials. These will focus on:
