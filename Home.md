@@ -8,7 +8,7 @@
 ###### [Overview](#overview-1)
 ###### [Setup, Installation, Configuration and Maintenance](#setup-installation-configuration-and-maintenance-1)
 ###### [Running MetaPathways with the GUI](#running-metapathways-with-a-gui)
-###### [Running MetaPathways with a Shell](#running-metapathways-with-a-shell-1)
+###### [Running MetaPathways from the Command Line](#running-metapathways-from-the-command-line)
 ###### [Examples Tutorials and Walkthroughs](#examples-tutorials-and-walkthroughs-1)
 ###### [Known Issues and Support](#known-issues-and-support-1)
 ###### [References](#references-1)
