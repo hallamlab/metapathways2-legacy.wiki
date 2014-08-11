@@ -324,7 +324,7 @@ $ MetaPathways.py -i input_folder/ -o output_folder/ -c template_config.txt -p t
 
 > Explanation of what the code does
 
-![CODE1](http://i.imgur.com/6hOglxR.png)
+<img src="https://www.dropbox.com/s/fnmmmbqy63jusrf/code.jpg?dl=1" />
 
 > Possibly a snippet showing the results of the code?
 
