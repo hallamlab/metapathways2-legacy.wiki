@@ -4,7 +4,7 @@
 
 **The following wiki is also available as a pdf [here](https://github.com/dongjaek/MetaPathwaysWiki/blob/master/pdf-test.pdf).**
 
-## Table of Contents![](http://i.imgur.com/Hsvqt5W.png)
+## Table of Contents
 ###### [Overview](#overview-1)
 ###### [Setup, Installation, Configuration and Maintenance](#setup-installation-configuration-and-maintenance-1)
 ###### [Running MetaPathways with the GUI](#running-metapathways-with-a-gui)
