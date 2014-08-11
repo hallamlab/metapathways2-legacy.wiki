@@ -27,7 +27,7 @@ Technical details of the master-worker algorithm and Knowledge Engine data struc
 **MetaPathways v1.0** is available on the [HallamLab GitHub](https://github.com/hallamlab/MetaPathways) with the associated wiki found [here](https://github.com/hallamlab/MetaPathways/wiki).
 Details regarding MetaPathways v1.0 [can be found in it's publication](#references-1):
 
-![MP_image](http://i.imgur.com/vRn0jsf.png)
+<img src="https://www.dropbox.com/s/0o563lg54hkz7p3/mp-page-001.jpg?dl=1" />
 
 MetaPathways is composed of 5 general stages which together include all the pipeline steps:
 
