@@ -200,16 +200,17 @@ This tab specifies which stages of MetaPathways to run. Each step has three sett
 
 Note: MetaPathways can pick up where it left off, but users should we wary of incomplete outputs if MetaPathways is stopped in the middle of a run.
 
-![STAGES](http://i.imgur.com/mK2BdIX.png)
+<img src="https://www.dropbox.com/s/2k6gu6tmpjnnzcy/Stages.jpg?dl=1 />
 
 1. This path corresponds to the directory which holds the input `.fasta` files for sequences to run.
 2. Specifies the output directory for MetaPathways to generate output. Subdirectories will be created for each sample run. 
-3. Using this button specifies the input filetype. MetaPathways accepts three general file extensions in a case insensitive format: fasta, gbk-annotated and gbk-unannotated. 
+3. Specifies the input file extension to be used in MetaPathways, acceptable types are explained in Section 4.
+4. Using this button specifies the input filetype. MetaPathways accepts three general file extensions in a case insensitive format: fasta, gbk-annotated and gbk-unannotated. 
  * fasta: fasta, fna, faa and fsa file extensions are all available under the fasta file extension
-4. If **Run All** sets all stages to the "Run" mode
-5. If **Skip All** sets all stages to the "Skip" mode
-6. If **Redo** sets all stages to the "Redo" mode
-7. Due to the complexity of the (B)LAST algorithm, (B)LAST can become an enormous computational bottleneck. To remedy this, MetaPathways offers the ability to configure grid computing resources to speed up (B)LAST homology searches. A tutorial on how MetaPathways offers this feature can be found [here](#setting-up-multiple-grids-1).
+5. If **Run All** sets all stages to the "Run" mode
+6. If **Skip All** sets all stages to the "Skip" mode
+7. If **Redo** sets all stages to the "Redo" mode
+8. Due to the complexity of the (B)LAST algorithm, (B)LAST can become an enormous computational bottleneck. To remedy this, MetaPathways offers the ability to configure grid computing resources to speed up (B)LAST homology searches. A tutorial on how MetaPathways offers this feature can be found [here](#setting-up-multiple-grids-1).
 
 ***PREPROCESS INPUT***
 Process step filters the input nucleotide sequences based on the minimum length, presence of ambiguous nucleotide positions, and duplicates if the option was specified in the Parameters tab.
