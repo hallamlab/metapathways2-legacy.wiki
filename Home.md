@@ -200,7 +200,7 @@ This tab specifies which stages of MetaPathways to run. Each step has three sett
 
 Note: MetaPathways can pick up where it left off, but users should we wary of incomplete outputs if MetaPathways is stopped in the middle of a run.
 
-<img src="https://www.dropbox.com/s/2k6gu6tmpjnnzcy/Stages.jpg?dl=1 />
+<img src="https://www.dropbox.com/s/2k6gu6tmpjnnzcy/Stages.jpg?dl=1" />
 
 1. This path corresponds to the directory which holds the input `.fasta` files for sequences to run.
 2. Specifies the output directory for MetaPathways to generate output. Subdirectories will be created for each sample run. 
