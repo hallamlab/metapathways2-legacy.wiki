@@ -435,3 +435,7 @@ Due to the computational demands of sequence homology searches, MetaPathways all
 * [D. Hyatt, G.-L. Chen, P. F. Locascio, M. L. Land, F. W. Larimer, and L. J. Hauser, “Prodigal: prokaryotic gene recognition and translation initiation site identification.” BMC Bioinformatics, vol. 11, p. 119, 2010.](http://www.biomedcentral.com/1471-2105/11/119)
 
 * [GENEMARK](http://nar.oxfordjournals.org/content/29/12/2607.long)
+
+* [METACYC](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC1347490/)
+
+* [BWA](http://www.ncbi.nlm.nih.gov/pubmed/19451168)
