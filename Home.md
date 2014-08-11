@@ -2,7 +2,7 @@
 
 ![MetaPathways Logo](http://i.imgur.com/knn8bBb.png)
 
-**The following wiki is also available as a pdf [here](https://github.com/dongjaek/MetaPathwaysWiki/blob/master/pdf-test.pdf).**
+**The following wiki is https://www.dropbox.com/s/soas73ws19k96ka/Setup.jpgsetupalso available as a pdf [here](https://github.com/dongjaek/MetaPathwaysWiki/blob/master/pdf-test.pdf).**
 
 ## Table of Contents
 ###### [Overview](#overview-1)
@@ -159,7 +159,7 @@ The MetaPathways GUI is a Python and C++ based application written using the [QT
 
 In this menu you can specify the required paths of resources for MetaPathways to run.
 
-![SETUP](http://i.imgur.com/UUIm5Xj.png)
+<img src="https://www.dropbox.com/s/soas73ws19k96ka/Setup.jpg?dl=1" />
 
 1. MetaPathways needs to know where the Python executable is installed on the computer. For Linux and Mac OS X machines this is generally something like `/usr/bin/python`
 2. The path to the pgdb folder is required by MetaPathways. This path is found inside the Pathway Tools directory and is generally `~/ptools/ptools-local/pgdbs/user`
