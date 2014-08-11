@@ -304,7 +304,7 @@ This tab is used to monitor a MetaPathways run in progress.
 
 This tab allows you to query and interact with the pipeline results.
 
-![RESULTS](http://i.imgur.com/lVeIbgJ.png)
+<img src="https://www.dropbox.com/s/2q7rfkgyavl36sy/RESULTS.pdf?dl=1" />
 
 1. MetaPathways uses a custom 'Knowledge Engine' data structure to drive multi-sample comparisons on the KEGG, COG, MetaCyc and Seed hierarchies. Enabling **Comparative Mode** will allow the user to view these comparisons in real-time. The comparative mode has a number of features, a tutorial on its use can be found [here](#comparative-mode-1).
 2. Button to select the samples for **Comparative Mode**.
