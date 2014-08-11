@@ -283,13 +283,13 @@ The results are dropped in the `results/rpkm` folder are used by the tool for re
 
 This tab is used to monitor a MetaPathways run in progress.
 
-![RUN](http://i.imgur.com/x9b3ytc.png)
+<img src="https://www.dropbox.com/s/bagtdukvd2vl0x8/Run.jpg?dl=1" />
 
 1. MetaPathways will visualize the total percentage of the run's completion as a progress bar.
 2. Run and Cancel buttons executes and cancels the current MetaPathways with the specified settings in the Parameters and Stages tabs
 3. Drop-down menu of currently running samples. Switching samples will update the entire menu with the selected sample's progress.
-4. **Verbose Run Log** provides a more verbose output describing each executed python command in detail and **Overwrite** wipes out all current results to provide a clean-run, this is equivalent to running all steps with `redo`.
-5. **Execution Summary** shows logs and statuses for each stage of the currently selected sample
+4. **Overwrite** will function equivalently to specifying **Redo** for all the Stages specified in [Stages](#stages-1).
+5. **Verbose Run Log** provides a more verbose output describing each executed python command in detail and **Overwrite** wipes out all current results to provide a clean-run, this is equivalent to running all steps with `redo`.
 6. **Shows Errors** will display all errors encountered by MetaPathways in sequential format in a popup window
 7. **Log file** is the real-time log file
 8. MetaPathways stages are displayed here alongside their current statuses. Each stage has the following statuses:
