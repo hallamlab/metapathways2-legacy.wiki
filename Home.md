@@ -2,7 +2,7 @@
 
 ![MetaPathways Logo](http://i.imgur.com/knn8bBb.png)
 
-**The following wiki is https://www.dropbox.com/s/soas73ws19k96ka/Setup.jpgsetupalso available as a pdf [here](https://github.com/dongjaek/MetaPathwaysWiki/blob/master/pdf-test.pdf).**
+**The following wiki is available as a pdf [here](https://github.com/dongjaek/MetaPathwaysWiki/blob/master/pdf-test.pdf).**
 
 ## Table of Contents
 ###### [Overview](#overview-1)
