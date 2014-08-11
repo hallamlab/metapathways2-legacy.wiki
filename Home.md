@@ -170,7 +170,7 @@ In this menu you can specify the required paths of resources for MetaPathways to
 #### Parameters
 
 Many of the MetaPathways pipeline steps have a number of parameters, thresholds, and databases that need to be set. Intelligent defaults are provided based on our experience and literature, but one should consider these settings in the context of their own research.
-![PARAMETERS](http://i.imgur.com/Qx7cwdp.png)
+![PARAMETERS](http://s1380.photobucket.com/user/davidkim9325/media/Parameters_zps6710c5a2.jpg.html?sort=3&o=0)
 
 1. Based on the **Minimum Length** value, MetaPathways will filter nucleotide sequences [Stages](#stages-1) less than the specified length.
 2. If **Delete Replicates** is selected to be "yes", then MetaPathways will delete duplicate sequences on a per-sample basis.
