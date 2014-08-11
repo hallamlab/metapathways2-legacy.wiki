@@ -326,7 +326,17 @@ $ MetaPathways.py -i input_folder/ -o output_folder/ -c template_config.txt -p t
 
 #### MetaPathways Command Line Tutorial
 
+In this section we instruct the user on how to run the pipeline stages by manually calling MetaPathways code through the command line. 
+
+###### Windows (CMD)
+> Calling and running MetaPathways with CMD
+
+###### Mac OS X and Linux (Bash) 
+> Calling and running MetaPathways with Bash
+
 #### MetaPathways Scripts and Modules
+
+MetaPathways is built 
 
 > Explanation of what the code does
 
