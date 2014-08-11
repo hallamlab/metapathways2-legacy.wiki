@@ -318,13 +318,14 @@ A number of data products can be exported from MetaPathways, a tutorial on expor
 
 ## Running MetaPathways from the Command Line
 
-###### [MetaPathways Command Line Tutorial]()
-###### [MetaPathways Scripts and Modules]()
+###### [MetaPathways Command Line Tutorial](#metapathways-command-line-tutorial-1)
+###### [MetaPathways Scripts and Modules](#metapathways-scripts-and-modules-1)
 ```
 $ MetaPathways.py -i input_folder/ -o output_folder/ -c template_config.txt -p tempate_param.txt [-v] [-r overlay] [-s samplename]
 ```
 
 #### MetaPathways Command Line Tutorial
+
 #### MetaPathways Scripts and Modules
 
 > Explanation of what the code does
