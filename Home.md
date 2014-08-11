@@ -402,7 +402,7 @@ In MetaPathways it is possible to export the tables from Results in column/table
 
 Due to the computational demands of sequence homology searches, MetaPathways allows the option to configure grids of computational resources to assist in BLAST and LAST jobs. To compute with grid resources check the "Compute BLAST with grids" box found in [Stages Section 7](#stages-1) and then configure the grid resources available to you. Full explanation and disclosure the grid resource management mechanisms can be found in the [MetaPathways v2.0 paper](http://ieeexplore.ieee.org/xpl/articleDetails.jsp?arnumber=6845516).
 
-![GRIDS](http://i.imgur.com/MBoAu53.png)
+<img src="https://www.dropbox.com/s/7txw4hfxavpxn24/Grids.jpg?dl=1" />
 
 1. This option allows the creation and deletion of configured grids using the + and - buttons with selection of a grid resource using the bar.
 2. If **Enable Grid Service** is checked, then the configured grid resource will always be used for all (B)LAST jobs, regardless of which MetaPathway job the (B)LAST computation is from.
