@@ -452,8 +452,8 @@ Due to the computational demands of sequence homology searches, MetaPathways all
 
 * [D. Hyatt, G.-L. Chen, P. F. Locascio, M. L. Land, F. W. Larimer, and L. J. Hauser, “Prodigal: prokaryotic gene recognition and translation initiation site identification.” BMC Bioinformatics, vol. 11, p. 119, 2010.](http://www.biomedcentral.com/1471-2105/11/119)
 
-* [GENEMARK](http://nar.oxfordjournals.org/content/29/12/2607.long)
+* [Besemer, John, and Mark Borodovsky. "GeneMark: web software for gene finding in prokaryotes, eukaryotes and viruses." Nucleic acids research 33.suppl 2 (2005): W451-W454.](http://nar.oxfordjournals.org/content/29/12/2607.long)
 
-* [METACYC](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC1347490/)
+* [Caspi, R., Foerster, H., Fulcher, C. a, Hopkinson, R., Ingraham, J., Kaipa, P., … Karp, P. D. (2006). MetaCyc: a multiorganism database of metabolic pathways and enzymes. Nucleic Acids Research, 34(Database issue), D511–6. doi:10.1093/nar/gkj128](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC1347490/)
 
-* [BWA](http://www.ncbi.nlm.nih.gov/pubmed/19451168)
+* [Li, H., & Durbin, R. (2009). Fast and accurate short read alignment with Burrows-Wheeler transform. Bioinformatics (Oxford, England), 25(14), 1754–60. doi:10.1093/bioinformatics/btp324](http://www.ncbi.nlm.nih.gov/pubmed/19451168)
