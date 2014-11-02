@@ -38,7 +38,7 @@ MetaPathways is composed of 5 general stages which together include all the pipe
 ###### [Export Pathways](#export-pathways-1)
 
 ##### *QC and ORF Prediction* 
-MetaPathways performs basic quality control, removing duplicate sequences and performing sequence trimming. Open Reading Frame (ORF) prediction can then be performed using Prodigal [REF] or GeneMark [REF], and the final translated amino acid sequences are then trimmed for length. The following MetaPathways steps are included in this stage: PREPROCESS INPUT, ORF PREDICTION, ORF TO AMINO and FILTER AMINOS.
+MetaPathways performs basic quality control, removing duplicate sequences and performing basic sequence filtering and filtering. Open Reading Frame (ORF) prediction can then be performed using Prodigal [REF] or GeneMark [REF], and the final translated amino acid sequences are then filters sequences based on length. The following MetaPathways steps are included in this stage: PREPROCESS INPUT, ORF PREDICTION, ORF TO AMINO and FILTER AMINOS.
 
 ##### *Functional and Taxonomic Annotation* 
 Using (B)LAST, MetaPathways can be used to conduct searches against [Functional and Taxonomic databases](#reference-databases). The following MetaPathways stages are included in this step: COMPUTE REFSCORES, FUNC SEARCH, PARSE FUNC SEARCH, SCAN rRNA, SCAN tRNA and ANNOTATE ORFS.
@@ -134,7 +134,7 @@ If you have previously run MetaPathways2 on your system, you must purge your set
 
 #### Reference Databases
 
-MetaPathways is designed around the use of the COG, KEGG, MetaCyc and RefSeq protein databases for ORF annotations. Although other databases can be used, 16S rRNA searches are provided for the GreenGenes and Silva databases. These database are not distributed with the software due to their ever-growing size; however, a tutorials detailing how to obtained them can be found in [Obtaining Different Protein Sequence Databases](#obtaining-different-protein-sequence-databases-1).
+MetaPathways is designed around the use of the COG, KEGG, MetaCyc and RefSeq protein databases for ORF annotations. Although other databases can be used, 16S rRNA searches are provided for the GreenGenes and Silva databases. These database are not distributed with the software due to their ever-growing size; however, a tutorial detailing how to obtained them can be found in [Obtaining Different Protein Sequence Databases](#obtaining-different-protein-sequence-databases-1).
 
 The folder for reference databases has the following structure:
 ![Imgur](http://i.imgur.com/o31yQ4R.png)
@@ -161,7 +161,7 @@ In this menu you can specify the required paths of resources for MetaPathways to
 
 <img src="https://www.dropbox.com/s/soas73ws19k96ka/Setup.jpg?dl=1" />
 
-1. MetaPathways needs to know where the Python executable is installed on the computer. For Linux and Mac OS X machines this is generally something like `/usr/bin/python`
+1. MetaPathways needs to know where the Python executable is installed on the computer. For Linux and Mac OS X machines this is generally something like `/usr/bin/python` - this can be confirmed by typing 'which python' into the terminal window
 2. The path to the pgdb folder is required by MetaPathways. This path is found inside the Pathway Tools directory and is generally `~/ptools/ptools-local/pgdbs/user`
 3. This field requires the root directory of the MetaPathways Python installation. This is generally `~/MetaPathways_Python`
 4. This path corresponds to the databases required by MetaPathways for (B)LAST and LAST. The root directory of the database directory is required while the directories themselves should be formatted according to [this structure](#reference-databases-1). The path should generally take the form of `~/blastDB`
@@ -173,7 +173,7 @@ Many of the MetaPathways pipeline steps have a number of parameters, thresholds,
 
 <img src="https://www.dropbox.com/s/zs4idtgw4d7o7li/Parameters.jpg?dl=1" />
 
-1. Based on the **Minimum Length** value, MetaPathways will filter nucleotide sequences [Stages](#stages-1) less than the specified length.
+1. Based on the **Minimum Length** value, MetaPathways will filter nucleotide sequences in the input file [Stages](#stages-1) less than the specified length.
 2. If **Delete Replicates** is selected to be "yes", then MetaPathways will delete duplicate sequences on a per-sample basis.
 3. **ORF Prediction** in MetaPathways can be done for both eukaryotic and prokaryotic organisms with GeneMark and Prodigal executables. Prodigal is recommend for prokaryotic sequences, while GeneMark is specialized for eukaryotes.
 4. **Minimum Length** filters predicted ORFs based on a specified length threshold.
@@ -202,7 +202,7 @@ Note: MetaPathways can pick up where it left off, but users should we wary of in
 
 <img src="https://www.dropbox.com/s/2k6gu6tmpjnnzcy/Stages.jpg?dl=1" />
 
-1. This path corresponds to the directory which holds the input `.fasta` files for sequences to run.
+1. This path corresponds to the directory which holds the input `.fasta` files (nucleotides) for sequences to run.
 2. Specifies the output directory for MetaPathways to generate output. Subdirectories will be created for each sample run. 
 3. Specifies the input file extension to be used in MetaPathways, acceptable types are explained in Section 4.
 4. Using this button specifies the input filetype. MetaPathways accepts three general file extensions in a case insensitive format: fasta, gbk-annotated and gbk-unannotated. 
@@ -218,9 +218,11 @@ Process step filters the input nucleotide sequences based on the minimum length,
 The resulting filtered sequences are made available into the folder `preprocessed`
 
 ***ORF PREDICTION***
-The filtered nucleotide sequences are used as input to a gene prediction algorithm, currently prodigal, to detect the gene coding regions.
+The filtered nucleotide sequences are used as input to a gene prediction algorithm, currently prodigal, to detect potential gene coding regions.
 
-The output of the prodigal run is a set of untranslated  open reading frame sequences. The resulting files are available in the `orf_prediction` folder. 
+The output of the prodigal run is a set of untranslated open reading frame sequences. The resulting files are available in the `orf_prediction` folder.
+
+The resulting file is in the `orf_prediction` folder with the extension `.fna` 
 
 ***ORF TO AMINO***
 The resulting GFF files produced by the gene prediction algorithm in the ORF Prediction step are used to translate into the amino acid sequences.
@@ -248,7 +250,7 @@ The results are put in a tabular form in the folder blast_results, with individu
 Raw Tabular BLAST/LAST results from the `blast_results` folder are parsed and filtered for criteria (e.g., BSR, e-value). The parsed results are put in the blast_results folder, and are named with the following convention: `[samplename].[dbname].[algorithm]out.parsed.txt`, e.g., `mysample.refseq_2013.BLASTout.parsed.txt`.
 
 ***SCAN rRNA***
-The pre-processed nucleotide sequences in the `preprocessed` folder are blasted against the selected rRNA databases such as Silva and GreenGenes. The hits passing the specified quality thresholds (e.g., e-value, length, identify, bit-score, etc) are put in the `results/rRNA folder`.
+The pre-processed nucleotide sequences in the `preprocessed` folder are (b)lasted against the selected rRNA databases such as Silva and GreenGenes. The hits passing the specified quality thresholds (e.g., e-value, length, identify, bit-score, etc) are put in the `results/rRNA folder`.
 
 ***SCAN tRNA***
 The filtered nucleotide sequences from the `preprocessed` folder are scanned with tRNA-Scan to find the tRNAs. Results are placed in the `results/tRNA` folder.
@@ -263,7 +265,7 @@ The functional annotations of the ORFs stored in the `.gff` file are reformatted
 The functional annotations of the ORFs stored in the `.gff` file are reformatted into the GenBank (`.gbk`) format and placed in the `genbank` directory.
 
 ***CREATE ANNOT REPORTS***
-This is large step that summarizes the ORF annotations on the KEGG, COG, and MetaCyc functional hierarchies, as well as the NCBI Taxonomy Tree via the LCA algorithm. This step can take some time to run, but uses some out-of-core computing techniques to keep memory requirements to a minimum, and scale to large samples.
+This is large step that summarizes the ORF annotations on the KEGG, COG, and MetaCyc functional hierarchies, as well as the NCBI Taxonomy Tree via the LCA algorithm. This step can take some time to run, but uses some out-of-core computing techniques to keep memory requirements to a minimum and scale to large samples.
 
 The result files are placed in the folder `results/annotation_table`.
 
@@ -272,12 +274,14 @@ MLTreeMap step searches for a set of 40 universally present COGs as marker genes
 
 ***BUILD ePGDB***
 The pathway prediction algorithm Pathologic in the Pathway Tools software is run with the folder `ptools` as the input. The result of this step is an ePGDB (environmental pathway genome database).
-The resulting ePGDB is in the `~/ptools-local/pgdbs/user` folder. They can be viewed using the Pathway Tools software.
+The resulting environmental Pathway Genome Database (ePGDB) is in the `~/ptools-local/pgdbs/user` folder. They can be viewed using the Pathway Tools software.
 
 ***COMPUTE RPKM***
-Based on the availability of the sam files containg the original sequences sequence reads, MetaPathways will use bwa [REF] to recruit the short reads into the detect ORFs found in the input contigs using reads per kilobase per million mapped (RPKM) statistic.
+Based on the availability of the sam files containg the original sequences sequence reads, MetaPathways will use bwa [REF] to recruit the short reads into the detected ORFs found in the input contigs using reads per kilobase per million mapped (RPKM) statistic.
 
-The results are dropped in the `results/rpkm` folder are used by the tool for reporting RPKM values values. 
+The bwa results (sam files) are dropped in the `results/rpkm` folder are used by the tool for reporting RPKM values values. 
+
+Note: the name of the sam file must match the name of the input file exactly for MetaPathways to properly detect the appropriate files. 
 
 #### Run
 
@@ -286,12 +290,12 @@ This tab is used to monitor a MetaPathways run in progress.
 <img src="https://www.dropbox.com/s/bagtdukvd2vl0x8/Run.jpg?dl=1" />
 
 1. MetaPathways will visualize the total percentage of the run's completion as a progress bar.
-2. Run and Cancel buttons executes and cancels the current MetaPathways with the specified settings in the Parameters and Stages tabs
+2. Run and Cancel buttons execute and cancel the current MetaPathways process given the specified settings in the Parameters and Stages tabs.
 3. Drop-down menu of currently running samples. Switching samples will update the entire menu with the selected sample's progress.
 4. **Overwrite** will function equivalently to specifying **Redo** for all the Stages specified in [Stages](#stages-1).
-5. **Verbose Run Log** provides a more verbose output describing each executed python command in detail and **Overwrite** wipes out all current results to provide a clean-run, this is equivalent to running all steps with `redo`.
-6. **Shows Errors** will display all errors encountered by MetaPathways in sequential format in a popup window
-7. **Log file** is the real-time log file
+5. **Verbose Run Log** provides a more verbose output describing each executed python command in detail. This can be a great way to debug any encountered problems. 
+6. **Shows Errors** will display all errors encountered by MetaPathways sequentially in a popup window
+7. **Log file** is the real-time log file.
 8. MetaPathways stages are displayed here alongside their current statuses. Each stage has the following statuses:
     * checkmark - stage completed successfully
     * ellipses - stage is currently running
@@ -303,7 +307,7 @@ This tab is used to monitor a MetaPathways run in progress.
 
 #### Results
 
-This tab allows you to query and interact with the pipeline results.
+This tab allows you to export, query and interact with the pipeline results.
 
 <img src="https://www.dropbox.com/s/c86he5l48flol84/RESULTS.jpg?dl=1" />
 
@@ -388,10 +392,10 @@ In order to setup MetaPathways for a run of tasks, a series of task specific inp
 ![SetupParameters](http://i.imgur.com/R1ZcZcH.png)
 3. MetaPathways Input and Output Selection
 
-When selecting input for a MetaPathways run, the input folder must be selected, however the output folder can be generated given a path. The input usage is dependent of the file extensions. The file extensions are as follows: for fasta files, all files ending with .fasta .fna .faa ???? regardless of case will be available under fasta files. annotated gbk and unannotated gbk.
+When selecting input for a MetaPathways run, the input folder must be selected, however the output folder can be generated given a path. The input usage is dependent of the file extensions. The file extensions are as follows: for fasta files, all files ending with .fasta .fna .faa and.fa will be available for selection. annotated gbk and unannotated gbk files may also be used.
 4. MetaPathways Stage Selection 
 
-When selecting the stages, there are three options available: Run, Skip and Redo. When Run is selected, MetaPathways will compute the stage only if the stage had not previously been computed by MetaPathways for the task at hand. This is an optimization reason. If skip is selected MetaPathways will not compute the selected stage. If Redo is selected MetaPathways will compute the stage selected even if it had previously been computed by the task.
+When selecting the stages, there are three options available: Run, Skip and Redo. When Run is selected, MetaPathways will compute the stage only if the stage had not previously been computed. If Skip is selected MetaPathways will not compute the selected stage. If Redo is selected MetaPathways will compute the stage selected even if it had previously been computed by the task (deleting any previous versions of the generated files).
 ![InputParameters](http://i.imgur.com/X866v5Q.png)
 5. Running MetaPathways 
 
@@ -399,20 +403,39 @@ When selecting the stages, there are three options available: Run, Skip and Redo
 
 ##### Interacting with Results
 
+The MetaPathways GUI is designed to help users query their output. This can be done in two modes (Individual and Comparative). 
+
+In either mode the following tabs are available and exportable:
+
+RUN STATS  - This window will display (for one or more samples) basic information about your input file(s) before and after sequence filtering, total (B)LAST hits for each database, and  total functional and taxonomic annotations meeting user specified thresholds. 
+
+Functional Databases (E.G.; COG, KEGG, METACYC, SEED, CAZY) - Results for each of these databases (if available to MetaPathways) will be displayed in its own tab. All of these databases have a heirarchial structure. Thus, results can be viewed at multiple levels. To start, each tab will display the results at the lowest level (most general). The level can be increased using the button located in the lower right hand corner. In Individual mode there is single column, while in Comparative mode each sample is in its own column. By default the results are displayed in ORK counts, however this can be switched to RPKM using the button located on the lower left hand corner. The user can also select 'Hide Zero Rows' or 'Show Hierarchy' depending on preference. Subsets of the data can be explored by double clicking on any functional category or set of ORF/RPKM counts. This will generate pop-up window containing only the selected results.   
+
 ###### Individual Samples
+
+Several additional tabs appear only in Individual mode which can all be exported: 
+
+CONT LEN HIST - This tab displays a contig length histogram
+
+ORF LEN HIST - This tab displays an ORF length histogram
+
+FUNCTIONAL TAXONOMY - This tab displays the annotated taxonomy of each ORF (when available) as well as the LCA* taxonomy of each contig.
+
+Taxonomic Databases - for each taxonomic database available to MetaPathways a tab containing the ORFs and taxonomic annotations is available. For each annotation the start, end, sequence similarity, evalue and bit scores for each hit are also given.
+
+tRNA-Scan - The contig, tRNA type, anticodon, start position, end position and strand (+ -) on which the tRNA was found.   
 
 ###### Comparative Mode
 
+By checking the box 'Comparative Mode' and then 'Select Samples' a pop-up window were the user can select any number of samples will appear.  This mode allows the user to create tables comparing multiple samples across any relevant databases. This is only possible for RUN STATS and the functional databases that have heirarchal structure (described above).  
+
 ##### Data Export
 
-In MetaPathways it is possible to export the tables from Results in column/table format. 
-
-> Include pictures
-> Include numbers, explain the numbers as I go.
+In MetaPathways it is possible to export the tables from Results window in column/table format. Results from any eRsults tab can be exported using the Export button in the lower right hand corner. Export options include txt (csv, tsv), or MEGAN [REF] compatiable files (containing ORF counts or RPKM) as well as the contigs, orfs or amino acid sequences annotated by the database where applicable. Histograms are exported as png files. 
 
 ##### Downstream Analysis
 
-> Ask Niels for Downstream Analysis scripts later, add them into a special GitHub repository on HallamLab and then write a bunch of tutorials for them later
+There are a lot of downstream analysis that can be run, however, several  examples using R can be found here (http://rpubs.com/nielshanson/stamps2014_downstream).
 
 ##### Setting Up Multiple Grids
 
