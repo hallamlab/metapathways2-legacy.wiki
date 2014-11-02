@@ -407,35 +407,35 @@ The MetaPathways GUI is designed to help users query their output. This can be d
 
 In either mode the following tabs are available and exportable:
 
-RUN STATS  - This window will display (for one or more samples) basic information about your input file(s) before and after sequence filtering, total (B)LAST hits for each database, and  total functional and taxonomic annotations meeting user specified thresholds. 
+RUN STATS  - This window will display (for one or more samples) basic information about your input file(s) such as contains and ORF counts before and after sequence filtering, total (B)LAST hits for each database, and total functional and taxonomic annotations meeting user specified thresholds. 
 
-Functional Databases (E.G.; COG, KEGG, METACYC, SEED, CAZY) - Results for each of these databases (if available to MetaPathways) will be displayed in its own tab. All of these databases have a heirarchial structure. Thus, results can be viewed at multiple levels. To start, each tab will display the results at the lowest level (most general). The level can be increased using the button located in the lower right hand corner. In Individual mode there is single column, while in Comparative mode each sample is in its own column. By default the results are displayed in ORK counts, however this can be switched to RPKM using the button located on the lower left hand corner. The user can also select 'Hide Zero Rows' or 'Show Hierarchy' depending on preference. Subsets of the data can be explored by double clicking on any functional category or set of ORF/RPKM counts. This will generate pop-up window containing only the selected results.   
+Functional Databases (E.G.; COG, KEGG, METACYC, SEED, CAZY) - Results for each of these databases (if available to MetaPathways) will be displayed in its own tab. All of these databases have a hierarchal structure, thus results can be viewed at multiple levels. To start, each tab will display the results at the lowest level (most general). The level can be increased using the button located in the lower right hand corner. In Individual mode there is single column, while in Comparative mode each sample is in its own column. By default the results are displayed in ORF counts, however this can be switched to RPKM using the button located on the lower left hand corner. The user can also select 'Hide Zero Rows' or 'Show Hierarchy' depending on preference. Subsets of the data can be explored by double clicking on any functional category or set of ORF/RPKM counts. This will generate a pop-up window containing only the selected results.   
 
 ###### Individual Samples
 
-Several additional tabs appear only in Individual mode which can all be exported: 
+Several additional tabs appear only in Individual mode: 
 
 CONT LEN HIST - This tab displays a contig length histogram
 
 ORF LEN HIST - This tab displays an ORF length histogram
 
-FUNCTIONAL TAXONOMY - This tab displays the annotated taxonomy of each ORF (when available) as well as the LCA* taxonomy of each contig.
+FUNCTIONAL TAXONOMY - This tab displays the annotated taxonomy of each ORF as well as the LCA* taxonomy of each contig.
 
-Taxonomic Databases - for each taxonomic database available to MetaPathways a tab containing the ORFs and taxonomic annotations is available. For each annotation the start, end, sequence similarity, evalue and bit scores for each hit are also given.
+Taxonomic Databases - for each taxonomic database available to MetaPathways a tab containing the ORFs and corresponding taxonomic annotations is displayed. For each annotation the start, end, sequence similarity, evalue and bit scores for each hit are also given.
 
-tRNA-Scan - The contig, tRNA type, anticodon, start position, end position and strand (+ -) on which the tRNA was found.   
+tRNA-Scan - This tab details the contig, tRNA type, anticodon, start position, end position and strand (+ -) on which a tRNA was found.   
 
 ###### Comparative Mode
 
-By checking the box 'Comparative Mode' and then 'Select Samples' a pop-up window were the user can select any number of samples will appear.  This mode allows the user to create tables comparing multiple samples across any relevant databases. This is only possible for RUN STATS and the functional databases that have heirarchal structure (described above).  
+By checking the box 'Comparative Mode' and then 'Select Samples' a pop-up window where the user can select any number of samples will appear.  This mode allows the user to create tables comparing multiple samples across any relevant databases. Only the RUN STATS and the functional database tabs are available in this mode.
 
 ##### Data Export
 
-In MetaPathways it is possible to export the tables from Results window in column/table format. Results from any eRsults tab can be exported using the Export button in the lower right hand corner. Export options include txt (csv, tsv), or MEGAN [REF] compatiable files (containing ORF counts or RPKM) as well as the contigs, orfs or amino acid sequences annotated by the database where applicable. Histograms are exported as png files. 
+In MetaPathways it is possible to export the tables from Results window in column/table format. Results from any Results tab can be exported using the Export button located in the lower right hand corner. Export options include txt (csv, tsv), or MEGAN [REF] compatiable files (containing ORF counts or RPKM) as well as the contigs, orfs or amino acid sequences annotated by a given database where applicable. Histograms are exported as png files. 
 
 ##### Downstream Analysis
 
-There are a lot of downstream analysis that can be run, however, several  examples using R can be found here (http://rpubs.com/nielshanson/stamps2014_downstream).
+There are a lot of downstream analysis that can be run, several examples using R can be found here (http://rpubs.com/nielshanson/stamps2014_downstream).
 
 ##### Setting Up Multiple Grids
 
