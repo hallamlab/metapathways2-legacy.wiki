@@ -1,28 +1,47 @@
-# MetaPathways v2.0 Wiki
+# MetaPathways v2.5 Wiki 
 
 ![MetaPathways Logo](http://i.imgur.com/knn8bBb.png)
 
-**The following wiki is available as a pdf [here](https://github.com/dongjaek/MetaPathwaysWiki/blob/master/pdf-test.pdf).**
+Welcome to the MetaPathways v2.5 wiki! Here we have a knowledge base detailing installation, usage, example use cases, known issues, and academic references to learn more details about the methods used.
+
+**Note: If you find any inconsistencies with this document, have questions, or have found additional installation and usage bugs, please [raise an issue] on the GitHub repo.
 
 ## Table of Contents
 ###### [Overview](#overview)
-###### [Setup, Installation, Configuration and Maintenance](#setup-installation-configuration-and-maintenance-1)
+###### [Setup, Installation, and Configuration](#setup-installation-configuration)
 ###### [Running MetaPathways with the GUI](#running-metapathways-with-a-gui)
 ###### [Running MetaPathways from the Command Line](#running-metapathways-from-the-command-line-1)
-###### [Examples Tutorials and Walkthroughs](#examples-tutorials-and-walkthroughs-1)
-###### [Known Issues and Support](#known-issues-and-support-1)
-###### [References](#references-1)
+###### [Interacting with Results](#interacting-with-results)
+###### [Downstream Analysis](#downstream-analysis)
+###### [References](#references)
 
 ## Overview
 
-**MetaPathways v2.0** is a genomic analysis pipeline for the annotation and analysis for environmental sequence information. Version 2.0 has a number of improvements over our previous pipeline, including:
+MetaPathways v2.5 is a meta'omic analysis pipeline for the annotation and analysis for environmental sequence information. This release has a number of improvements over [our previous pipeline](https://github.com/hallamlab/metapathways), including:
 
 * a **graphical user interface (GUI)** for easier setup and process monitoring
-* interactive data **visualization and sub-setting** via a **custom Knowledge Engine data** structure
-* a **master-worker model** is implemented task management allowing users to scavenge computational results from a number of worker grids in an ad hoc, asynchronous, distributed network
+* **interactive data visualization and data query** via a custom Knowledge Engine data structure
+* compute grid tasks **via a master-worker model** of worker grids in an ad hoc, asynchronous, distributed network (available on command line)
 * **refinements and bug fixes** to the underlying Python code
+* **automated calculation of reads per kilobase per million (RPKM)** for every predicted open reading frame (ORF)
 
-Technical details of the master-worker algorithm and Knowledge Engine data structures can be found in its [associated publication](#references-1): 
+Technical details of the master-worker algorithm and Knowledge Engine data structures can be found in its [associated publication](#references-1). If using MetaPathways for academic work, please cite either:
+
+* [K. M. Konwar, N. W. Hanson, A. P. Pagé, S. J. Hallam, MetaPathways: a modular pipeline for constructing pathway/genome databases from environmental sequence information. BMC Bioinformatics 14, 202 (2013)](http://www.biomedcentral.com/1471-2105/14/202)
+* [N. W. Hanson, K. M. Konwar, S.-J. Wu, S. J. Hallam, MetaPathways v2.0: A master-worker model for environmental Pathway/Genome Database construction on grids and clouds. Computational Intelligence in Bioinformatics and Computational Biology, 2014 IEEE Conference on, 1–7 (2014)](http://dx.doi.org/10.1109/CIBCB.2014.6845516)
+
+### Pipeline Overview
+
+MetaPathways is composed of five general stages encompassing a number of analytical or data handling steps (Figure 1):
+
+1. QC and ORF Prediction: Here MetaPathways performs basic quality control including removing duplicate sequences and sequence trimming. Open Reading Frame (ORF) prediction in then performed on the QC'ed sequences using [Prodigal](#references-2) or [GeneMark](#references-3). The final translated ORFs and now also trimmed according to a user-defined. 
+    * MetaPathways steps: `PREPROCESS INPUT`, `ORF PREDICTION`,  and `FILTER AMINOS`
+
+## References
+
+1. [N. W. Hanson, K. M. Konwar, S.-J. Wu, S. J. Hallam, MetaPathways v2.0: A master-worker model for environmental Pathway/Genome Database construction on grids and clouds. Computational Intelligence in Bioinformatics and Computational Biology, 2014 IEEE Conference on, 1–7 (2014)](http://dx.doi.org/10.1109/CIBCB.2014.6845516)
+2. D. Hyatt et al., Prodigal: prokaryotic gene recognition and translation initiation site identification. BMC Bioinformatics 11, 119 (2010).
+3. D. Hyatt, P. F. LoCascio, L. J. Hauser, E. C. Uberbacher, Gene and translation initiation site prediction in metagenomic sequences. Bioinformatics 28, 2223–2230 (2012).
 
 **MetaPathways v1.0** is available on the [HallamLab GitHub](https://github.com/hallamlab/MetaPathways) with the associated wiki found [here](https://github.com/hallamlab/MetaPathways/wiki).
 Details regarding MetaPathways v1.0 [can be found in it's publication](#references-1):
