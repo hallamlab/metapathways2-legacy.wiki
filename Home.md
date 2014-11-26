@@ -32,15 +32,15 @@ Technical details of the master-worker algorithm and Knowledge Engine data struc
 
 ### Pipeline Overview
 
-MetaPathways is composed of five general stages encompassing a number of analytical or data handling steps (Figure 1):
+MetaPathways is composed of five general stages, encompassing a number of analytical or data handling steps **(Figure 1)**:
 
-1. **QC and ORF Prediction**: Here MetaPathways performs basic quality control including removing duplicate sequences and sequence trimming. Open Reading Frame (ORF) prediction in then performed on the QC'ed sequences using Prodigal [2](#references-1) or GeneMark [3](#references-1). The final translated ORFs and now also trimmed according to a user-defined. 
+1. **QC and ORF Prediction**: Here MetaPathways performs basic quality control (QC) including removing duplicate sequences and sequence trimming. Open Reading Frame (ORF) prediction is then performed on the QC'ed sequences using Prodigal [[2](#references-1)] or GeneMark [[3](#references-1)]. The final translated ORFs and now also trimmed according to a user-defined. 
     * MetaPathways steps: `PREPROCESS INPUT`, `ORF PREDICTION`,  and `FILTER AMINOS`
-2. **Functional and Taxonomic Annotation**: Using (B)LAST [4,5](#references-1), MetaPathways can be used to conduct searches against functional and taxonomic databases specified by the user. 
+2. **Functional and Taxonomic Annotation**: Using seed-and-extend homology search algorithms [(B)LAST [4,5](#references-1)], MetaPathways can be used to conduct searches against functional and taxonomic databases specified by the user. 
     * MetaPathways steps: `FUNC SEARCH`, `PARSE FUNC SEARCH`, `SCAN rRNA`, and `ANNOTATE ORFS`
-3. **Analyses**: After sequence annotation, MetaPathways performs further taxonomic analyses including LCA, ML-TreeMap, and tRNA Scan, and prepares found annotations for environmental Pathway/Genome database (ePGDB) creation via Pathway Tools.
+3. **Analyses**: After sequence annotation, MetaPathways performs further taxonomic analyses including the [Lowest Common Ancestor (LCA) algorithm](http://ab.inf.uni-tuebingen.de/software/megan/) [[6](#references-1)] and [tRNA Scan](http://lowelab.ucsc.edu/tRNAscan-SE/) [[7](#references-1)], and prepares found annotations for environmental Pathway/Genome database (ePGDB) creation via Pathway Tools.
     * MetaPathways Steps: `PATHOLOGIC INPUT`, `CREATE ANNOT REPORTS`, and `COMPUTE RPKM`.
-4. **ePGDB Creation**: MetaPathways then predicts [MetaCyc pathways](http://www.metacyc.com) [6](#references-1) via the [Pathway Tools software](http://brg.ai.sri.com/ptools/) [7](#references-1) and the PathoLogic prediction algorithm [8](#references-1), resulting in the creation of an ePGDB, a integrative data structure of sequences, genes, pathways, and literature annotations for integrative interpretation.
+4. **ePGDB Creation**: MetaPathways then predicts [MetaCyc pathways](http://www.metacyc.com) [[8](#references-1)] via the [Pathway Tools software](http://brg.ai.sri.com/ptools/) [[9](#references-1)] and the PathoLogic prediction algorithm [[10](#references-1)], resulting in the creation of an ePGDB, a integrative data structure of sequences, genes, pathways, and literature annotations for integrative interpretation.
     * MetaPathways Steps: `BUILD ePGDB`
 5. **Pathway Export**: Here MetaCyc pathways or reactions are exported in a tabular format for downstream analysis. *As of the v2.5 release, MetaPathways will perform this step automatically.*
     * MetaPathways Steps: `BUILD ePGDB`
@@ -411,6 +411,8 @@ Note: There are some small differences in functionality when comparing multiple 
 3. D. Hyatt, P. F. LoCascio, L. J. Hauser, E. C. Uberbacher, Gene and translation initiation site prediction in metagenomic sequences. Bioinformatics 28, 2223–2230 (2012).
 4. S. F. Altschul, W. Gish, W. Miller, E. W. Myers, D. J. Lipman, Basic local alignment search tool. J Mol Biol 215, 403–410 (1990).
 5. S. M. Kiełbasa, R. Wan, K. Sato, P. Horton, M. C. Frith, Adaptive seeds tame genomic sequence comparison. Genome Res 21, 487–493 (2011).
-6. R. Caspi et al., The MetaCyc database of metabolic pathways and enzymes and the BioCyc collection of pathway/genome databases. Nucleic Acids Research 38, D473–D479 (2009).
-7. P. D. Karp, S. Paley, P. Romero, The pathway tools software. Bioinformatics 18, S225–S232 (2002).
-8. P. D. Karp, M. Latendresse, R. Caspi, The pathway tools pathway prediction algorithm. Stand Genomic Sci 5, 424–429 (2011).
+6. D. H. Huson, A. F. Auch, J. Qi, S. C. Schuster, MEGAN analysis of metagenomic data. Genome Res 17, 377–386 (2007).
+7. T. M. Lowe, S. R. Eddy, tRNAscan-SE: a program for improved detection of transfer RNA genes in genomic sequence. Nucleic Acids Research 25, 0955–0964 (1997).
+8. R. Caspi et al., The MetaCyc database of metabolic pathways and enzymes and the BioCyc collection of pathway/genome databases. Nucleic Acids Research 38, D473–D479 (2009).
+9. P. D. Karp, S. Paley, P. Romero, The pathway tools software. Bioinformatics 18, S225–S232 (2002).
+10. P. D. Karp, M. Latendresse, R. Caspi, The pathway tools pathway prediction algorithm. Stand Genomic Sci 5, 424–429 (2011).
