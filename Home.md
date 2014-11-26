@@ -43,6 +43,10 @@ MetaPathways is composed of five general stages encompassing a number of analyti
 4. **ePGDB Creation**: MetaPathways then predicts [MetaCyc pathways](http://www.metacyc.com) [6](#references-1) via the [Pathway Tools software](http://brg.ai.sri.com/ptools/) [7](#references-1) and the PathoLogic prediction algorithm [8](#references-1), resulting in the creation of an ePGDB, a integrative data structure of sequences, genes, pathways, and literature annotations for integrative interpretation.
     * MetaPathways Steps: `BUILD ePGDB`
 5. **Pathway Export**: Here MetaCyc pathways or reactions are exported in a tabular format for downstream analysis. *As of the v2.5 release, MetaPathways will perform this step automatically.*
+    * MetaPathways Steps: `BUILD ePGDB`
+
+![MetaPathways Overview](http://i.imgur.com/HOacG2l.png)
+**Figure 1.** *MetaPathways Overview.* The pipeline consists of five general steps: QC & ORF prediction, functional annotation, taxonomic analyses, environmental Pathway/Genome Database creation, and Pathway Export.
 
 ## References
 
