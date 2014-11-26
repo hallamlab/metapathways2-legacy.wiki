@@ -36,44 +36,43 @@ MetaPathways is composed of five general stages, encompassing a number of analyt
 
 1. **QC and ORF Prediction**: Here MetaPathways performs basic quality control (QC) including removing duplicate sequences and sequence trimming. Open Reading Frame (ORF) prediction is then performed on the QC'ed sequences using Prodigal [[2](#references-1)] or GeneMark [[3](#references-1)]. The final translated ORFs and now also trimmed according to a user-defined. 
     * MetaPathways steps: `PREPROCESS INPUT`, `ORF PREDICTION`,  and `FILTER AMINOS`
-2. **Functional and Taxonomic Annotation**: Using seed-and-extend homology search algorithms [(B)LAST [4,5](#references-1)], MetaPathways can be used to conduct searches against functional and taxonomic databases specified by the user. 
+2. **Functional and Taxonomic Annotation**: Using seed-and-extend homology search algorithms (B)LAST [[4,5](#references-1)], MetaPathways can be used to conduct searches against functional and taxonomic databases. 
     * MetaPathways steps: `FUNC SEARCH`, `PARSE FUNC SEARCH`, `SCAN rRNA`, and `ANNOTATE ORFS`
-3. **Analyses**: After sequence annotation, MetaPathways performs further taxonomic analyses including the [Lowest Common Ancestor (LCA) algorithm](http://ab.inf.uni-tuebingen.de/software/megan/) [[6](#references-1)] and [tRNA Scan](http://lowelab.ucsc.edu/tRNAscan-SE/) [[7](#references-1)], and prepares found annotations for environmental Pathway/Genome database (ePGDB) creation via Pathway Tools.
+3. **Analyses**: After sequence annotation, MetaPathways performs further taxonomic analyses including the [Lowest Common Ancestor (LCA) algorithm](http://ab.inf.uni-tuebingen.de/software/megan/) [[6](#references-1)] and [tRNA Scan](http://lowelab.ucsc.edu/tRNAscan-SE/) [[7](#references-1)], and prepares detected annotations for environmental Pathway/Genome database (ePGDB) creation via Pathway Tools.
     * MetaPathways Steps: `PATHOLOGIC INPUT`, `CREATE ANNOT REPORTS`, and `COMPUTE RPKM`.
-4. **ePGDB Creation**: MetaPathways then predicts [MetaCyc pathways](http://www.metacyc.com) [[8](#references-1)] via the [Pathway Tools software](http://brg.ai.sri.com/ptools/) [[9](#references-1)] and the PathoLogic prediction algorithm [[10](#references-1)], resulting in the creation of an ePGDB, a integrative data structure of sequences, genes, pathways, and literature annotations for integrative interpretation.
+4. **ePGDB Creation**: MetaPathways then predicts [MetaCyc pathways](http://www.metacyc.com) [[8](#references-1)] using the [Pathway Tools software](http://brg.ai.sri.com/ptools/) [[9](#references-1)] and its pathway prediction algorithm PathoLogic [[10](#references-1)], resulting in the creation of an environmental Pathway/Genome Database (ePGDB), an integrative data structure of sequences, genes, pathways, and literature annotations for integrative interpretation.
     * MetaPathways Steps: `BUILD ePGDB`
 5. **Pathway Export**: Here MetaCyc pathways or reactions are exported in a tabular format for downstream analysis. *As of the v2.5 release, MetaPathways will perform this step automatically.*
     * MetaPathways Steps: `BUILD ePGDB`
 
 ![MetaPathways Overview](http://i.imgur.com/HOacG2l.png)
 
-**Figure 1.** *MetaPathways Overview.* The pipeline consists of five general steps: QC & ORF prediction, functional annotation, taxonomic analyses, environmental Pathway/Genome Database creation, and Pathway Export.
+**Figure 1.** *MetaPathways Overview.* The pipeline consists of five general steps: Quality Control (QC) & Open Reading Frame (ORF)/Gene prediction, functional annotation, taxonomic analyses, environmental Pathway/Genome Database (ePGDB) creation, and Pathway Export.
 
 ## Setup, Installation, and Configuration
 
-We have endeavored to make the system prerequisites minimal, however, MetaPathways does have the following dependencies:
+We have endeavored to make the system prerequisites minimal, however, MetaPathways has the following dependencies:
 
 * Unix-based operating system (e.g., OSX, Ubuntu)
 * Python 2.7
 * Pathway Tools
 
-Further, the MetaPathways v2.5 download requires two downloads:
+Further, the MetaPathways v2.5 download has two parts:
 
 1. The [MetaPathways v2.5 GitHub Release](https://github.com/hallamlab/metapathways2/archive/master.zip): containing the Python source code, as well as compiled binaries and GUI executables for Mac OSX and Ubuntu
 2. The [MetaPathwaysDB.zip](https://www.dropbox.com/s/ye3kpve041e0r39/MetaPathways_DBs.zip?dl=0): contains the MetaCyc and COG sequence databases and support files for the various functional hierarcies (e.g., KEGG, COG, MetaCyc, CAZy, etc.)
 
-Download and extract the above, and note the locations you install the `metapathways2.5` and `MetaPathwaysDBs` directories on your system, as you’ll need them in a follow-up configuration step.
+Download and extract the above, and **note the locations** you install the `metapathways2.5` and `MetaPathwaysDBs` directories on your system, as you’ll need them in a follow-up configuration step.
 
 ##### Mac OS X
 
-* Mount the `MetaPathways2.dmg` found in the GitHub repo and transfer the MetaPathways2 executable to the `Applications`.
-* Launch the `MetaPathways2` application through Finder to begin.
+* Mount the `MetaPathways2.dmg` found in the GitHub repository and transfer the `MetaPathways2` executable to the `Applications`.
+* Launch `MetaPathways2` through the OSX Finder to begin.
 
 ##### Linux-based systems (Ubuntu)
 
-* Extract the
-* Run the `MetaPathways2.Ubuntu.zip` executable to start the GUI with
-`./MetaPathways2` (note: you may have to change permissions with `chmod`)
+* Extract the `MetaPathways2.Ubuntu.zip`
+* Run the `MetaPathways2` executable to start the GUI with `./MetaPathways2`. You may have to change permissions (e.g., `chmod 700 MetaPathways2`).
 * Alternatively, run the `MetaPathways.sh` if the above doesn’t work
 
 ##### Windows Systems
@@ -82,8 +81,8 @@ Download and extract the above, and note the locations you install the `metapath
 
 ##### Notes
 
-* Many of the reference protein (e.g., RefSeq, KEGG, SEED, etc.) or taxonomic (e.g., Silva, GreenGenes) databases are not included in the MetaPathways downloads due to their ever-growing size. See the NCBI FTP for how to download the RefSeq sequences.
-* MetaPathways also requires a variety of executables in order to run. If you have a system other than Ubuntu or OSX, it is possible that these will not work for you. In this case you’ll have to compile these from source for your system. The source code of these binaries can be found in executables/source of the GitHub repo. See the section on Compiling Custom Executables for more details.
+* Many of the reference protein (e.g., RefSeq, KEGG, SEED, etc.) or taxonomic (e.g., Silva, GreenGenes) databases are not included in the MetaPathways downloads due to their ever-growing size. See the section [Obtaining Protein Sequence Databases](#obtaining-protein-sequence-databases) for tips on obtaining the latest copies of protein sequence databases, inlacing RefSeq [[11](#references-1)].
+* MetaPathways also requires a variety of executables in order to run. If you have a system other than Ubuntu or OSX, it is possible that these will not work for you. In this case you’ll have to compile these from source for your system. The source code of these binaries can be found in `executables/source` of the GitHub repo. See the section on Compiling Custom Executables for more details.
 
 ##### Configuration
 
@@ -100,6 +99,18 @@ MetaPathways is designed around the use of the COG, KEGG, MetaCyc, CAZy, and Ref
     * `ncbi_tree/` : flat file of the NCBI taxonomic database and translation file
 
 **Raw fasta files of database sequences** can be added to the `functional/` and `taxonomic/` directories. MetaPathways will format sequence databases for each of the fasta files, putting the formatted databases in the formatted sub-directory.  Here it is possible to add additional custom protein databases by including them in their respective folders. The additional sequences will be searched against, however, since many of the analytical features of MetaPathways is built around specific databases, not all downstream analytical steps can be applied.
+
+### Obtaining Protein Sequence Databases
+
+Sequence homology searches via BLAST or LAST require curated taxonomic or functional reference databases to conduct functional and taxonomic annotation. Here we state a few tips for obtaining sequences for these databases.
+
+* RefSeq is a curated non-redundant set of genes from cultivated species maintained by the NCBI. RefSeq is available for free from ftp://ftp.ncbi.nlm.nih.gov/refseq/. Further information can be found at http://www.ncbi.nlm.nih.gov/refseq/.
+* The COG database is used for homology searches amongst orthologs and is available free from ftp://ftp.ncbi.nih.gov/pub/wolf/COGs/COG0303. Further information can be found at http://www.ncbi.nlm.nih.gov/COG/.
+* MetaCyc is a collection of metabolic pathways, genes and proteins and is part of the BioCyc collection. MetaCyc can be obtained for free from http://metacyc.org/.
+* KEGG (Kyoto Encyclopedia of Genes and Genomes) since 2011 requires a licence to obtain, but is considered one of the primary sequence databases. It can be obtained from http://www.genome.jp/kegg/pathway.html.
+* The SEED database, popularized in the MG-RAST online sequencing service, is available from ftp://ftp.theseed.org/. With information regarding the database found on their website http://www.theseed.org/wiki/Main_Page.
+* GreenGenes is an RNA database for ARB and can be downloaded for free from http://greengenes.lbl.gov/Download/. Further information can be found at http://greengenes.lbl.gov/cgi-bin/nph-index.cgi.
+* Silva is another rRNA database for ARB which can be downloaded for free. The LSU (large sub unit) rRNA database and the SSU (small sub unit) database both be found from http://www.arb-silva.de/download/arb-files/. Further information regarding the Silva database is found on http://www.arb-silva.de/.
 
 ## Running MetaPathways with the GUI
 
@@ -289,17 +300,7 @@ where,
 
 Aside from the ability to specify specific samples to run with the `-s` option, usage is almost identical to the [MetaPathways v1.0 pipeline](https://github.com/hallamlab/MetaPathways/wiki/MetaPathways-v1.0-Installation).
 
-#### Obtaining Protein Sequence Databases
 
-Sequence homology searches via BLAST or LAST require curated taxonomic or functional reference databases to conduct functional and taxonomic annotation. Here we state a few tips for obtaining sequences for these databases.
-
-* RefSeq is a curated non-redundant set of genes from cultivated species maintained by the NCBI. RefSeq is available for free from ftp://ftp.ncbi.nlm.nih.gov/refseq/. Further information can be found at http://www.ncbi.nlm.nih.gov/refseq/.
-* The COG database is used for homology searches amongst orthologs and is available free from ftp://ftp.ncbi.nih.gov/pub/wolf/COGs/COG0303. Further information can be found at http://www.ncbi.nlm.nih.gov/COG/.
-* MetaCyc is a collection of metabolic pathways, genes and proteins and is part of the BioCyc collection. MetaCyc can be obtained for free from http://metacyc.org/.
-* KEGG (Kyoto Encyclopedia of Genes and Genomes) since 2011 requires a licence to obtain, but is considered one of the primary sequence databases. It can be obtained from http://www.genome.jp/kegg/pathway.html.
-* The SEED database, popularized in the MG-RAST online sequencing service, is available from ftp://ftp.theseed.org/. With information regarding the database found on their website http://www.theseed.org/wiki/Main_Page.
-* GreenGenes is an RNA database for ARB and can be downloaded for free from http://greengenes.lbl.gov/Download/. Further information can be found at http://greengenes.lbl.gov/cgi-bin/nph-index.cgi.
-* Silva is another rRNA database for ARB which can be downloaded for free. The LSU (large sub unit) rRNA database and the SSU (small sub unit) database both be found from http://www.arb-silva.de/download/arb-files/. Further information regarding the Silva database is found on http://www.arb-silva.de/.
 
 ## Interacting with Results
 
@@ -416,3 +417,4 @@ Note: There are some small differences in functionality when comparing multiple 
 8. R. Caspi et al., The MetaCyc database of metabolic pathways and enzymes and the BioCyc collection of pathway/genome databases. Nucleic Acids Research 38, D473–D479 (2009).
 9. P. D. Karp, S. Paley, P. Romero, The pathway tools software. Bioinformatics 18, S225–S232 (2002).
 10. P. D. Karp, M. Latendresse, R. Caspi, The pathway tools pathway prediction algorithm. Stand Genomic Sci 5, 424–429 (2011).
+11. K. D. Pruitt, T. Tatusova, D. R. Maglott, NCBI reference sequences (RefSeq): a curated non-redundant sequence database of genomes, transcripts and proteins. Nucleic Acids Research 35, D61–5 (2007).
