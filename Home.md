@@ -46,6 +46,7 @@ MetaPathways is composed of five general stages encompassing a number of analyti
     * MetaPathways Steps: `BUILD ePGDB`
 
 ![MetaPathways Overview](http://i.imgur.com/HOacG2l.png)
+
 **Figure 1.** *MetaPathways Overview.* The pipeline consists of five general steps: QC & ORF prediction, functional annotation, taxonomic analyses, environmental Pathway/Genome Database creation, and Pathway Export.
 
 ## References
