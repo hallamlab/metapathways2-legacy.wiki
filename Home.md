@@ -4,9 +4,7 @@
 
 Welcome to the MetaPathways v2.5 wiki! Here we have a knowledge base detailing installation, usage, example use cases, known issues, and academic references to learn more details about the methods used.
 
-**Note:**
-
-* If you find any inconsistencies with this document, have questions, or have found additional installation and usage bugs, please [raise an issue on the GitHub repo](https://github.com/hallamlab/metapathways2/issues).
+**Note:** If you find any inconsistencies with this document, have questions, or have found additional installation and usage bugs, please [raise an issue on the GitHub repo](https://github.com/hallamlab/metapathways2/issues).
 
 ## Table of Contents
 ###### [Overview](#overview-1)
