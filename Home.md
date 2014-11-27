@@ -73,13 +73,14 @@ Download and extract the above, and **note the locations** you install the `meta
 
 ##### Linux-based systems (Ubuntu)
 
-* Extract the `MetaPathways2.Ubuntu.zip`
-* Run the `MetaPathways2` executable to start the GUI with `./MetaPathways2`. You may have to change permissions (e.g., `chmod 700 MetaPathways2`).
-* Alternatively, run the `MetaPathways.sh` if the above doesn’t work
+* Extract the `MetaPathways2.Ubuntu.zip` file (e.g., `unzip MetaPathways2.Ubuntu.zip`)
+* Run the `MetaPathways2` executable to start the GUI with `./MetaPathways2.Ubuntu/MetaPathways2`. You may have to change permissions (e.g., `chmod 700 MetaPathways2.Ubuntu/MetaPathways2`).
 
 ##### Windows Systems
 
-* We have provided a Virtual Box image (TODO: needs link) for the above Ubuntu installation
+* Download the VirtualBox image.
+* Start the Image with the VirtualBox software
+* Run the `MetaPathways2` executable to start the GUI with `./MetaPathways2.Ubuntu/MetaPathways2`
 
 **Notes:**
 
