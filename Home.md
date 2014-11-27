@@ -10,7 +10,7 @@ Welcome to the MetaPathways v2.5 wiki! Here we have a knowledge base detailing i
 
 ## Table of Contents
 ###### [Overview](#overview-1)
-###### [Setup, Installation, and Configuration](#setup-installation-configuration-1)
+###### [Setup, Installation, and Configuration](setup-installation-and-configuration-1)
 ###### [Running MetaPathways with the GUI](#running-metapathways-with-the-gui-1)
 ###### [Running MetaPathways from the Command Line](#running-metapathways-from-the-command-line-1)
 ###### [Interacting with Results](#interacting-with-results-1)
