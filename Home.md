@@ -55,7 +55,8 @@ We have endeavored to make the system prerequisites minimal, however, MetaPathwa
 
 * Unix-based operating system (e.g., OSX, Ubuntu)
 * Python 2.7
-* Pathway Tools
+* [Pathway Tools](http://biocyc.org/download-bundle.shtml)
+    * Academic users can apply for a free licence.
 
 Further, the MetaPathways v2.5 download has two parts:
 
