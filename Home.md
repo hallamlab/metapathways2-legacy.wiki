@@ -441,6 +441,10 @@ There are some small differences in functionality when comparing multiple sample
 * Export now allows you to select which samples you want to export sequences from
 * A folder of exported sequences will be created for each sample
 
+## Downstream Analysis
+
+Due to this section's length, we have decided to relocate our collection of examples, tutorials, and use-cases to its own page.
+
 ## References
 
 1. [N. W. Hanson, K. M. Konwar, S.-J. Wu, S. J. Hallam, MetaPathways v2.0: A master-worker model for environmental Pathway/Genome Database construction on grids and clouds. Computational Intelligence in Bioinformatics and Computational Biology, 2014 IEEE Conference on, 1–7 (2014)](http://dx.doi.org/10.1109/CIBCB.2014.6845516)
