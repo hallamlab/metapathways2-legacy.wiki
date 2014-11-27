@@ -443,7 +443,7 @@ There are some small differences in functionality when comparing multiple sample
 
 ## Downstream Analysis
 
-Due to this section's length, we have decided to relocate our collection of examples, tutorials, and use-cases to its own page.
+Due to this section's length, we have decided to relocate our collection of examples, tutorials, and use-cases [to its own page](Downstream-Analysis).
 
 ## References
 
