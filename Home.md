@@ -226,6 +226,8 @@ Note: Input file names must begin with a letter and may not contain any period c
 
 * MetaPathways can resume after an incomplete run, **but users should be wary of incomplete outputs**; Its best to **redo the last run step** when restarting.
 
+We will now detail each of the pipeline steps and describe their activities in some detail.
+
 * *PREPROCESS_INPUT*: Process step filters the input nucleotide sequences based on the minimum length, presence of ambiguous nucleotide positions, and duplicates based on specified parameters. Filtered sequences are placed in the `preprocessed` output folder.
 * *ORF_PREDICTION*: Genes are predicted using the specified algorithm on the quality controlled input. The gene prediction algorithm results in a nucleotide fasta file and general feature format (gff) of predicted ORFs in the `orf_prediction` output folder.
 * *FILTER_AMINOS*: Resulting GFF files produced by the gene prediction algorithm are translated into the amino acid sequences via the selected translation table in the `orf_prediction` folder (.faa). The amino acid ORF sequences are then filtered by the specified length parameter (.qced.faa).
