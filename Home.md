@@ -55,8 +55,7 @@ We have endeavored to make the system prerequisites minimal, however, MetaPathwa
 
 * Unix-based operating system (e.g., OSX, Ubuntu)
 * Python 2.7
-* [Pathway Tools](http://biocyc.org/download-bundle.shtml)
-    * Academic users can apply for a free licence.
+* [Pathway Tools](http://biocyc.org/download-bundle.shtml) - Academic users can apply for a free licence.
 
 Further, the MetaPathways v2.5 download has two parts:
 
@@ -77,9 +76,10 @@ Download and extract the above, and **note the locations** you install the `meta
 
 ##### Windows Systems
 
-* Download the VirtualBox image.
-* Start the Image with the VirtualBox software
+* Download the [machine disk image **(Approximately 5.0 GB)**]().
+* Start the Image with a visualization software like [VirtualBox](https://www.virtualbox.org)
 * Run the `MetaPathways2` executable to start the GUI with `./MetaPathways2.Ubuntu/MetaPathways2`
+* **Note: You still have to obtain a licence for [Pathway Tools](http://biocyc.org/download-bundle.shtml) and install on the image to build ePGDBs.
 
 **Notes:**
 
