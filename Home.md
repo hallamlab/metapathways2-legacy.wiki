@@ -112,9 +112,9 @@ Sequence homology searches via BLAST or LAST require curated taxonomic or functi
 * [Clusters of Orthologous Genes (COG) database](http://www.ncbi.nlm.nih.gov/COG/) [[13](#references-1)] is used for homology searches amongst orthologs and is available free from ftp://ftp.ncbi.nih.gov/pub/wolf/COGs/COG0303. 
 * MetaCyc is a collection of metabolic pathways, genes and proteins and is part of the BioCyc collection. MetaCyc can be obtained for free from http://metacyc.org/.
 * [KEGG (Kyoto Encyclopedia of Genes and Genomes)](http://www.genome.jp/kegg/pathway.html) [[14](#references-1)] since 2011 requires a licence to obtain, but is still considered one of the primary sequence databases for functional reconstruction.
-* [SEED database](http://www.theseed.org/wiki/Main_Page) [[15](#references-1)], is a database of 'functional modules', which has since become popular due to the [MG-RAST online annotation pipeline](http://metagenomics.anl.gov) [[16](#references-1)], is available from ftp://ftp.theseed.org/. With information regarding the database found on their website .
+* [SEED database](http://www.theseed.org/wiki/Main_Page) [[15](#references-1)], is a database of 'functional modules', which has since become popular due to the [MG-RAST online annotation pipeline](http://metagenomics.anl.gov) [[16](#references-1)].
 * [Carbohydrate-Active enZYmes (CAZy)](http://www.cazy.org/) [[17](#references-1)], is a database specializing in Carbohydrate-Active enzymes. 
-    * A specialized set of sequences corresponding to the reported NCBI GI numbers and formatted for the MetaPathways Pipeline can [found here]().
+    * A specialized CAZy sequence databases with annotations specially-formatted for MetaPathways can [found here]().
 
 **Taxonomic:**
 
