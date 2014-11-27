@@ -79,7 +79,7 @@ Download and extract the above, and **note the locations** you install the `meta
 * Download the [machine disk image **(Approximately 5.0 GB)**]().
 * Start the Image with a visualization software like [VirtualBox](https://www.virtualbox.org)
 * Run the `MetaPathways2` executable to start the GUI with `./MetaPathways2.Ubuntu/MetaPathways2`
-* **Note: You still have to obtain a licence for [Pathway Tools](http://biocyc.org/download-bundle.shtml) and install on the image to build ePGDBs.
+* **Note: You still have to obtain a licence for [Pathway Tools](http://biocyc.org/download-bundle.shtml) and install on the image to build ePGDBs.**
 
 **Notes:**
 
