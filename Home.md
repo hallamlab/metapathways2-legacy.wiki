@@ -202,89 +202,99 @@ For more information on taxonomic pruning and the PathoLogic algorithm and inter
 
 **Figure 3**: *MetaPathways Run Parameters.* The Parameters tab allows you to specify different parameters for a run, controlling permissiveness of sequence quality control and annotation, as well as database selection and other settings.
 
-##### Stages
+### Stages
 
 This section specifies input and output directories, as well which analytical states to perform for a given run of MetaPathways **(Figure 4)**.
 
-File Details: Here input and output directories are specified. The input directory should contain the input files and the output directory will be where output results folder will be create. One output folder will be created for each input file.
+**Input/Output Folders**: Here input and output directories are specified. The input directory should contain the input files and the output directory will be where output results folder will be create. One output folder will be created for each input file.
 
-* File Inputs: Specifies the directory containing the input files. MetaPathways will detect whether each  input file is nucleotide or protein fasta, annotated GenBank files (gbk-annotated), and GenBank (gbk-unannotated) and proceed accordingly.
-* Output Folder: Specifies an output directory to place the processed results. Sub-directories will be created for each input folder.
-* Select Samples: Specifies which samples in the input directory to run against.
+* *File Inputs*: Specifies the directory containing the input files. MetaPathways will detect whether each  input file is nucleotide or protein fasta, annotated GenBank files (gbk-annotated), and GenBank (gbk-unannotated) and proceed accordingly.
+* *Output Folder*: Specifies an output directory to place the processed results. Sub-directories will be created for each input folder.
+* *Select Samples*: Specifies which samples in the input directory to run against.
 
-Note: Input file names must begin with a letter and may not contain any '.'. If a file's name is not correctly specified, it will not be possible to select that sample until it has be renamed.
+Note: Input file names must begin with a letter and may not contain any period characters `.`. If a file's name is not correctly specified, it will not be possible to select that sample until it has be renamed.
 
-Pipeline Execution Steps: This specifies which analytical steps will be run. Each stage has one of three basic settings:
+**Pipeline Execution Steps**: This specifies which analytical steps will be run. Each stage has one of three basic settings:
 
-* Run - runs the step if no existing output is detected
-* Skip - skips the step
-* Redo - runs the step and overwrites existing output if present
+* *Run* - runs the step if no existing output is detected
+* *Skip* - skips the step
+* *Redo* - runs the step and overwrites existing output if present
 
-*Note: MetaPathways can resume after an incomplete run, but users should be wary of incomplete outputs; Its best to redo the last run step when restarting.*
+**Note:** 
 
-* PREPROCESS_INPUT: Process step filters the input nucleotide sequences based on the minimum length, presence of ambiguous nucleotide positions, and duplicates based on specified parameters. Filtered sequences are placed in the `preprocessed` output folder.
-* ORF_PREDICTION: Genes are predicted using the specified algorithm on the quality controlled input. The gene prediction algorithm results in a nucleotide fasta file and general feature format (gff) of predicted ORFs in the `orf_prediction` output folder.
-* FILTER_AMINOS: Resulting GFF files produced by the gene prediction algorithm are translated into the amino acid sequences via the selected translation table in the orf_prediction folder (.faa). The amino acid ORF sequences are then filtered by the specified length parameter (.qced.faa).
-* FUNC_SEARCH: The quality controlled ORFs are now searched against themselves using the specified search algorithm (BLAST or LAST) to obtain a perfect bit-score, while will be used in the calculation of the bit-score ratio (BSR). The resulting files bit-scores are placed in the the blast_results folder (.refscore.[algorithm]). Next, the quality controlled ORFs are searched against the functional reference database sequences. This step can be computationally expensive and can performed using multiple girds using compatible batch processing system if configured. Otherwise, the searches will be performed locally. The results are put in a tabular form in the folder blast_results with individual files for each of the databases ([samplename].[dbname].[algorithm]out, e.g., mysample.refseq_2013.BLASTout).
-* PARSE_FUNC_SEARCH: Functional search results from the blast_results folder are parsed and filtered for search quality criteria (e.g., BSR, e-value) returning in a parsed results file ([dbname].[algorithm]out.parsed.txt, e.g., refseq.BLASTout.parsed.txt.
-* SCAN rRNA: Pre-processed nucleotide sequences in the preprocessed folder are blasted against the selected rRNA databases, such as Silva and GreenGenes. The hits passing the specified quality thresholds (i.e., e-value, length, identify, bit-score) are put in the results/rRNA folder.
-* SCAN tRNA: The filtered nucleotide sequences from the preprocessed folder are scanned with tRNA-Scan to find the tRNAs. Results are placed in the results/tRNA folder.
-* ANNOTATE ORFS: Annotations found by (B)LAST in the FUNC SEARCH step are captured and placed into the .gff file. The annotations in the .parsed.txt files are scanned, and for each ORF, all annotations are stored in a.gff file in the orf_prediction folder. This .gff file is used to create downstream reports and inputs in subsequent steps.
-* PATHOLOGIC INPUT: The functional annotations of the ORFs stored in the .gff file are reformatted into the pathologic format and placed in the ptools directory.
-* CREATE ANNOT REPORTS: This is large step that summarizes the ORF annotations on the KEGG, COG, and MetaCyc functional hierarchies, as well as the NCBI Taxonomy Tree via the LCA algorithm. This step can take some time to run, but uses some out-of-core computing techniques to keep memory requirements to a minimum. The result files are placed in the folder results/annotation_table. Additionally, the functional annotations of the ORFs stored in the .gff file are reformatted into the GenBank (.gbk) format and placed in the genbank directory.
-* BUILD ePGDB: The pathway prediction algorithm Pathologic in the Pathway Tools software is run with the folder ptools as the input. The result of this step is an ePGDB (environmental pathway genome database). The resulting ePGDB is in the ~/ptools-local/pgdbs/user folder. They can be viewed using the Pathway Tools software.
-* COMPUTE RPKM: Based on the availability of paired end fastq files (interleaved or separate forward and reverse read files) containing the original sequence reads MetaPathways will use bwa [REF] to recruit the short reads into the detect ORFs found in the input contigs using reads per kilobase per million mapped (RPKM) statistic. Alternatively, a SAM file can be supplied and MetaPathways will this result to create RPKM values for each ORF. The results are dropped in the results/rpkm folder are used by the tool for reporting RPKM values values. To use this feature:
-    * create a subdirectory within your input file directory entitled 'reads'
-    * place either fastq (interleaved or separate forward and reverse files) or SAM files with the same name as the corresponding samples within the newly created 'reads' directory. MetaPathways will automatically detect the fastq or SAM files.
+* MetaPathways can resume after an incomplete run, **but users should be wary of incomplete outputs**; Its best to **redo the last run step** when restarting.
 
-* Note: Given one or more fastq files MetaPathways uses BWA Version: 0.6.1-r104 'MEM' to align reads. If you would prefer to use a different algorithm or version the alignment can be done outside of MetaPathways and the resulting SAM file can be supplied in the ‘reads’ subdirectory.*
+* *PREPROCESS_INPUT*: Process step filters the input nucleotide sequences based on the minimum length, presence of ambiguous nucleotide positions, and duplicates based on specified parameters. Filtered sequences are placed in the `preprocessed` output folder.
+* *ORF_PREDICTION*: Genes are predicted using the specified algorithm on the quality controlled input. The gene prediction algorithm results in a nucleotide fasta file and general feature format (gff) of predicted ORFs in the `orf_prediction` output folder.
+* *FILTER_AMINOS*: Resulting GFF files produced by the gene prediction algorithm are translated into the amino acid sequences via the selected translation table in the `orf_prediction` folder (.faa). The amino acid ORF sequences are then filtered by the specified length parameter (.qced.faa).
+* *FUNC_SEARCH*: The quality controlled ORFs are now searched against themselves using the specified search algorithm (BLAST or LAST) to obtain a perfect bit-score, while will be used in the calculation of the bit-score ratio (BSR). The resulting files bit-scores are placed in the the blast_results folder `(.refscore.[algorithm])`. Next, the quality controlled ORFs are searched against the functional reference database sequences. This step can be computationally expensive and can performed using multiple girds using compatible batch processing system if configured. Otherwise, the searches will be performed locally. The results are put in a tabular form in the folder blast_results with individual files for each of the databases (`[samplename].[dbname].[algorithm]out`, e.g., `mysample.refseq_2013.BLASTout`).
+* *PARSE_FUNC_SEARCH*: Functional search results from the `blast_results` folder are parsed and filtered for search quality criteria (e.g., BSR, E-value) returning in a parsed results file (`[dbname].[algorithm]out.parsed.txt`, e.g., `refseq.BLASTout.parsed.txt`.
+* *SCAN rRNA*: Pre-processed nucleotide sequences in the preprocessed folder are blasted against the selected rRNA databases, such as Silva and GreenGenes. The hits passing the specified quality thresholds (i.e., E-value, length, identify, bit-score) are put in the `results/rRNA/` folder.
+* *SCAN tRNA*: The filtered nucleotide sequences from the `preprocessed` folder are scanned with tRNA-Scan to find the tRNAs. Results are placed in the results/tRNA folder.
+* *ANNOTATE ORFS*: Annotations found by (B)LAST in the *FUNC SEARCH* step are captured and placed into the `.gff` file. The annotations in the `.parsed.txt` files are scanned, and for each ORF, all annotations are stored in `a.gff` file in the `orf_prediction` folder. This `.gff` file is used to create downstream reports and inputs in subsequent steps. **TODO: Check Details here**
+* *PATHOLOGIC INPUT*: The functional annotations of the ORFs stored in the .gff file are reformatted into the pathologic format and placed in the ptools directory.
+* *CREATE ANNOT REPORTS*: This is large step that summarizes the ORF annotations on the KEGG, COG, and MetaCyc functional hierarchies, as well as the NCBI Taxonomy Tree via the LCA algorithm. This step can take some time to run, but uses some out-of-core computing techniques to keep memory requirements to a minimum. The result files are placed in the folder results/annotation_table. Additionally, the functional annotations of the ORFs stored in the `.gff` file are reformatted into the GenBank (`.gbk`) format and placed in the genbank directory.
+* *BUILD ePGDB*: The pathway prediction algorithm Pathologic in the Pathway Tools software is run with the folder ptools as the input. The result of this step is an ePGDB (environmental pathway genome database). The resulting ePGDB is in the `~/ptools-local/pgdbs/user` folder. They can be viewed using the Pathway Tools software.
+* *COMPUTE RPKM*: Based on the availability of paired end fastq files (interleaved or separate forward and reverse read files) containing the original sequence reads MetaPathways will use [bwa](http://bio-bwa.sourceforge.net)) [[12](#references-1)] to recruit the short reads into the detect ORFs found in the input contigs using reads per kilobase per million mapped (RPKM) statistic. Alternatively, a SAM file can be supplied and MetaPathways will this result to create RPKM values for each ORF. The results are dropped in the `results/rpkm` folder are used by the tool for reporting RPKM values values. To use this feature:
+    * create a subdirectory within your input file directory entitled `reads`
+    * place either `.fastq` (interleaved or separate forward and reverse files) or `.SAM` files with the same name as the corresponding samples within the newly created `reads` directory. For example, if my input config file is named `my_samples_contigs.fasta` the corresponding file in the `reads` directory would be named `my_samples_contigs.fastq` or `my_samples_contigs.SAM`. MetaPathways will automatically detect these fastq or SAM files and calculate RPKM on the appropriate samples.
+
+**Note:** 
+
+* MetaPathways uses `BWA Version: 0.6.1-r104 'MEM'` to align reads. If you would prefer to use a different algorithm or version the alignment can be done outside of MetaPathways and the resulting `.SAM` file can be supplied in the `reads` subdirectory.
 
 ![Stages](http://i.imgur.com/AwXvE7K.png)
 
-Figure 4. Stages. Here one can specify input and output directories, select samples, and decide which analytical stages to run.
+**Figure 4:**: *Stages.* Here one can specify input and output directories, select samples, and decide which analytical stages to run.
 
-##### Run
+### Run
 
 Here you can launch and monitor a MetaPathways run.
 
 A run in launched via the 'Run' button, respecting all set configuration, parameters, and run steps set in other menus.  Clicking the Verbose Run Log button sets MetaPathways to run in verbose mode, which will print the full commands for each stage as it runs in the RunLog below (this is useful for debugging should something go wrong). 
 
-###### Monitoring a MetaPathways Run
+#### Monitoring a MetaPathways Run
 
-The run and cancel buttons execute and cancel a MetaPathways run, respectively. The Execution Summary, Progress Log, Run Log, and Error Log show the status and progress of the sample currently selected in the drop-down menu (Figure 5). The progress of each sample can be viewed by changing the sample selected from the drop down menu in the upper right hand corner. 
+The run and cancel buttons execute and cancel a MetaPathways run, respectively. The Execution Summary, Progress Log, Run Log, and Error Log show the status and progress of the sample currently selected in the drop-down menu **(Figure 5)**. The progress of each sample can be viewed by changing the sample selected from the drop down menu in the upper right hand corner. 
 
-Sample Progress, Execution Summary, Run Log, and Error Log: 
+**Sample Progress, Execution Summary, Run Log, and Error Log**: 
 MetaPathways will visualize the total percentage of the run's completion as a progress bar, and the result of each stage is displayed in the Execution Summary and Progress Log sections. Results for each stage are classified based on their current state of completion:
 
-* Green Checkmark: Results complete
-* Black Ellipses: Stage currently running
-* Orange Exclamation Mark: Results incomplete.
-* Black Questionmark: Unknown or undetected results
-* Red Cross: The stage through an error, check the Show Errors button or Command Log for more information
+* *Green Checkmark*: Results complete
+* *Black Ellipses*: Stage currently running
+* *Orange Exclamation Mark*: Results incomplete.
+* *Black Question mark*: Unknown or undetected results
+* *Red Cross*: The stage through an error, check the Show Errors button or Command Log for more information
 
 The Progress and Command Log are the real-time progress and python commands being executed. The Error Log will display all warnings and errors encountered by MetaPathways in sequential format for each sample being run.
 
-Note: Metapathways processes samples in blocks, wherein each sample is run through Block 0 (PREPROCESS INPUT, ORF PREDICTION, and FILTER_AMINOS), then Block 1 (FUNC SEARCH) and finally Block 2 (PARSE_FUNC_SEARCH, SCAN rRNA, SCAN tRNA, ANNOTATE ORFS, PATHOLOGIC INPUT, CREATE ANNOT REPORTS, BUILD ePGDB, COMPUTE RPKM).
+**Note:** 
+
+Metapathways processes samples in blocks of stages for increased parallel efficiency when running on grids or cloud compute nodes. 
+
+* *Block 0* (`PREPROCESS INPUT`, `ORF PREDICTION`, and `FILTER_AMINOS`), then 
+* *Block 1* (`FUNC SEARCH`) and finally 
+* *Block 2* (`PARSE_FUNC_SEARCH`, `SCAN rRNA`, `SCAN tRNA`, `ANNOTATE ORFS`, `PATHOLOGIC INPUT`, `CREATE ANNOT REPORTS`, `BUILD ePGDB`, and `COMPUTE RPKM`).
 
 ![Monitoring a MetaPathways Run](http://i.imgur.com/1yAP41J.png)
 
-**Figure 5:* *Monitoring a MetaPathways Run.* In the Run Tab is where an active run is launched and monitored. A run is started with the Run button, and Execution Summary Log, Progress Logm Run Log, and Error Log allow real-time progress to be monitored.
+**Figure 5**: *Monitoring a MetaPathways Run.* In the Run Tab is where an active run is launched and monitored. A run is started with the Run button, and Execution Summary Log, Progress Logm Run Log, and Error Log allow real-time progress to be monitored.
 
-##### Results
+### Results
 
-Allows the interactive and comparative query of pipeline results (Figure 6).
+Allows the interactive and comparative query of pipeline results **(Figure 6)**.
 
 MetaPathways uses a custom 'Knowledge Engine' data structure to drive multi-sample comparisons on the KEGG, COG, MetaCyc SEED and CAZy hierarchies. Enabling Comparative Mode will allow the user to view these comparisons in real-time:
 
-* Add and drop output directories: Using the ‘+’  allows the user to browse to one or more directories that contain Metapathways output results. The ‘-’ allows the user to drop a previously specified directory.  Since this tabs only executes read commands from disk, it can be used to observe samples as they are completed by MetaPathways. Clicking the button while samples are running will update the reports with the current results.
-* Select Samples: This button brings up a window in which to select samples for comparative mode. The drop down menu allows you to select an individual sample for analysis.
-* Single-sample/Comparative Mode: This drop down menu allows the user to toggle between single-sample and comparative mode. Selecting multiple samples here will allow for comparison of functional annotations across the KEGG, COG, MetaCyc, SEED, and CAZy functional hierarchies if those databases were searched.
+* **Add and drop output directories**: Using the '+'  allows the user to browse to one or more directories that contain Metapathways output results. The '-' allows the user to drop a previously specified directory.  Since this tabs only executes read commands from disk, it can be used to observe samples as they are completed by MetaPathways. Clicking the button while samples are running will update the reports with the current results.
+* **Select Samples**: This button brings up a window in which to select samples for comparative mode. The drop down menu allows you to select an individual sample for analysis.
+* **Single-sample/Comparative Mode**: This drop down menu allows the user to toggle between single-sample and comparative mode. Selecting multiple samples here will allow for comparison of functional annotations across the KEGG, COG, MetaCyc, SEED, and CAZy functional hierarchies if those databases were searched.
 
 ![Viewing Results](http://i.imgur.com/9HRNnJL.png)
 
 **Figure 6:** *Viewing Results.* The Results Tab allows the interactive query, comparison and export of annotations obtained by MetaPathways.
 
-#### Running MetaPathways from the Command Line
+## Running MetaPathways from the Command Line
 
 The MetaPathways GUI actually is just a fancy way of firing the pipeline from the command line.  The basic structure of the command line looks like so
 
@@ -294,25 +304,23 @@ $ MetaPathways.py -i input_folder/ -o output_folder/ -c template_config.txt -p t
 
 where,
 
-* -i specifies the folder of input files
-* -o specifies the output directory where results will be created
-* -c specifies the location (template_config.txt)
-* -p specifics the paramemter file (template_param.txt)
-* -v runs MetaPathways in verbose mode printing all the commands as they are executed
-* -r specifies the mode for MetaPathways to run
-    * overlay: accepts results if present only overwriting if command set to redo (default)
-    * overwrite: overwrite results in output folder (dangerous)
-* -s specifies a specific sample name to run
+* `-i`: specifies the folder of input files
+* `-o`: specifies the output directory where results will be created
+* `-c`: specifies the configuration file `template_config.txt`
+* `-p`: specifies the paramemter file `template_param.txt`
+* `-v`: runs MetaPathways in verbose mode printing all the commands as they are executed
+* `-r`: specifies the mode for MetaPathways to run
+    * `overlay`: accepts results if present only overwriting if command set to redo (default)
+    * `overwrite`: overwrite results in output folder **(dangerous)**
+* `-s`: specifies a specific sample name to run
 
 Aside from the ability to specify specific samples to run with the `-s` option, usage is almost identical to the [MetaPathways v1.0 pipeline](https://github.com/hallamlab/MetaPathways/wiki/MetaPathways-v1.0-Installation).
 
-
-
 ## Interacting with Results
 
-As briefly mentioned above, the Results section can be used to query and export annotation information from individual or multiple MetaPathways runs. To load results specified in the current output directory (see Stages tab), click the ‘Load/Reload sample’ button.
+As briefly mentioned above, the Results section can be used to query and export annotation information from individual or multiple MetaPathways runs. To load results specified in the current output directory (see Stages tab), click the 'Load/Reload sample' button.
 
-#### Individual Samples
+### Individual Samples
 
 To view an individual sample, select an individual sample from the ‘Select sample’ dropdown menu. A number of tabs showing different results should showup in the main window:
 
@@ -424,3 +432,4 @@ Note: There are some small differences in functionality when comparing multiple 
 9. P. D. Karp, S. Paley, P. Romero, The pathway tools software. Bioinformatics 18, S225–S232 (2002).
 10. P. D. Karp, M. Latendresse, R. Caspi, The pathway tools pathway prediction algorithm. Stand Genomic Sci 5, 424–429 (2011).
 11. K. D. Pruitt, T. Tatusova, D. R. Maglott, NCBI reference sequences (RefSeq): a curated non-redundant sequence database of genomes, transcripts and proteins. Nucleic Acids Research 35, D61–5 (2007).
+12. H. Li, R. Durbin, Fast and accurate long-read alignment with Burrows-Wheeler transform. Bioinformatics 26, 589–595 (2010).
