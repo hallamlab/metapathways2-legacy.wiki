@@ -4,7 +4,9 @@
 
 Welcome to the MetaPathways v2.5 wiki! Here we have a knowledge base detailing installation, usage, example use cases, known issues, and academic references to learn more details about the methods used.
 
-**Note: If you find any inconsistencies with this document, have questions, or have found additional installation and usage bugs, please [raise an issue] on the GitHub repo.
+**Note:**
+
+* If you find any inconsistencies with this document, have questions, or have found additional installation and usage bugs, please [raise an issue on the GitHub repo](https://github.com/hallamlab/metapathways2/issues).
 
 ## Table of Contents
 ###### [Overview](#overview)
@@ -324,100 +326,117 @@ As briefly mentioned above, the Results section can be used to query and export 
 
 To view an individual sample, select an individual sample from the ‘Select sample’ dropdown menu. A number of tabs showing different results should showup in the main window:
 
-* RUN STATS: Displays various sequence and annotation statistics for the currently loaded sample.
-* CONT LEN HIST: Density plot or histogram of post-QC reads/contigs
-* ORF LEN HIST: Density plot or histogram of post-QC open reading frames
-* Functional Hierarchies: MetaPathways populates with annotations a number of functional hierarchies. The annotations can be summarized as ORF count or RPKM statistics at various depths of the hierarchies. Displayed annotation tables can be exported as tab-delimited or comma-delimited text files, along with the underlying fasta sequences.
-    * KEGG: Kyoto Encyclopedia of Genes and Genomes
-    * COG: Clusters of Orthologous Genes
-    * MetaCyc: The MetaCyc database of genes and pathways
-    * SEED: The SEED subsystems functional hierarchy
-    * CAZy: Carbohydrate Active Enzymes database
-* FUNC TAX: The Functional and Taxonomic table provides statistics and annotation status for all predicted ORFs, including annotation, LCA taxonomy, and EC number if available. The table has robust search, subsetting, and export capacity.
-* rRNA Annotation Tables: Annotations against the GreenGenes or Silva SSU or LSU databases are displayed as separate tabs.
-* tRNA Scan: The output table of tRNA-Scan is summarized
+* **RUN STATS**: Displays various sequence and annotation statistics for the currently loaded sample.
+* **CONT LEN HIST**: Density plot or histogram of post-QC reads/contigs
+* **ORF LEN HIST**: Density plot or histogram of post-QC open reading frames
+* **Functional Hierarchies**: MetaPathways populates with annotations a number of functional hierarchies. The annotations can be summarized as ORF count or RPKM statistics at various depths of the hierarchies. Displayed annotation tables can be exported as tab-delimited or comma-delimited text files, along with the underlying fasta sequences.
+    * *KEGG*: Kyoto Encyclopedia of Genes and Genomes
+    * *COG*: Clusters of Orthologous Genes
+    * *MetaCyc*: The MetaCyc database of genes and pathways
+    * *SEED*: The SEED subsystems functional hierarchy
+    * *CAZy*: Carbohydrate Active Enzymes database
+* **FUNC TAX**: The Functional and Taxonomic table provides statistics and annotation status for all predicted ORFs, including annotation, LCA taxonomy, and EC number if available. The table has robust search, subsetting, and export capacity.
+* **rRNA Annotation Tables**: Annotations against the GreenGenes or Silva SSU or LSU databases are displayed as separate tabs.
+* **tRNA Scan**: The output table of tRNA-Scan is summarized
 
-Sequence and Annotation Statistics (RUN STATS): provides the following statistics for the current sample.
-* Nucleotide Sequences: min, average, max, and total lengths of input nucleotide sequences before and after filtering.
-* Amino Acids (ORFs): min, average, max, and total lengths of predicted ORF amino acid sequences before and after filtering.
-* Total Protein Annotations: Total number of annotations found for each database (including multiple hits per ORF)
-* Protein Annotations: Number of annotated ORFs in each searched database.
-* Total Protein Annotations: Number of annotated ORFs across all databases (no double counting, same ORF could be annotated in multiple databases)
-* Taxonomic Hits: Number of annotations found in each taxonomic database.
+#### Sequence and Annotation Statistics (RUN STATS) 
 
-Length Densities (CONT LEN HIST and ORF LEN HIST): histograms of lengths for post-QC nucleotide and amino acid sequences for the current sample. The plot is interactive and can be scaled with the mouse. If the sample becomes too sparse the density plot will automatically change to a histogram with a dynamic scaling bin width. Additionally, the currently displayed image can be exported as a pnd via the 'Export' button.
+Provides the following statistics for the current sample:
 
-Functional Hierarchies (KEGG, COG, etc.): The annotations of the current sample can be explored in the context of various functional hierarchies in a hierarchical table. This table has many features allowing to subset and interact with the underlying annotations. Here there are a number of navigation controls that allow you to navigate a given hierarchy:
+* **Nucleotide Sequences**: min, average, max, and total lengths of input nucleotide sequences before and after filtering.
+* *Amino Acids (ORFs)**: min, average, max, and total lengths of predicted ORF amino acid sequences before and after filtering.
+* **Total Protein Annotations**: Total number of annotations found for each database (including multiple hits per ORF)
+* **Protein Annotations**: Number of annotated ORFs in each searched database.
+* **Total Protein Annotations**: Number of annotated ORFs across all databases (no double counting, same ORF could be annotated in multiple databases)
+* **Taxonomic Hits**: Number of annotations found in each taxonomic database.
 
-* 'Level' Toggle: Allows one to specify the level of the current hierarchy by its depth.
-* 'Hide Zero Rows': Hides annotations that found no hits.
-* 'Show Hierarchy': shows the levels of the hierarchy stepwise on the left-hand-side. Useful for navigation at lower levels; not necessarily a useful form for export and downstream analysis.
-* Displayed Statistics Drop-down: This drop-down menu, next to the ‘Show Hierarchy’ checkbox, allows one to change the unit of the displayed counts. By default, ORF Count will always be a available for typical run of MetaPathways. However, if raw reads were provided along with assembled contigs, ‘RPKM’ counts (Reads per Kilobase Mapped per Million) can be displayed. On the MetaCyc hierarchy, some specialized pathway statistics related to ‘base pathways’ become available:
-    * 'BasePwy ORF': Pathways occur at various levels of the MetaCyc hierarchy. Since this is a useful level of comparison, this option flattens the hierarchy to the base pathway level.
-    * 'BasePwy RPKM': Pathways occur at various levels of the MetaCyc hierarchy. Since this is a useful level of comparison, this option flattens the hierarchy to the base pathway level and displays the RPKM values (if computed).
-    * 'BasePwy RxnTot': Specifies the number of reactions for each MetaCyc base pathway
-    * 'BasePwy RxnCov': Specifies the number of reactions for each MetaCyc pathway covered by an annotation.
-* 'Export': Exports current table (as a tab-delimited or comma-separated text file) and underlying nucleotide contigs/reads or ORF sequences associated with the annotations (.fasta). Table columns can selectively exported for convenience. Additionally, MEGAN [REF] compatible files can also be exported.
-* 'Search': Allows current table to be filtered by keyword search and basic boolean (AND/OR) logic.
+#### Length Densities (CONT LEN HIST and ORF LEN HIST)
+
+These are histograms of lengths for post-QC nucleotide and amino acid sequences for the current sample. The plot is interactive and can be scaled with the mouse. If the sample becomes too sparse the density plot will automatically change to a histogram with a dynamic scaling bin width. Additionally, the currently displayed image can be exported as a pnd via the 'Export' button.
+
+#### Functional Hierarchies (KEGG, COG, etc.)
+
+The annotations of the current sample can be explored in the context of various functional hierarchies in a hierarchical table. This table has many features allowing to subset and interact with the underlying annotations. Here there are a number of navigation controls that allow you to navigate a given hierarchy:
+
+* **'Level' Toggle**: Allows one to specify the level of the current hierarchy by its depth.
+* **'Hide Zero Rows'**: Hides annotations that found no hits.
+* **'Show Hierarchy'**: shows the levels of the hierarchy stepwise on the left-hand-side. Useful for navigation at lower levels; not necessarily a useful form for export and downstream analysis.
+* **Displayed Statistics Drop-down**: This drop-down menu, next to the ‘Show Hierarchy’ checkbox, allows one to change the unit of the displayed counts. By default, ORF Count will always be a available for typical run of MetaPathways. However, if raw reads were provided along with assembled contigs, ‘RPKM’ counts (Reads per Kilobase Mapped per Million) can be displayed. On the MetaCyc hierarchy, some specialized pathway statistics related to ‘base pathways’ become available:
+    * *'BasePwy ORF'*: Pathways occur at various levels of the MetaCyc hierarchy. Since this is a useful level of comparison, this option flattens the hierarchy to the base pathway level.
+    * *'BasePwy RPKM'*: Pathways occur at various levels of the MetaCyc hierarchy. Since this is a useful level of comparison, this option flattens the hierarchy to the base pathway level and displays the RPKM values (if computed).
+    * *'BasePwy RxnTot'*: Specifies the number of reactions for each MetaCyc base pathway
+    * *'BasePwy RxnCov'*: Specifies the number of reactions for each MetaCyc pathway covered by an annotation.
+* **'Export'**: Exports current table (as a tab-delimited or comma-separated text file) and underlying nucleotide contigs/reads or ORF sequences associated with the annotations (`.fasta`). Table columns can selectively exported for convenience. Additionally, MEGAN-compatible files can also be exported.
+* **'Search'**: Allows current table to be filtered by keyword search and basic boolean (AND/OR) logic.
 
 Count cells in a functional hierarchy have double-click and right-click features:
 
-* Double-click: opens a new hierarchy window focusing on the underlying ORFs specifically found in that frame. From here these annotations can be compared against results against different functional hierarchies with the drop-down menu in the left-hand corner.
-* Right-click: Opens a new window with the Functional and Taxonomic table containing the underlying annotations of the selected cell. This is useful for taking a closer look at the underlying annotations or exporting the representative sequences for further downstream analysis (e.g., functional tree building, specialized or more intensive homology searches)
+* **Double-click**: opens a new hierarchy window focusing on the underlying ORFs specifically found in that frame. From here these annotations can be compared against results against different functional hierarchies with the drop-down menu in the left-hand corner.
+* **Right-click**: Opens a new window with the Functional and Taxonomic table containing the underlying annotations of the selected cell. This is useful for taking a closer look at the underlying annotations or exporting the representative sequences for further downstream analysis (e.g., functional tree building, specialized or more intensive homology searches)
 
-Notes:
+**Notes:**
 
 * The primary navigation method is the ‘Level’ toggle, which allows to up and down the hierarchy, increasing or decreasing the granularity of the annotations.
 * Many of the functional hierarchies annotations in multiple places, meaning that an annotated ORF can be mapped to multiple positions on the same tree.
 * As the CAZy hierarchy is large and complex and was specifically created for visualization MetaPathways, it is not possible to show rows containing only zeros.
 
-Functional and Taxonomic Table (FUNC TAX): This is a master table listing all predicted ORFs and their final annotation (as decided by sequence homology statistics and the entropy-based information criterion). The scales to millions of annotations by effective memory cycling.  Each ORF has a number of fields with phystical statistics and annotations:
+#### Functional and Taxonomic Table (FUNC TAX)
 
-* 'ORF_ID': an identifier for all predicted ORFs in a sample <sample>_<sequence_#>_<orf_#>, uniquely identifying the contig or read sequence (sequence_#) as well as the <orf_#> identifying the predicted ORFs in order from the 5’-end of the '+' strand
-* ORF_length: The ORF length in nucleotides
-* start: ORF starting position (relative to strand)
-* end: ORF ending position (relative to strand)
-* Contig_name: unique identifier of each read or contig <sample>_<sequence_#>
-* Contig_length: length of the read or contig in nucleotides
-* strand: forward (+) or backward (-) orientation of the ORF
-* ec: Enzyme Commission annotation (if present)
-* taxonomy: LCA taxonomy of the ORF annotation
-* product: annotation for the ORF based on best functional annotation across all searched databases
-* LCAStar: information-theoretic method for contig taxonomy identification
+This is a master table listing all predicted ORFs and their final annotation (as decided by sequence homology statistics and the entropy-based information criterion). The scales to millions of annotations by effective memory cycling.  Each ORF has a number of fields with phystical statistics and annotations:
+
+* **'ORF_ID'**: an identifier for all predicted ORFs in a sample <sample>_<sequence_#>_<orf_#>, uniquely identifying the contig or read sequence (sequence_#) as well as the <orf_#> identifying the predicted ORFs in order from the 5’-end of the '+' strand
+* **ORF_length**: The ORF length in nucleotides
+* **start**: ORF starting position (relative to strand)
+* **end**: ORF ending position (relative to strand)
+* **Contig_name**: unique identifier of each read or contig <sample>_<sequence_#>
+* **Contig_length**: length of the read or contig in nucleotides
+* **strand**: forward (+) or backward (-) orientation of the ORF
+* **ec**: Enzyme Commission annotation (if present)
+* **taxonomy**: LCA taxonomy of the ORF annotation
+* **product**: annotation for the ORF based on best functional annotation across all searched databases
+* **LCAStar**: information-theoretic method for contig taxonomy identification (experimental feature)
 
 The Functional and Taxonomic table also has a number of analytical features:
 
-* ‘Search’: Similar to the search in the Functional Hierarchies, this button opens a window allowing basic boolean keyword search for subsetting annotations in particular columns.
-* ‘Export’: Similar to the Functional Hierarchies, a custom tab- or column-separated text file can be exported for downstream analyses. Additionally, the underlying sequences for the reads/contigs and ORFs can be exported as fasta files.
-* ‘Function’: Launches a Functional Hierarchy window, projecting ORFs currently in the Functional and Taxonomic table onto a functional hierarchy of choice. This is particularly useful for isolating function based on keyword searches of particular functional and taxonomic annotations.
+* **‘Search’**: Similar to the search in the Functional Hierarchies, this button opens a window allowing basic boolean keyword search for subsetting annotations in particular columns.
+* **‘Export’**: Similar to the Functional Hierarchies, a custom tab- or column-separated text file can be exported for downstream analyses. Additionally, the underlying sequences for the reads/contigs and ORFs can be exported as fasta files.
+* **‘Function’**: Launches a Functional Hierarchy window, projecting ORFs currently in the Functional and Taxonomic table onto a functional hierarchy of choice. This is particularly useful for isolating function based on keyword searches of particular functional and taxonomic annotations.
 * LCAStar Parameters: The alpha-majority threshold and taxonomic tree depth thresholds of LCAStar can be changed here. *Currently an experimental feature.*
 
-rRNA Annotation Tables: These tables contain taxonomic rRNA annotations found in the Silva or GreenGenes databases and have similar analytical features to the Functional and Taxonomic table described above. The table contains the following fields:
+#### rRNA Annotation Tables
 
-* sequence: read/contig sequence the annotation was found in
-* start: start nucleotide position of the annotation
-* end: end nucleotide position of the annotation
-* similarity: sequence similarity of the query and the database target sequence
-* evalue: BLAST expectation value of the hit
-* bitscore: BLAST bit-score value of the hit
-* taxonomy: taxonomic annotation
+These tables contain taxonomic rRNA annotations found in the Silva or GreenGenes databases and have similar analytical features to the Functional and Taxonomic table described above. The table contains the following fields:
+
+* **sequence**: read/contig sequence the annotation was found in
+* **start**: start nucleotide position of the annotation
+* **end**: end nucleotide position of the annotation
+* **similarity**: sequence similarity of the query and the database target sequence
+* **evalue**: BLAST expectation value of the hit
+* **bitscore**: BLAST bit-score value of the hit
+* **taxonomy**: taxonomic annotation
 
 rRNA Annotation tables can be searched and exported similar to the Functional and taxonomic table via the Search and Export button. One difference to note is that the **rRNA alignment sequences can be exported in fasta format**, a feature helpful in taxonomic tree building.
 
-tRNA-Scan: Represents a basic parsing of the output table from tRNA-Scan. Has same basic export features of the Functional and Taxonomic and rRNA Annotation Tables previously discussed.
+####tRNA-Scan 
 
-Comparative Mode: While the above features are great for querying into an individual sample, Comparative Mode allows multiple samples to be compared across functional hierarchies. Additionally this feature was designed with scale in mind, and will handle hundreds of meta’omic samples with millions of annotations simultaneously.
+Represents a basic parsing of the output table from tRNA-Scan. Has same basic export features of the Functional and Taxonomic and rRNA Annotation Tables previously discussed.
+
+### Comparative Mode
+
+While the above features are great for querying into an individual sample, Comparative Mode allows multiple samples to be compared across functional hierarchies. Additionally this feature was designed with scale in mind, and will handle hundreds of meta’omic samples with millions of annotations simultaneously.
 
 To start, select ‘Comparative Mode’ from the drop down menu and then the ‘Select Samples’ button. Many of the same features from the individual samples simply have been scaled to apply to multiple samples Currently, multiple samples can be compared across the following tables:
-* Sequence and Annotation Statistics (RUN STATS): the same statistics for the individual sample, scaled across samples.
-* Functional Hierarchies (KEGG, COG, etc.)
+* **Sequence and Annotation Statistics (RUN STATS)**: the same statistics for the individual sample, scaled across samples.
+* **Functional Hierarchies (KEGG, COG, etc.)**
 
-Note: There are some small differences in functionality when comparing multiple samples.
+**Note:** 
+
+There are some small differences in functionality when comparing multiple samples.
 
 * Double-clicking an individual to create subset functional hierarchy pulls all annotations in that column instead of just the individual cells
 * Right-clicking still refers to an individual cell
 * Export now allows you to select which samples you want to export sequences from
-* A folder of exported sequences will be created for each sample in the directory being exported to
+* A folder of exported sequences will be created for each sample
 
 ## References
 
