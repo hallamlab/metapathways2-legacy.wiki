@@ -108,12 +108,13 @@ Sequence homology searches via BLAST or LAST require curated taxonomic or functi
 
 **Functional:**
 
-* RefSeq is a curated non-redundant set of genes from cultivated species maintained by the NCBI. RefSeq is available for free from ftp://ftp.ncbi.nlm.nih.gov/refseq/. Further information can be found at http://www.ncbi.nlm.nih.gov/refseq/.
-* The COG database is used for homology searches amongst orthologs and is available free from ftp://ftp.ncbi.nih.gov/pub/wolf/COGs/COG0303. Further information can be found at http://www.ncbi.nlm.nih.gov/COG/.
+* [RefSeq](http://www.ncbi.nlm.nih.gov/refseq/) is a curated non-redundant set of genes from cultivated species maintained by the NCBI. RefSeq is available for free from ftp://ftp.ncbi.nlm.nih.gov/refseq/.
+* [Clusters of Orthologous Genes (COG) database](http://www.ncbi.nlm.nih.gov/COG/) [[13](#references-1)] is used for homology searches amongst orthologs and is available free from ftp://ftp.ncbi.nih.gov/pub/wolf/COGs/COG0303. 
 * MetaCyc is a collection of metabolic pathways, genes and proteins and is part of the BioCyc collection. MetaCyc can be obtained for free from http://metacyc.org/.
-* KEGG (Kyoto Encyclopedia of Genes and Genomes) since 2011 requires a licence to obtain, but is considered one of the primary sequence databases. It can be obtained from http://www.genome.jp/kegg/pathway.html.
-* The SEED database, popularized in the MG-RAST online sequencing service, is available from ftp://ftp.theseed.org/. With information regarding the database found on their website http://www.theseed.org/wiki/Main_Page.
-* CAZy
+* [KEGG (Kyoto Encyclopedia of Genes and Genomes)](http://www.genome.jp/kegg/pathway.html) [[14](#references-1)] since 2011 requires a licence to obtain, but is still considered one of the primary sequence databases for functional reconstruction.
+* [SEED database](http://www.theseed.org/wiki/Main_Page) [[15](#references-1)], is a database of 'functional modules', which has since become popular due to the [MG-RAST online annotation pipeline](http://metagenomics.anl.gov) [[16](#references-1)], is available from ftp://ftp.theseed.org/. With information regarding the database found on their website .
+* [Carbohydrate-Active enZYmes (CAZy)](http://www.cazy.org/) [[16](#references-1)], is a database specializing in Carbohydrate-Active enzymes. 
+    * A specialized set of sequences corresponding to the reported NCBI GI numbers and formatted for the MetaPathways Pipeline can [found here]().
 
 **Taxonomic:**
 
@@ -249,7 +250,7 @@ We will now detail each of the pipeline steps and describe their activities in s
 
 ![Stages](http://i.imgur.com/AwXvE7K.png)
 
-**Figure 4:**: *Stages.* Here one can specify input and output directories, select samples, and decide which analytical stages to run.
+**Figure 4**: *Stages.* Here one can specify input and output directories, select samples, and decide which analytical stages to run.
 
 ### Run
 
@@ -454,3 +455,8 @@ There are some small differences in functionality when comparing multiple sample
 10. P. D. Karp, M. Latendresse, R. Caspi, The pathway tools pathway prediction algorithm. Stand Genomic Sci 5, 424–429 (2011).
 11. K. D. Pruitt, T. Tatusova, D. R. Maglott, NCBI reference sequences (RefSeq): a curated non-redundant sequence database of genomes, transcripts and proteins. Nucleic Acids Research 35, D61–5 (2007).
 12. H. Li, R. Durbin, Fast and accurate long-read alignment with Burrows-Wheeler transform. Bioinformatics 26, 589–595 (2010).
+13. R. L. Tatusov et al., The COG database: an updated version includes eukaryotes. BMC Bioinformatics 4, 41 (2003).
+14. M. Kanehisa, S. Goto, KEGG: kyoto encyclopedia of genes and genomes. Nucleic Acids Research 28, 27–30 (2000).
+15. F. Meyer et al., The metagenomics RAST server - a public resource for the automatic phylogenetic and functional analysis of metagenomes. BMC Bioinformatics 9, 386 (2008).
+16. R. K. Aziz et al., SEED servers: high-performance access to the SEED genomes, annotations, and metabolic models. PLoS ONE 7, e48053 (2012).
+17. B. L. Cantarel et al., The Carbohydrate-Active EnZymes database (CAZy): an expert resource for Glycogenomics. Nucleic Acids Research 37, D233–D238 (2009).
