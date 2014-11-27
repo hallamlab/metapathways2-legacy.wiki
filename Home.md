@@ -9,13 +9,13 @@ Welcome to the MetaPathways v2.5 wiki! Here we have a knowledge base detailing i
 * If you find any inconsistencies with this document, have questions, or have found additional installation and usage bugs, please [raise an issue on the GitHub repo](https://github.com/hallamlab/metapathways2/issues).
 
 ## Table of Contents
-###### [Overview](#overview)
-###### [Setup, Installation, and Configuration](#setup-installation-configuration)
-###### [Running MetaPathways with the GUI](#running-metapathways-with-a-gui)
+###### [Overview](#overview-1)
+###### [Setup, Installation, and Configuration](#setup-installation-configuration-1)
+###### [Running MetaPathways with the GUI](#running-metapathways-with-the-gui-1)
 ###### [Running MetaPathways from the Command Line](#running-metapathways-from-the-command-line-1)
-###### [Interacting with Results](#interacting-with-results)
-###### [Downstream Analysis](#downstream-analysis)
-###### [References](#references)
+###### [Interacting with Results](#interacting-with-results-1)
+###### [Downstream Analysis](#downstream-analysis-1)
+###### [References](#references-1)
 
 ## Overview
 
