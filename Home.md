@@ -76,7 +76,7 @@ Download and extract the above, and **note the locations** you install the `meta
 
 ##### Windows Systems
 
-* Download the [machine disk image **(Approximately 5.0 GB)**]().
+* Download the machine disk image [MetaPathways_2_5.vmdk.zip **(Approximately 5.0 GB)**](https://www.dropbox.com/s/0nozjbmn7a4wzig/MetaPathways_2_5.vmdk.zip?dl=0).
 * Start the Image with a visualization software like [VirtualBox](https://www.virtualbox.org)
 * Run the `MetaPathways2` executable to start the GUI with `./MetaPathways2.Ubuntu/MetaPathways2`
 * You still have to obtain a licence and install [Pathway Tools](http://biocyc.org/download-bundle.shtml)
