@@ -60,7 +60,7 @@ We have endeavored to make the system prerequisites minimal, however, MetaPathwa
 Further, the MetaPathways v2.5 download has two parts:
 
 1. The [MetaPathways v2.5 GitHub Release](https://github.com/hallamlab/metapathways2/archive/master.zip): containing the Python source code, as well as compiled binaries and GUI executables for Mac OSX and Ubuntu
-2. The [MetaPathwaysDB.zip](https://www.dropbox.com/s/ye3kpve041e0r39/MetaPathways_DBs.zip?dl=0): contains the MetaCyc and COG sequence databases and support files for the various functional hierarcies (e.g., KEGG, COG, MetaCyc, CAZy, etc.)
+2. The [MetaPathwaysDBs.zip](https://www.dropbox.com/s/ye3kpve041e0r39/MetaPathways_DBs.zip?dl=0): contains the MetaCyc and COG sequence databases and support files for the various functional hierarcies (e.g., KEGG, COG, MetaCyc, CAZy, etc.)
 
 Download and extract the above, and **note the locations** you install the `metapathways2.5` and `MetaPathwaysDBs` directories on your system, as you’ll need them in a follow-up configuration step.
 
