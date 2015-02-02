@@ -469,7 +469,7 @@ Due to this section's length, we have decided to relocate our collection of exam
 
 ## Frequently Asked Questions
 
-####Question 1: What should be the value of BSR in the parameters tab?
+**Question 1:** What should be the value of BSR in the parameters tab?
 ####Answer:
 
 
