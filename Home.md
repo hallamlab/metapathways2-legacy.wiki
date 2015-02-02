@@ -489,7 +489,7 @@ Due to this section's length, we have decided to relocate our collection of exam
 
 **Question 7:** How are pathways predicted by MetaPathways?
 **Answer:** It uses the Pathologic algorithm in Pathway-Tools
-:
+
 **Question 8:** How do I add a custom database, of reference protein database, for functional annotation?
 **Answer:** TBA
 
