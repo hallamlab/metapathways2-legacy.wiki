@@ -14,6 +14,7 @@ Welcome to the MetaPathways v2.5 wiki! Here we have a knowledge base detailing i
 ###### [Interacting with Results](#interacting-with-results-1)
 ###### [Downstream Analysis](#downstream-analysis-1)
 ###### [References](#references-1)
+###### [Frequently Asked Questions](#faqs-1)
 
 ## Overview
 
@@ -465,3 +466,5 @@ Due to this section's length, we have decided to relocate our collection of exam
 15. [F. Meyer et al., The metagenomics RAST server - a public resource for the automatic phylogenetic and functional analysis of metagenomes. BMC Bioinformatics 9, 386 (2008).](http://www.biomedcentral.com/1471-2105/9/386/)
 16. [R. K. Aziz et al., SEED servers: high-performance access to the SEED genomes, annotations, and metabolic models. PLoS ONE 7, e48053 (2012).](http://www.plosone.org/article/info%3Adoi%2F10.1371%2Fjournal.pone.0048053)
 17. [B. L. Cantarel et al., The Carbohydrate-Active EnZymes database (CAZy): an expert resource for Glycogenomics. Nucleic Acids Research 37, D233–D238 (2009).](http://nar.oxfordjournals.org/content/37/suppl_1/D233.short)
+
+####faqs-1 
