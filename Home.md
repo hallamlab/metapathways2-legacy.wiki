@@ -470,7 +470,28 @@ Due to this section's length, we have decided to relocate our collection of exam
 ## Frequently Asked Questions
 
 **Question 1:** What should be the value of BSR in the parameters tab?
-####Answer:
+**Answer:** TBA
+
+**Question 2:**: Should I LAST or BLAST?
+**Answer:** TBA
+
+**Question 3:**: Does LAST/BLAST use the nucleotide or protein sequences ?
+**Answer:** TBA
+
+**Question 4:**: How does MetaPathways determine taxonomy?
+**Answer:** TBA
+
+**Question 5:**: How should my inputs be formatted?
+**Answer:** TBA
+
+**Question 6:**: Should I LAST or BLAST?
+**Answer:** TBA
+
+
+
+
+
+
 
 
 
