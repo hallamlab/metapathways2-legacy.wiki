@@ -14,7 +14,7 @@ Welcome to the MetaPathways v2.5 wiki! Here we have a knowledge base detailing i
 ###### [Interacting with Results](#interacting-with-results-1)
 ###### [Downstream Analysis](#downstream-analysis-1)
 ###### [References](#references-1)
-###### [Frequently Asked Questions](#faqs-1)
+###### [Frequently Asked Questions](#frequenty-asked-questions-1)
 
 ## Overview
 
