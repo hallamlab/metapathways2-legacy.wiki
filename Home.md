@@ -472,20 +472,29 @@ Due to this section's length, we have decided to relocate our collection of exam
 **Question 1:** What should be the value of BSR in the parameters tab?
 **Answer:** TBA
 
-**Question 2:**: Should I LAST or BLAST?
+**Question 2:** Should I LAST or BLAST?
 **Answer:** TBA
 
-**Question 3:**: Does LAST/BLAST use the nucleotide or protein sequences ?
+**Question 3:** Does LAST/BLAST use the nucleotide or protein sequences ?
 **Answer:** TBA
 
-**Question 4:**: How does MetaPathways determine taxonomy?
+**Question 4:** How does MetaPathways determine taxonomy?
 **Answer:** TBA
 
-**Question 5:**: How should my inputs be formatted?
+**Question 5:** How should my inputs be formatted?
 **Answer:** TBA
 
-**Question 6:**: Should I LAST or BLAST?
+**Question 6:** How are the parsed.BLASTout.txt or parsed.LASTout.txt files in the blast_results folder generated?
 **Answer:** TBA
+
+**Question 7:** How are pathways predicted by MetaPathways?
+**Answer:** It uses the Pathologic algorithm in Pathway-Tools
+:
+**Question 8:** How do I add a custom database, of reference protein database, for functional annotation?
+**Answer:** TBA
+
+**Question 9:** Can I use a nucleotidetide database for functional annotation?
+**Answer:**
 
 
 
