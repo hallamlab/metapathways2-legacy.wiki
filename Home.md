@@ -499,9 +499,9 @@ Due to this section's length, we have decided to relocate our collection of exam
 **Question 8:** How do I add a custom database, of reference protein database, for functional annotation?
 
 **Answer:** MetaPathways reference databases are located in the folder path specified in the Setup tab. They are organized as:
-       database-folder    
-                   /functional
-                       sequence-file 1 (reference proteins in fasta format)
+>       database-folder    
+>                   /functional
+>                       sequence-file 1 (reference proteins in fasta format)
                        sequence-file 2
                        ................
                        ...............
