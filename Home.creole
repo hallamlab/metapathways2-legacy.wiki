@@ -471,7 +471,7 @@ Due to this section's length, we have decided to relocate our collection of exam
 
 * **Question 1:** What should be the value of BSR in the Parameters tab?
 
-* **Answer:** Usually, it is recommended that it is set to a values in the range 0.3--0.4. For smaller values of BSR cutoffs the selection of valid hits will be more permissive, and the converse is true for higher values of this cutoff. 
+  **Answer:** Usually, it is recommended that it is set to a values in the range 0.3--0.4. For smaller values of BSR cutoffs the selection of valid hits will be more permissive, and the converse is true for higher values of this cutoff. 
 
 **Question 2:** Should I LAST or BLAST?
 
