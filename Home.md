@@ -469,25 +469,31 @@ Due to this section's length, we have decided to relocate our collection of exam
 
 ## Frequently Asked Questions
 
-**Question 1:** What should be the value of BSR in the parameters tab?
-**Answer:** TBA
+**Question 1:** What should be the value of BSR in the Parameters tab?
+
+**Answer:** Usually, it is recommended that it is set to a values in the range 0.3--0.4. For smaller values of BSR cutoffs the selection of valid hits will be more permissive, and the converse is true for higher values of this cutoff. 
 
 **Question 2:** Should I LAST or BLAST?
+
 **Answer:** Although both LAST and BLAST are homology search tools on protein and nucleotide sequences, one can use any one of them. The LAST code used in MetaPathways has been modified to produce the same fields as the tabular format of BLAST. However, due to some significant algorithmic improvements LAST usually runs up to 100x faster than BLAST. For large target protein databases, such as Refseq protein database,  LAST would be recommended over BLAST. 
 
-**Question 3:** Does LAST/BLAST use the nucleotide or protein sequences ?
+**Question 3:** Does LAST/BLAST use the nucleotide or protein sequences?
+
 **Answer:**  In MetaPathways for homology search for protein sequences, in the FUN SEARCH step, the user can choose to use both LAST or BLAST. For homology search of the preprocessed nucleotide sequences (located in the preprocessed subfolder, of the output folder of a sample) against the rRNA databases in the in the Setup tab BLAST is use. soon we will enable LAST for this step as the rRNA gene databases are getting larger.
 
 **Question 4:** How does MetaPathways determine taxonomy?
+
 **Answer:** TBA
 
 **Question 5:** How should my inputs be formatted?
-**Answer:** TBA
+
+**Answer:** The MetaPathways code expects the input to be in the FASTA or Genbank format. For FASTA formatted inputs the file name should be in the form "samplename.fasta" ( or ".fas", ".fna" ) adn the "samplename" part should not begin with a non-alphabetical characters and should not contain symbols like "." and spaces.
 
 **Question 6:** How are the parsed.BLASTout.txt or parsed.LASTout.txt files in the blast_results folder generated?
 **Answer:** TBA
 
 **Question 7:** How are pathways predicted by MetaPathways?
+
 **Answer:** It uses the Pathologic algorithm in Pathway-Tools
 
 **Question 8:** How do I add a custom database, of reference protein database, for functional annotation?
@@ -495,6 +501,7 @@ Due to this section's length, we have decided to relocate our collection of exam
 **Answer:** TBA
 
 **Question 9:** Can I use a nucleotidetide database for functional annotation?
+
 **Answer:**
 
 **Question 10"** Is is possible to process the samples through MetaPathways on a remote machine and view the results locally?
