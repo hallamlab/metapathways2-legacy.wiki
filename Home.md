@@ -469,9 +469,9 @@ Due to this section's length, we have decided to relocate our collection of exam
 
 ## Frequently Asked Questions
 
-**Question 1:** What should be the value of BSR in the Parameters tab?
+* **Question 1:** What should be the value of BSR in the Parameters tab?
 
-**Answer:** Usually, it is recommended that it is set to a values in the range 0.3--0.4. For smaller values of BSR cutoffs the selection of valid hits will be more permissive, and the converse is true for higher values of this cutoff. 
+* **Answer:** Usually, it is recommended that it is set to a values in the range 0.3--0.4. For smaller values of BSR cutoffs the selection of valid hits will be more permissive, and the converse is true for higher values of this cutoff. 
 
 **Question 2:** Should I LAST or BLAST?
 
@@ -502,7 +502,7 @@ Due to this section's length, we have decided to relocate our collection of exam
 
 **Question 9:** Can I use a nucleotidetide database for functional annotation?
 
-**Answer:**
+**Answer:** No, currently only reference protein databases can be used to functionally annotate the ORFs.
 
 **Question 10"** Is is possible to process the samples through MetaPathways on a remote machine and view the results locally?
 
