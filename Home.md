@@ -483,7 +483,8 @@ Due to this section's length, we have decided to relocate our collection of exam
 
 **Question 4:** How does MetaPathways determine taxonomy?
 
-**Answer:** TBA
+**Answer:** Taxonomic identification on sequences are done in two primary ways. **(i)** The proprocessed nucleotide sequences in the "preprocessed" folder are BLASTed against the rRNA gene databases in the folder . The 
+the resulting hit is used to identify the taxonomy. **(ii)** Once the ORFs are B/LASTed against Refseq, then the taxonomy for an ORF is computed by taking the lowest common ancestor (LCA) of the hits from Refseq protein database for the ORF.
 
 **Question 5:** How should my inputs be formatted?
 
@@ -498,7 +499,7 @@ Due to this section's length, we have decided to relocate our collection of exam
 
 **Question 8:** How do I add a custom database, of reference protein database, for functional annotation?
 
-**Answer:** MetaPathways reference databases are located in the folder path specified in the Setup tab. They are organized as:
+**Answer:** MetaPathways reference databases are located in the folder path specified in "Database Directory" textbox in the the Setup tab. They are organized as:
 >       database-folder    
 >                   /functional
 >                      sequence-file-1 (reference proteins in fasta format)
