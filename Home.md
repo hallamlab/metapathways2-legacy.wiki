@@ -491,12 +491,14 @@ Due to this section's length, we have decided to relocate our collection of exam
 **Answer:** It uses the Pathologic algorithm in Pathway-Tools
 
 **Question 8:** How do I add a custom database, of reference protein database, for functional annotation?
+
 **Answer:** TBA
 
 **Question 9:** Can I use a nucleotidetide database for functional annotation?
 **Answer:**
 
 **Question 10"** Is is possible to process the samples through MetaPathways on a remote machine and view the results locally?
+
 **Answer:** Yes. MetaPathways essentially consists of two major components: ***(i)*** The python code base that drives the actual processing of data, which is usually located in the folder MetaPathways_Folder.v.x.x; ***(ii)*** the GUI component that can drive the python code base to process the samples to create the data products, and then view the results. There are few ways of doing this: ***(a)*** One can process the samples, using the python code base,  on a remote machine while connected through a Linux/Unix shell and then move the data products to a another machine to view with the GUI component. For more information on how to run MetaPathways manually please refer to Questions 11 below. ***(b)*** Install both the GUI and the python code base on a Linux machine and use the ssh -Y to do a X11 forwarding to run MetaPathways through the GUI. 
 
 
