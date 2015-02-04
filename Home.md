@@ -473,10 +473,10 @@ Due to this section's length, we have decided to relocate our collection of exam
 **Answer:** TBA
 
 **Question 2:** Should I LAST or BLAST?
-**Answer:** TBA
+**Answer:** Although both LAST and BLAST are homology search tools on protein and nucleotide sequences, one can use any one of them. The LAST code used in MetaPathways has been modified to produce the same fields as the tabular format of BLAST. However, due to some significant algorithmic improvements LAST usually runs up to 100x faster than BLAST. For large target protein databases, such as Refseq protein database,  LAST would be recommended over BLAST. 
 
 **Question 3:** Does LAST/BLAST use the nucleotide or protein sequences ?
-**Answer:** TBA
+**Answer:**  In MetaPathways for homology search for protein sequences, in the FUN SEARCH step, the user can choose to use both LAST or BLAST. For homology search of the preprocessed nucleotide sequences (located in the preprocessed subfolder, of the output folder of a sample) against the rRNA databases in the in the Setup tab BLAST is use. soon we will enable LAST for this step as the rRNA gene databases are getting larger.
 
 **Question 4:** How does MetaPathways determine taxonomy?
 **Answer:** TBA
