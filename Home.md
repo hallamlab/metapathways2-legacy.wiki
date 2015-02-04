@@ -501,17 +501,35 @@ Due to this section's length, we have decided to relocate our collection of exam
 **Answer:** MetaPathways reference databases are located in the folder path specified in the Setup tab. They are organized as:
 >       database-folder    
 >                   /functional
->                       sequence-file 1 (reference proteins in fasta format)
-                       sequence-file 2
+>                      sequence-file-1 (reference proteins in fasta format)
+                       sequence-file-2
                        ................
                        ...............
+                       new-sequence-file-3  (adding a new file)
                        /formatted
+                          sequence-file-1.<suffix1>
+                          sequence-file-1.<suffix2>
+                          .........................
+                          .........................
+                          sequence-file-2.<suffix1>
+                          sequence-file-2.<suffix2>
+                          .........................
+                          .........................
                    /tanxonomic
-                       sequence-file 1 (rRNA genes from Silva, Greengene in fasta format)
-                       sequence-file 2
+                       rRNA-sequence-file-1 (rRNA genes from Silva, Greengene in fasta format)
+                       rRNA-sequence-file-2
                        ................
                        ...............
                        /formatted
+                          rRNA-sequence-file-1.<suffix1>
+                          rRNA-sequence-file-1.<suffix2>
+                          .........................
+                          .........................
+                          rRNA-sequence-file-2.<suffix1>
+                          rRNA-sequence-file-2.<suffix2>
+                          .........................
+                          .........................
+Suppose you want to add a third new-sequence-file-3 (in FASTA format) containing your new reference protein sequences. Then you simply put the file directly under the functional folder and rerun MetaPathways and select the database in the Parameters tab. Then the tool with automatically format "new-sequence-file-3" and put the formatted files under the formatted folder (see the figure above). 
 
 **Question 9:** Can I use a nucleotidetide database for functional annotation?
 
