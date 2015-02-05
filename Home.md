@@ -507,38 +507,39 @@ Due to this section's length, we have decided to relocate our collection of exam
 **Answer:** MetaPathways reference databases are located in the folder path specified in "Database Directory" textbox in the the Setup tab. They are organized as:
 >       database-folder/    
 >                   functional/
->                      sequence-file-1 (reference proteins in fasta format)
-                       sequence-file-2
+                       database-1 (e.g. COG/MetaCyc reference proteins in fasta fmt)
+                       database-2
                        ................
                        ...............
-                       new-sequence-file-3  (adding a new prot file, in fasta fmt at this level)
+                       MyCustomDatabase (place your custom reference database here in fasta fmt)
                        formatted/ (files in this folder are created automatically)
-                          sequence-file-1.<suffix1>
-                          sequence-file-1.<suffix2>
+                          database-1.<suffix1> (suffix related to (B)LAST formatting)
+                          database-1.<suffix2> (BLAST (pnr, phr, psq) or LAST (suf, tis, des))
                           .........................
+                          database-1.<suffix2>
+                          database-1.<suffix2>
                           .........................
-                          sequence-file-2.<suffix1>
-                          sequence-file-2.<suffix2>
-                          .........................
+                          MyCustomDatabase.<suffix1>
+                          MyCustomDatabase.<suffix2>
                           .........................
                    tanxonomic/
-                       rRNA-sequence-file-1 (rRNA genes from Silva, Greengene in fasta format)
-                       rRNA-sequence-file-2
+                       rRNA-sequence-database-1 (rRNA genes from Silva, Greengene in fasta format)
+                       rRNA-sequence-database-2
                        ................
                        ...............
                        formatted/ (files in this folder are created automatically)
-                          rRNA-sequence-file-1.<suffix1>
-                          rRNA-sequence-file-1.<suffix2>
+                          rRNA-sequence-database-1.<suffix1>
+                          rRNA-sequence-database-1.<suffix2>
                           .........................
                           .........................
-                          rRNA-sequence-file-2.<suffix1>
-                          rRNA-sequence-file-2.<suffix2>
+                          rRNA-sequence-database-2.<suffix1>
+                          rRNA-sequence-database-2.<suffix2>
                           .........................
                           .........................
 
-Suppose you want to add a third new-sequence-file-3 (in FASTA format) containing your new reference protein sequences. Then you simply put the file directly under the functional folder and rerun MetaPathways and select the database in the Parameters tab. Then the tool with automatically format "new-sequence-file-3" and put the formatted files under the formatted folder (see the figure above). 
+Suppose you want to add a third MyCustomDatabase (in FASTA format) containing your new reference protein sequences. Then you simply put the file directly under the functional folder and rerun MetaPathways and select the database in the Parameters tab. Then the tool with automatically format "MyCustomDatabase" and put the formatted files under the formatted folder (see the figure above). 
 
-**Question 9:** MetaPathways found my sequences and tried to format automatically but failed. What do I do now?
+**Question 9:** MetaPathways found my custom database sequences and tried to format automatically but failed. What do I do now?
 
 **Answer:** TBA
 
