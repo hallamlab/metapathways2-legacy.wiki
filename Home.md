@@ -485,8 +485,8 @@ Due to this section's length, we have decided to relocate our collection of exam
 
 **Answer:** Taxonomic identification on sequences are done in two primary ways. 
 
-   + **(i)** The proprocessed nucleotide sequences in the "preprocessed" folder are BLASTed against the rRNA gene databases in the folder . The the resulting hit is used to identify the taxonomy. 
-   + **(ii)** Once the ORFs are B/LASTed against Refseq, then the taxonomy for an ORF is computed by taking the lowest common ancestor (LCA) of the hits from Refseq protein database for the ORF.
+   +  The proprocessed nucleotide sequences in the "preprocessed" folder are BLASTed against the rRNA gene databases in the folder . The the resulting hit is used to identify the taxonomy. 
+   +  Once the ORFs are B/LASTed against Refseq, then the taxonomy for an ORF is computed by taking the lowest common ancestor (LCA) of the hits from Refseq protein database for the ORF.
 
 **Question 5:** How should my inputs be formatted?
 
@@ -545,8 +545,8 @@ Suppose you want to add a third new-sequence-file-3 (in FASTA format) containing
 **Question 10:** Is is possible to process the samples through MetaPathways on a remote machine and view the results locally?
 
 **Answer:** Yes. MetaPathways essentially consists of two major components: 
-  **(i)** The python code base that drives the actual processing of data, which is usually located in the folder MetaPathways_Folder.v.x.x; 
- **(ii)** the GUI component that can drive the python code base to process the samples to create the data products, and then view the results. There are few ways of doing this: **(a)** One can process the samples, using the python code base,  on a remote machine while connected through a Linux/Unix shell and then move the data products to a another machine to view with the GUI component. For more information on how to run MetaPathways manually please refer to Questions 11 below. **(b)** Install both the GUI and the python code base on a Linux machine and use the ssh -Y to do a X11 forwarding to run MetaPathways through the GUI. 
+ 1 **(i)** The python code base that drives the actual processing of data, which is usually located in the folder MetaPathways_Folder.v.x.x; 
+ 2 **(ii)** the GUI component that can drive the python code base to process the samples to create the data products, and then view the results. There are few ways of doing this: **(a)** One can process the samples, using the python code base,  on a remote machine while connected through a Linux/Unix shell and then move the data products to a another machine to view with the GUI component. For more information on how to run MetaPathways manually please refer to Questions 11 below. **(b)** Install both the GUI and the python code base on a Linux machine and use the ssh -Y to do a X11 forwarding to run MetaPathways through the GUI. 
 
 **Question 11:** I usually connect to my Linux/Unix machine through a ssh shell. How do I run MetaPathways from a command line.
 
