@@ -666,9 +666,9 @@ SEED subsystems, KEGG category, COG category, MetaCyc pathways and CAZY hierarch
 
 *   **KEGG:** The KEGG sequences, from [KEGG: Kyoto Encyclopedia of Genes and Genomes](http://www.genome.jp/kegg/),  is no longer free. Please check if your lab has already made a purchase.
 
-*   **MetaCyc**
+*   **MetaCyc:** TBA
 
-*   **SEED**
+*   **SEED:** The SEED sequences with  peg IDs can be downloaded in a FASTA format from the [SEED Project](https://www.theseed.org/) website. More details TBA.
 
-*   **CAZY** 
+*   **CAZY:** These are a database of Carbohydrate-Active Enzymes from the [CAZY] (http://www.cazy.org/). More details TBA. 
 
