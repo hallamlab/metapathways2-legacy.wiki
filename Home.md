@@ -601,18 +601,21 @@ Suppose you want to add a third new-sequence-file-3 (in FASTA format) containing
 **Question 13:** How do I manually run LAST or BLAST?
 
 **Answer:** 
-*  **LAST** 
-    You need to two executables to use it: **lastdb** and ** lastal**. "lastal" has been modified to produce tabular format supported by BLAST. The process involves two steps
-    The first step involves formatting the reference database. Note that this step takes substantially longer than BLAST, which actually builds the suffix arrays for the reference sequences. For Refseq ( > 20 million sequences) it can take up to a day. Fortunately you do not need to keep reformatting this reference database unless the set of sequences changes
+*  **LAST: ** 
+    You need to two executables to use it: **lastdb** and **lastal**.  The version of "lastal", distributed with MetaPathways has been modified to produce tabular format supported by BLAST (produced by the option "-m 8"), along with the inclusion of e-value  into the table. The process involves two steps
+    The first step involves formatting the reference database. Note that this step takes substantially longer than BLAST, which actually builds the suffix arrays for the reference sequences. For example, in the case of NCBI Refseq protein database (>20 million sequences) it can take up to a day. Fortunately you do not need to keep reformatting this reference database unless the set of sequences changes
 
 >    lastdb -s 4000M -p -c  \<reference-seq\>  \<query_sequence_file_fasta\>
+-p is for protein sequences
 
 Next we can do a homology search of a set of query sequences in FASTA format by running the command
 >    lastal -f 2 -o \<output\> \<reference_seq\> \<query_sequence_file_fasta\>
 
 The -f 2 is an option to produce BLAST like tabular format. This step if substantially faster than BLAST. Note that <reference_seq> is the same for both the steps. For examples, if reference sequences are in a file called
 reference.fasta then the formatted database gets identified as "reference.fasta". Note, if you want the name to be pretty, it is not required to have the ".fasta" extension as long as the sequences are in FASTA format.
-    
+
+* **BLAST** There is plenty resources about BLAST on the Internet.
+
 **Question 14:** I copied the MetaPathways_Python.x.x.x folder from another computer but it does not run
 
 **Answer:** TBA
