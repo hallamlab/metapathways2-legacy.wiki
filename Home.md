@@ -614,11 +614,11 @@ Next we can do a homology search of a set of query sequences in FASTA format by 
 The -f 2 is an option to produce BLAST like tabular format. This step if substantially faster than BLAST. Note that <reference_seq> is the same for both the steps. For examples, if reference sequences are in a file called
 reference.fasta then the formatted database gets identified as "reference.fasta". Note, if you want the name to be pretty, it is not required to have the ".fasta" extension as long as the sequences are in FASTA format.
 
-* **BLAST** There is plenty resources about BLAST on the Internet.
+* **BLAST: ** There are plenty resources about BLAST on the Internet.
 
 **Question 14:** I copied the MetaPathways_Python.x.x.x folder from another computer but it does not run
 
-**Answer:** TBA
+**Answer:** Apart from checking the path and following the correction instruction for MetaPathways installation and runnin, sometimes the ".pyc" files from the source machine may confuse your system. ".pyc" files are compiled binary files from the corresponding source ".py" Python source files, when the Python compiler see the source in the first run to speed up subsequent in subsequent visits to the code. If the source machine and destination machines are of different architecture or OS type then most likely it wont run. The trick to to delete the ".pyc" files in in the MetaPathways_Python.x.x.x folder and in the libs/ folder and its sub-folders at various depth. Try using  "rm *.pyc"; "rm */*/*.pyc"; "rm */*/*/*.pyc"; until you exhaust up to the deepest sub-folder.
 
 **Question 15:** The last or blast executable does not work, are the binaries compatible?
 
