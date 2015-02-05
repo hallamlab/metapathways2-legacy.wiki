@@ -550,8 +550,7 @@ Suppose you want to add a third new-sequence-file-3 (in FASTA format) containing
 
 2. to create the input/output folders, type the following commands
 >    mkdir myproject
-
->    mkdir myproject/input 
+     mkdir myproject/input 
 
 >    mkdir myproject/output
 
