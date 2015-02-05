@@ -523,8 +523,8 @@ Due to this section's length, we have decided to relocate our collection of exam
                           MyCustomDatabase.<suffix2>
                           .........................
                    tanxonomic/
-                       rRNA-sequence-database-1 (rRNA genes from Silva, Greengene in fasta format)
-                       rRNA-sequence-database-2
+                       rRNA-sequence-database-1 (rRNA genes fasta fmt)
+                       rRNA-sequence-database-2 (e.g. Silva/Greengene)
                        ................
                        ...............
                        formatted/ (files in this folder are created automatically)
