@@ -507,11 +507,11 @@ Due to this section's length, we have decided to relocate our collection of exam
 **Answer:** MetaPathways reference databases are located in the folder path specified in "Database Directory" textbox in the the Setup tab. They are organized as:
 >       database-folder/    
 >                   functional/
->                      sequence-file-1 **_(reference proteins in fasta format)_**
+>                      sequence-file-1 (reference proteins in fasta format)
                        sequence-file-2
                        ................
                        ...............
-                       new-sequence-file-3  _**(adding a new file)**_
+                       new-sequence-file-3  (adding a new prot file, in fasta fmt at this level)
                        formatted/ (files in this folder are created automatically)
                           sequence-file-1.<suffix1>
                           sequence-file-1.<suffix2>
@@ -522,11 +522,11 @@ Due to this section's length, we have decided to relocate our collection of exam
                           .........................
                           .........................
                    tanxonomic/
-                       rRNA-sequence-file-1 **_(rRNA genes from Silva, Greengene in fasta format)_**
+                       rRNA-sequence-file-1 (rRNA genes from Silva, Greengene in fasta format)
                        rRNA-sequence-file-2
                        ................
                        ...............
-                       formatted/ **_(files in this folder are created automatically)_**
+                       formatted/ (files in this folder are created automatically)
                           rRNA-sequence-file-1.<suffix1>
                           rRNA-sequence-file-1.<suffix2>
                           .........................
