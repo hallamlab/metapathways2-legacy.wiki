@@ -507,14 +507,14 @@ Due to this section's length, we have decided to relocate our collection of exam
 **Answer:** MetaPathways reference databases are located in the folder path specified in "Database Directory" textbox in the the Setup tab. They are organized as:
 >       database-folder/    
 >                   functional/
-                       database-1 (e.g. COG/MetaCyc reference proteins in fasta fmt)
+                       database-1 (COG/MetaCyc reference proteins in fasta fmt)
                        database-2
                        ................
                        ...............
                        MyCustomDatabase (place your custom reference database here in fasta fmt)
                        formatted/ (files in this folder are created automatically)
                           database-1.<suffix1> (suffix related to (B)LAST formatting)
-                          database-1.<suffix2> (BLAST (pnr, phr, psq) or LAST (suf, tis, des))
+                          database-1.<suffix2> (BLAST (pnr, phr)) or LAST (suf, tis))
                           .........................
                           database-1.<suffix2>
                           database-1.<suffix2>
