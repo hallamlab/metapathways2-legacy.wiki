@@ -473,9 +473,9 @@ Due to this section's length, we have decided to relocate our collection of exam
 
 **Answer:** Usually, it is recommended that it is set to a values in the range 0.3--0.4. For smaller values of BSR cutoffs the selection of valid hits will be more permissive, and the converse is true for higher values of this cutoff. 
 
-**Question 2:** Should I LAST or BLAST?
+**Question 2:** Should I use LAST or BLAST?
 
-**Answer:** Although both LAST and BLAST are homology search tools on protein and nucleotide sequences, one can use any one of them. The LAST code used in MetaPathways has been modified to produce the same fields as the tabular format of BLAST. However, due to some significant algorithmic improvements LAST usually runs up to 100x faster than BLAST. For large target protein databases, such as Refseq protein database,  LAST would be recommended over BLAST. 
+**Answer:** Although both LAST and BLAST are homology search tools on protein and nucleotide sequences, one can use any one of them. The LAST code used in MetaPathways has been modified to produce the same fields, in the output,  as the tabular format of BLAST. However, due to some significant algorithmic improvements LAST usually runs up to 100x faster than BLAST. For large target protein databases, such as Refseq protein database,  LAST would be recommended over BLAST. 
 
 **Question 3:** Does LAST/BLAST use the nucleotide or protein sequences?
 
@@ -483,8 +483,10 @@ Due to this section's length, we have decided to relocate our collection of exam
 
 **Question 4:** How does MetaPathways determine taxonomy?
 
-**Answer:** Taxonomic identification on sequences are done in two primary ways. **(i)** The proprocessed nucleotide sequences in the "preprocessed" folder are BLASTed against the rRNA gene databases in the folder . The 
-the resulting hit is used to identify the taxonomy. **(ii)** Once the ORFs are B/LASTed against Refseq, then the taxonomy for an ORF is computed by taking the lowest common ancestor (LCA) of the hits from Refseq protein database for the ORF.
+**Answer:** Taxonomic identification on sequences are done in two primary ways. 
+
+    **(i)** The proprocessed nucleotide sequences in the "preprocessed" folder are BLASTed against the rRNA gene databases in the folder . The the resulting hit is used to identify the taxonomy. 
+    **(ii)** Once the ORFs are B/LASTed against Refseq, then the taxonomy for an ORF is computed by taking the lowest common ancestor (LCA) of the hits from Refseq protein database for the ORF.
 
 **Question 5:** How should my inputs be formatted?
 
@@ -532,6 +534,10 @@ the resulting hit is used to identify the taxonomy. **(ii)** Once the ORFs are B
                           .........................
 Suppose you want to add a third new-sequence-file-3 (in FASTA format) containing your new reference protein sequences. Then you simply put the file directly under the functional folder and rerun MetaPathways and select the database in the Parameters tab. Then the tool with automatically format "new-sequence-file-3" and put the formatted files under the formatted folder (see the figure above). 
 
+**Question 9:** MetaPathways found my sequences and tried to format automatically but failed. What do I do now?
+
+**Answer:** TBA
+
 **Question 9:** Can I use a nucleotidetide database for functional annotation?
 
 **Answer:** No, currently only reference protein databases can be used to functionally annotate the ORFs.
@@ -578,3 +584,12 @@ Suppose you want to add a third new-sequence-file-3 (in FASTA format) containing
       >python <metapathways-folder>/MetaPathways_Python2.5.1/MetaPathways.py -i myproject/input/ -o myproject/output/ -c template_config.txt -p template_param.txt
 
      Note you can add as many samples as you want, in the input folder by using the -s option per sample. Also, "template_config.txt" does not need to be changed at all.
+
+**Questions 12:** Where can I download the reference protein sequences from?
+
+**Answer:** TBA
+
+**Question 13:** How do I manually run LAST or BLAST?
+
+**Answer:** TBA
+
