@@ -645,15 +645,15 @@ SEED subsystems, KEGG category, COG category, MetaCyc pathways and CAZY hierarch
         These are essentially parts of the BLAST formatted databases (probably  made using **makeblastdb** tool).
 
      +    Decompress each one of these files as the command
-> tar -zxvf refseq_protein.xx.tar.gz 
+     > tar -zxvf refseq_protein.xx.tar.gz 
 
 and you will get a few files like >refseq_protein.01.phr, >refseq_protein.01.psq, etc. All the files together constitute a formatted BLAST usable reference protein database.
 
-+    Extract the protein sequences in the formatted database using the NCBI tool fastacmd, as
+     +    Extract the protein sequences in the formatted database using the NCBI tool fastacmd, as
 
 >fastacmd -d refseq_protein -D 1 -o refseq-seq
 
-which will have the protein sequences in a FASTA file called refseq-seq and this can be dropped in the "functional" folder (see FAQ item Question 8) for MetaPathways to format automatically.   
+          which will have the protein sequences in a FASTA file called refseq-seq and this can be dropped in the "functional" folder (see FAQ item Question 8) for MetaPathways to format automatically.   
 
 
 *  **COG:**
