@@ -571,20 +571,20 @@ Suppose you want to add a third new-sequence-file-3 (in FASTA format) containing
 3. Put the input files into _myproject/input_ folder. For this example, we will assume you have added sample files _N1.fasta, N2.fasta, sample1.fasta, new-samplex.fasta. _, corresponding to the samples N1, N2, sample1 and new-samplex. Note that we always drop .fasta, .fas and is not considered to be a part of the sample name, such as, N1.fasta corresponds to sample N1, N2.fasta to sample N2, sample1.fasta to sample sample1, etc.
 
 4. Type  
->source <metapathways-folder>/MetaPathways_Python2.x.x/MetaPathwaysrc
+>source \<metapathways-folder\>/MetaPathways_Python2.x.x/MetaPathwaysrc
    
        This step sets the right module paths.  <metapathways-folder> is the path where you have the MetaPathways_Python2.x.x, the Python code base for MetaPathways.
 
 5. You can set the run parameters in **template_config.txt** and **template_param.txt** located under the folder
-   **<metapathways-folder>/MetaPathways_Python2.5.1/config**. Usually, you need to configure **template_config.txt** only once during the installation. The parameter file **template_param.txt** has the setting for the run. You can copy these file into the current folder you are working in. This will save you from typing long file paths.
+   **\<metapathways-folder\>/MetaPathways_Python2.5.1/config**. Usually, you need to configure **template_config.txt** only once during the installation. The parameter file **template_param.txt** has the setting for the run. You can copy these file into the current folder you are working in. This will save you from typing long file paths.
  
 6. Following are a few different scenarios of processing the samples where the input folder is  **myproject/input/** and  output in the folder **myproject/output/**
 
     (a) To process sample N1, type
-      >python <metapathways-folder>/MetaPathways_Python2.5.1/MetaPathways.py -i myproject/input/ -o myproject/output/ -c template_config.txt -p template_param.txt -s N1 
+      >python \<metapathways-folder\>/MetaPathways_Python2.5.1/MetaPathways.py -i myproject/input/ -o myproject/output/ -c template_config.txt -p template_param.txt -s N1 
 
     (b) To process sample N1 and sample1, type
-     >python <metapathways-folder>/MetaPathways_Python2.5.1/MetaPathways.py -i myproject/input/ -o myproject/output/ -c template_config.txt -p template_param.txt -s N1 -s sample1
+     >python \<metapathways-folder\>/MetaPathways_Python2.5.1/MetaPathways.py -i myproject/input/ -o myproject/output/ -c template_config.txt -p template_param.txt -s N1 -s sample1
 
      (c) To process all sample file in myproject/input, type
       >python \<metapathways-folder\>/MetaPathways_Python2.5.1/MetaPathways.py -i myproject/input/ -o myproject/output/ -c template_config.txt -p template_param.txt
