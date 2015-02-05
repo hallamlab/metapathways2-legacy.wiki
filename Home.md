@@ -647,10 +647,11 @@ SEED subsystems, KEGG category, COG category, MetaCyc pathways and CAZY hierarch
      +    Decompress each one of these files as the command
           > tar -zxvf refseq_protein.xx.tar.gz 
 
-          and you will get a few files like 
+          which will extract a few files as
      
      >refseq_protein.01.phr 
-     >refseq_protein.01.psq, etc. 
+
+     >refseq_protein.01.psq, etc
      
      All the files together constitute a formatted BLAST usable reference protein database.
 
@@ -658,12 +659,12 @@ SEED subsystems, KEGG category, COG category, MetaCyc pathways and CAZY hierarch
 
           >fastacmd -d refseq_protein -D 1 -o refseq-seq
 
-          which will have the protein sequences in a FASTA file called refseq-seq and this can be dropped in the "functional" folder (see FAQ item Question 8) for MetaPathways to format automatically.   
+          which will output the protein sequences in a FASTA file called "refseq-seq" and this can be dropped in the "functional" folder (see FAQ item Question 8) for MetaPathways to format automatically.   
 
 
-*  **COG:**
+*   **COG:**  The COG sequences can be download in the form of a FASTA file from the link ftp://ftp.ncbi.nih.gov/pub/wolf/COGs/COG0508/
 
-*   **KEGG**
+*   **KEGG:** The KEGG sequences, from [KEGG: Kyoto Encyclopedia of Genes and Genomes](http://www.genome.jp/kegg/),  is no longer free. Please check if your lab has already made a purchase.
 
 *   **MetaCyc**
 
