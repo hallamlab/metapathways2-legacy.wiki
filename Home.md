@@ -536,8 +536,38 @@ Suppose you want to add a third new-sequence-file-3 (in FASTA format) containing
 
 **Answer:** No, currently only reference protein databases can be used to functionally annotate the ORFs.
 
-**Question 10"** Is is possible to process the samples through MetaPathways on a remote machine and view the results locally?
+**Question 10:** Is is possible to process the samples through MetaPathways on a remote machine and view the results locally?
 
 **Answer:** Yes. MetaPathways essentially consists of two major components: 
-     +  **(i)** The python code base that drives the actual processing of data, which is usually located in the folder MetaPathways_Folder.v.x.x; 
-     +       **(ii)** the GUI component that can drive the python code base to process the samples to create the data products, and then view the results. There are few ways of doing this: **(a)** One can process the samples, using the python code base,  on a remote machine while connected through a Linux/Unix shell and then move the data products to a another machine to view with the GUI component. For more information on how to run MetaPathways manually please refer to Questions 11 below. **(b)** Install both the GUI and the python code base on a Linux machine and use the ssh -Y to do a X11 forwarding to run MetaPathways through the GUI. 
+  **(i)** The python code base that drives the actual processing of data, which is usually located in the folder MetaPathways_Folder.v.x.x; 
+ **(ii)** the GUI component that can drive the python code base to process the samples to create the data products, and then view the results. There are few ways of doing this: **(a)** One can process the samples, using the python code base,  on a remote machine while connected through a Linux/Unix shell and then move the data products to a another machine to view with the GUI component. For more information on how to run MetaPathways manually please refer to Questions 11 below. **(b)** Install both the GUI and the python code base on a Linux machine and use the ssh -Y to do a X11 forwarding to run MetaPathways through the GUI. 
+
+**Question 11:** I usually connect to my Linux/Unix machine through a ssh shell. How do I run MetaPathways from a command line.
+
+**Answer:** 
+1. type 'bash' to use the bash shell
+2a. to create the input/output 
+   mkdir myproject
+   mkdir myproject/input 
+   mkdir myproject/output
+
+3. put the input files into myproject/input, say you put sample file names  N1.fasta, N2.fasta, sample1.fasta, new-samplex.fasta.    
+
+5. type  'source <metapathways-folder>/MetaPathways_Python2.x.x/MetaPathwaysrc'   to set the right module paths. 
+   <metapathways-folder> is the path where you have the MetaPathways_Python2.x.x, the Python code base for MetaPathways.
+ 
+6  To execute and process the samples N1 (N1.fasta, but we always drop .fasta, .fas and is not considered to be a part of the sample name) and N2 (corresponding to N2.fasta) located in the input folder 
+>   myproject/input/
+and put the output in the folder 
+>   myproject/output/
+   using the run setting in the files temp_param.txt in your favourite, located in the folder 
+   <metapathways-folder>/MetaPathways_Python2.x.x/config/
+   Use the following command:
+
+1. To process sample N1
+python   <metapathways-folder>/MetaPathways_Python2.5.1/MetaPathways.py -i myproject/input/ -o myproject/output/ -c template_config.txt -p template_param.txt -s N1 
+
+
+
+Note you can add as many samples in the input folder as you want by using the -s option per sample.
+Also, "template_config.txt" does not need to be changed at all.
