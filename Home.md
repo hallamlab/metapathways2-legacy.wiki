@@ -532,6 +532,7 @@ Due to this section's length, we have decided to relocate our collection of exam
                           rRNA-sequence-file-2.<suffix2>
                           .........................
                           .........................
+
 Suppose you want to add a third new-sequence-file-3 (in FASTA format) containing your new reference protein sequences. Then you simply put the file directly under the functional folder and rerun MetaPathways and select the database in the Parameters tab. Then the tool with automatically format "new-sequence-file-3" and put the formatted files under the formatted folder (see the figure above). 
 
 **Question 9:** MetaPathways found my sequences and tried to format automatically but failed. What do I do now?
@@ -546,8 +547,13 @@ Suppose you want to add a third new-sequence-file-3 (in FASTA format) containing
 
 **Answer:** Yes. MetaPathways essentially consists of two major components: 
 
- 1 **(i)** The python code base that drives the actual processing of data, which is usually located in the folder MetaPathways_Folder.v.x.x; 
- 2 **(ii)** the GUI component that can drive the python code base to process the samples to create the data products, and then view the results. There are few ways of doing this: **(a)** One can process the samples, using the python code base,  on a remote machine while connected through a Linux/Unix shell and then move the data products to a another machine to view with the GUI component. For more information on how to run MetaPathways manually please refer to Questions 11 below. **(b)** Install both the GUI and the python code base on a Linux machine and use the ssh -Y to do a X11 forwarding to run MetaPathways through the GUI. 
+ 1 **(i)** The python code base that drives the actual processing of data, which is usually located in the folder MetaPathways_Folder.v.x.x. 
+
+ 2 **(ii)** the GUI component that can drive the python code base to process the samples to create the data products, and then view the results. There are few ways of doing this: 
+
+     **(a)** One can process the samples, using the python code base,  on a remote machine while connected through a Linux/Unix shell and then move the data products to a another machine to view with the GUI component. For more information on how to run MetaPathways manually please refer to Questions 11 below. 
+     
+     **(b)** Install both the GUI and the python code base on a Linux machine and use the ssh -Y to do a X11 forwarding to run MetaPathways through the GUI. 
 
 **Question 11:** I usually connect to my Linux/Unix machine through a ssh shell. How do I run MetaPathways from a command line.
 
