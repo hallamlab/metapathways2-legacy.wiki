@@ -557,7 +557,7 @@ Suppose you want to add a third new-sequence-file-3 (in FASTA format) containing
 *    One can process the samples, using the python code base,  on a remote machine while connected through a Linux/Unix shell and then move the data products to a another machine to view with the GUI component. For more information on how to run MetaPathways manually please refer to Questions 11 below. 
 *    Install both the GUI and the python code base on a Linux machine and use the ssh -Y to do a X11 forwarding to run MetaPathways through the GUI. 
 
-**Question 11:** I usually connect to my Linux/Unix machine through a ssh shell. How do I run MetaPathways from a command line.
+**Question 11:** I usually connect to my Linux/Unix machine through a ssh shell. How do I run MetaPathways from a command line?
 
 **Answer:** Follow the the steps below 
 
@@ -617,11 +617,30 @@ reference.fasta then the formatted database gets identified as "reference.fasta"
 
 * **BLAST:** There are plenty resources about BLAST on the Internet.
 
-**Question 14:** I copied the MetaPathways_Python.x.x.x folder from another computer but it does not run
+**Question 14:** I copied the MetaPathways_Python.x.x.x folder from another computer but it does not run.
 
 **Answer:** Apart from checking the path and following the correction instruction for MetaPathways installation and runnin, sometimes the ".pyc" files from the source machine may confuse your system. ".pyc" files are compiled binary files from the corresponding source ".py" Python source files, when the Python compiler see the source in the first run to speed up subsequent in subsequent visits to the code. If the source machine and destination machines are of different architecture or OS type then most likely it wont run. The trick to to delete the ".pyc" files in in the MetaPathways_Python.x.x.x folder and in the libs/ folder and its sub-folders at various depth. Try using  "rm \*.pyc"; "rm \*/\*/\*.pyc"; "rm \*/\*/\*/\*.pyc"; until you exhaust up to the deepest sub-folder.
 
 **Question 15:** The last or blast executable does not work, are the binaries compatible?
 
 **Answer:** TBA
+
+**Question 16:** Which reference protein databases should I use? Where do I get these databases from?
+
+**Answer:** MetaPathways displays the functional potential of the sample ORFs by tallying the counts against the 
+SEED subsystems, KEGG category, COG category, MetaCyc pathways and CAZY hierarchy. Therefore, in order to produce these results correctly we need to provide the right databases associated to the functional categories. Normally, one is expected to use the KEGG, COG, CAZY, Refseq protein, MetaCyc and SEED protein sequence databases.
+
+*  **NCBI Refseq:** This protein database is among the large protein sequences but is very essential. With the help of this database the user can even predict taxonomy of individual ORFs. It can be downloaded from the website
+ "refseq_protein*" from the following website
+ftp://ftp.ncbi.nlm.nih.gov/blast/db/
+
+*  **COG:**
+
+*   **KEGG**
+
+*   **MetaCyc**
+
+*   **SEED**
+
+*   **CAZY** 
 
