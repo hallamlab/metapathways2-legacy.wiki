@@ -602,3 +602,11 @@ Suppose you want to add a third new-sequence-file-3 (in FASTA format) containing
 
 **Answer:** TBA
 
+**Question 14:** I copied the MetaPathways_Python.x.x.x folder from another computer but it does not run
+
+**Answer:** TBA
+
+**Question 15:** The last or blast executable does not work, are the binaries compatible?
+
+**Answer:** TBA
+
