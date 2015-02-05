@@ -495,7 +495,7 @@ Due to this section's length, we have decided to relocate our collection of exam
 **Question 6:** How are the  .BLASTout.parsed.txt or .LASTout.parsed.txt files in the blast_results folder generated?
 
 **Answer:**  The .BLASTout.parsed.txt or .LASTout.parsed.txt for a sample  _sample_name_ is located in the folder 
-sample_name\/blast_results/. These files are in the format _sample_name.db_name.LASTout.parsed.txt _ or _sample_name.db_name.LASTout.parsed.txt_. The db_name refers to the protein database (actually the file name in the functional folder)  used to search the sample ORFs searched for, such as, COG, KEGG, RefSeq, etc. Initially, the functional search results from B/LAST, i.e., the files _sample_name.db_name.LASTout _ or _sample_name.db_name.LASTout are generated in the FUNC_SEARCH step. Next, in the PARSE_FUNC_SEARCH step, for each individual db_name, the hits that passes the minimum BSR are used to create the  file _sample_name.db_name.LASTout.parsed.txt _ or _sample_name.db_name.LASTout.parsed.txt. Therefore, only the hits that passed the cutoff are added in the parsed.txt files not all hits.
+sample_name\/blast_results/. These files are in the format _sample_name.db_name.LASTout.parsed.txt _ or _sample_name.db_name.LASTout.parsed.txt_. The db_name refers to the protein database (actually the file name in the functional folder)  used to search the sample ORFs searched for, such as, COG, KEGG, RefSeq, etc. Initially, the functional search results from B/LAST, i.e., the files _sample_name.db_name.LASTout_  or _sample_name.db\_name.LASTout_ are generated in the FUNC_SEARCH step.** Next, in the PARSE_FUNC_SEARCH step, for each individual db_name, the hits that passes the minimum BSR are used to create the  file _sample_name.db\_name.LASTout.parsed.txt _ or _sample_name.db\_name.LASTout.parsed.txt_. Therefore, only the hits that passed the cutoff are added in the parsed.txt files not all hits.**
 
 **Question 7:** How are pathways predicted by MetaPathways?
 
@@ -504,14 +504,14 @@ sample_name\/blast_results/. These files are in the format _sample_name.db_name.
 **Question 8:** How do I add a custom database, of reference protein database, for functional annotation?
 
 **Answer:** MetaPathways reference databases are located in the folder path specified in "Database Directory" textbox in the the Setup tab. They are organized as:
->       database-folder    
->                   /functional
->                      sequence-file-1 (reference proteins in fasta format)
+>       database-folder/    
+>                   functional/
+>                      sequence-file-1 **_(reference proteins in fasta format)_**
                        sequence-file-2
                        ................
                        ...............
-                       new-sequence-file-3  (adding a new file)
-                       /formatted (files in this folder are created automatically)
+                       new-sequence-file-3  _**(adding a new file)**_
+                       formatted/ (files in this folder are created automatically)
                           sequence-file-1.<suffix1>
                           sequence-file-1.<suffix2>
                           .........................
@@ -520,12 +520,12 @@ sample_name\/blast_results/. These files are in the format _sample_name.db_name.
                           sequence-file-2.<suffix2>
                           .........................
                           .........................
-                   /tanxonomic
-                       rRNA-sequence-file-1 (rRNA genes from Silva, Greengene in fasta format)
+                   tanxonomic/
+                       rRNA-sequence-file-1 **_(rRNA genes from Silva, Greengene in fasta format)_**
                        rRNA-sequence-file-2
                        ................
                        ...............
-                       /formatted (files in this folder are created automatically)
+                       formatted/ **_(files in this folder are created automatically)_**
                           rRNA-sequence-file-1.<suffix1>
                           rRNA-sequence-file-1.<suffix2>
                           .........................
