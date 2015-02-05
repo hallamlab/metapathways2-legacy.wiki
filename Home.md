@@ -647,7 +647,10 @@ SEED subsystems, KEGG category, COG category, MetaCyc pathways and CAZY hierarch
      +    Decompress each one of these files as the command
      > tar -zxvf refseq_protein.xx.tar.gz 
 
-and you will get a few files like >refseq_protein.01.phr, >refseq_protein.01.psq, etc. All the files together constitute a formatted BLAST usable reference protein database.
+          and you will get a few files like 
+     >refseq_protein.01.phr 
+     >refseq_protein.01.psq, etc. 
+     All the files together constitute a formatted BLAST usable reference protein database.
 
      +    Extract the protein sequences in the formatted database using the NCBI tool fastacmd, as
 
