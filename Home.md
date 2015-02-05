@@ -492,8 +492,10 @@ Due to this section's length, we have decided to relocate our collection of exam
 
 **Answer:** The MetaPathways code expects the input to be in the FASTA or Genbank format. For FASTA formatted inputs the file name should be in the form "samplename.fasta" ( or ".fas", ".fna" ) adn the "samplename" part should not begin with a non-alphabetical characters and should not contain symbols like "." and spaces.
 
-**Question 6:** How are the parsed.BLASTout.txt or parsed.LASTout.txt files in the blast_results folder generated?
-**Answer:** TBA
+**Question 6:** How are the  .BLASTout.parsed.txt or .LASTout.parsed.txt files in the blast_results folder generated?
+
+**Answer:**  The .BLASTout.parsed.txt or .LASTout.parsed.txt for a sample  _sample_name_ is located in the folder 
+sample_name\/blast_results/. These files are in the format _sample_name.db_name.LASTout.parsed.txt _ or _sample_name.db_name.LASTout.parsed.txt_. The db_name refers to the protein database (actually the file name in the functional folder)  used to search the sample ORFs searched for, such as, COG, KEGG, RefSeq, etc. Initially, the functional search results from B/LAST, i.e., the files _sample_name.db_name.LASTout _ or _sample_name.db_name.LASTout are generated in the FUNC_SEARCH step. Next, in the PARSE_FUNC_SEARCH step, for each individual db_name, the hits that passes the minimum BSR are used to create the  file _sample_name.db_name.LASTout.parsed.txt _ or _sample_name.db_name.LASTout.parsed.txt. Therefore, only the hits that passed the cutoff are added in the parsed.txt files not all hits.
 
 **Question 7:** How are pathways predicted by MetaPathways?
 
@@ -543,7 +545,7 @@ Suppose you want to add a third new-sequence-file-3 (in FASTA format) containing
 
 **Answer:** No, currently only reference protein databases can be used to functionally annotate the ORFs.
 
-**Question 10:** Is is possible to process the samples through MetaPathways on a remote machine and view the results locally?
+**Question 10:** Is it possible to process the samples through MetaPathways on a remote machine and view the results locally?
 
 **Answer:** Yes. MetaPathways essentially consists of two major components: 
 
