@@ -585,7 +585,7 @@ Suppose you want to add a third MyCustomDatabase (in FASTA format) containing yo
 6. Following are a few different scenarios of processing the samples where the input folder is  **myproject/input/** and  output in the folder **myproject/output/**
 
     (a) To process sample N1, type
-      $python \<metapathways-folder\>/MetaPathways_Python2.5.1/MetaPathways.py -i myproject/input/ -o myproject/output/ -c template_config.txt -p template_param.txt -s N1 
+      >$python \<metapathways-folder\>/MetaPathways_Python2.5.1/MetaPathways.py -i myproject/input/ -o myproject/output/ -c template_config.txt -p template_param.txt -s N1 
 
     (b) To process sample N1 and sample1, type
      >python \<metapathways-folder\>/MetaPathways_Python2.5.1/MetaPathways.py -i myproject/input/ -o myproject/output/ -c template_config.txt -p template_param.txt -s N1 -s sample1
