@@ -606,6 +606,7 @@ Suppose you want to add a third new-sequence-file-3 (in FASTA format) containing
     The first step involves formatting the reference database. Note that this step takes substantially longer than BLAST, which actually builds the suffix arrays for the reference sequences. For example, in the case of NCBI Refseq protein database (>20 million sequences) it can take up to a day. Fortunately you do not need to keep reformatting this reference database unless the set of sequences changes
 
 >    lastdb -s 4000M -p -c  \<reference-seq\>  \<query_sequence_file_fasta\>
+
 -p is for protein sequences
 
 Next we can do a homology search of a set of query sequences in FASTA format by running the command
