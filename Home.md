@@ -549,10 +549,9 @@ Suppose you want to add a third new-sequence-file-3 (in FASTA format) containing
 1. Type 'bash' to use the bash shell
 
 2. to create the input/output folders, type the following commands
->    mkdir myproject
-     mkdir myproject/input 
-
->    mkdir myproject/output
+>  mkdir myproject
+>  mkdir myproject/input 
+>  mkdir myproject/output
 
 3. Put the input files into _myproject/input_ folder . For this example, we will assume you have added sample files _N1.fasta, N2.fasta, sample1.fasta, new-samplex.fasta. _, corresponding to the samples N1, N2, sample1 and new-samplex. Note that we always drop .fasta, .fas and is not considered to be a part of the sample name, such as, N1.fasta corresponds to sample N1, N2.fasta to sample N2, sample1.fasta to sample sample1, etc.
 
@@ -563,8 +562,14 @@ to set the right module paths. <metapathways-folder> is the path where you have 
  
 5  Following are a few different scenarios of processing the samples where the input folder is  **myproject/input/** and  output in the folder **myproject/output/**
 
-(a) process sample N1
+(a) To process sample N1, type
 >python <metapathways-folder>/MetaPathways_Python2.5.1/MetaPathways.py -i myproject/input/ -o myproject/output/ -c template_config.txt -p template_param.txt -s N1 
+
+(b) To process sample N1 and sample1, type
+>python <metapathways-folder>/MetaPathways_Python2.5.1/MetaPathways.py -i myproject/input/ -o myproject/output/ -c template_config.txt -p template_param.txt -s N1 -s sample1
+
+(c) To process all sample file in myproject/input, type
+>python <metapathways-folder>/MetaPathways_Python2.5.1/MetaPathways.py -i myproject/input/ -o myproject/output/ -c template_config.txt -p template_param.txt
 
 Note you can add as many samples in the input folder as you want by using the -s option per sample.
 Also, "template_config.txt" does not need to be changed at all.
