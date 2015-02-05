@@ -550,11 +550,11 @@ Suppose you want to add a third new-sequence-file-3 (in FASTA format) containing
 
 2. To create the input/output folders, type the following commands
 
->mkdir myproject
+    >mkdir myproject
 
->mkdir myproject/input
+    >mkdir myproject/input
 
->mkdir myproject/output
+    >mkdir myproject/output
 
 3. Put the input files into _myproject/input_ folder. For this example, we will assume you have added sample files _N1.fasta, N2.fasta, sample1.fasta, new-samplex.fasta. _, corresponding to the samples N1, N2, sample1 and new-samplex. Note that we always drop .fasta, .fas and is not considered to be a part of the sample name, such as, N1.fasta corresponds to sample N1, N2.fasta to sample N2, sample1.fasta to sample sample1, etc.
 
