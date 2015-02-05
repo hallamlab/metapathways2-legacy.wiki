@@ -632,7 +632,7 @@ SEED subsystems, KEGG category, COG category, MetaCyc pathways and CAZY hierarch
 
 *  **NCBI Refseq:** This protein database is among the large protein databases, but it is very essential. Using this reference database MetaPathways can determine both function and taxonomy (using LCA rule) for individual ORFs. To create the required protein sequence file you will need NCBI **fastacmd** tool that comes with the NCBI \+ executables (from ftp://ftp.ncbi.nlm.nih.gov/blast/executables/blast+/LATEST/). However, the protein sequences for NCBI Refseq protein can be retrieved by following the steps below:
 
-+    Download all the files 
++        Download all the files 
 
 >refseq_protein.01.tar.gz
 
