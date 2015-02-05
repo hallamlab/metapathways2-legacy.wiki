@@ -513,8 +513,8 @@ Due to this section's length, we have decided to relocate our collection of exam
                        ...............
                        MyCustomDatabase (place your custom reference database here in fasta fmt)
                        formatted/ (files in this folder are created automatically)
-                          database-1.<suffix1> (suffix related to (B)LAST formatting)
-                          database-1.<suffix2> (BLAST (pnr, phr)) or LAST (suf, tis))
+                          database-1.<suffix1> (suffix related to (B)LAST fmt)
+                          database-1.<suffix2> (BLAST (pnr, phr) or LAST (suf, tis))
                           .........................
                           database-1.<suffix2>
                           database-1.<suffix2>
