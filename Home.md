@@ -509,7 +509,7 @@ Due to this section's length, we have decided to relocate our collection of exam
                        ................
                        ...............
                        new-sequence-file-3  (adding a new file)
-                       /formatted
+                       /formatted (files in this folder are created automatically)
                           sequence-file-1.<suffix1>
                           sequence-file-1.<suffix2>
                           .........................
@@ -523,7 +523,7 @@ Due to this section's length, we have decided to relocate our collection of exam
                        rRNA-sequence-file-2
                        ................
                        ...............
-                       /formatted
+                       /formatted (files in this folder are created automatically)
                           rRNA-sequence-file-1.<suffix1>
                           rRNA-sequence-file-1.<suffix2>
                           .........................
@@ -545,6 +545,7 @@ Suppose you want to add a third new-sequence-file-3 (in FASTA format) containing
 **Question 10:** Is is possible to process the samples through MetaPathways on a remote machine and view the results locally?
 
 **Answer:** Yes. MetaPathways essentially consists of two major components: 
+
  1 **(i)** The python code base that drives the actual processing of data, which is usually located in the folder MetaPathways_Folder.v.x.x; 
  2 **(ii)** the GUI component that can drive the python code base to process the samples to create the data products, and then view the results. There are few ways of doing this: **(a)** One can process the samples, using the python code base,  on a remote machine while connected through a Linux/Unix shell and then move the data products to a another machine to view with the GUI component. For more information on how to run MetaPathways manually please refer to Questions 11 below. **(b)** Install both the GUI and the python code base on a Linux machine and use the ssh -Y to do a X11 forwarding to run MetaPathways through the GUI. 
 
