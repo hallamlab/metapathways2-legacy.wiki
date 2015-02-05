@@ -544,29 +544,25 @@ Suppose you want to add a third new-sequence-file-3 (in FASTA format) containing
 
 **Question 11:** I usually connect to my Linux/Unix machine through a ssh shell. How do I run MetaPathways from a command line.
 
-**Answer:** 
-1. type 'bash' to use the bash shell
+**Answer:** Follow the the steps below 
+
+1. Type 'bash' to use the bash shell
 
 2. to create the input/output 
->   mkdir myproject
-    mkdir myproject/input 
-    mkdir myproject/output
+>    mkdir myproject
+>    mkdir myproject/input 
+>    mkdir myproject/output
 
-3. put the input files into _myproject/input_, say you put sample file names  _N1.fasta, N2.fasta, sample1.fasta, new-samplex.fasta. _   
+3. put the input files into _myproject/input_ folder . For this example, we will assume you have added sample files _N1.fasta, N2.fasta, sample1.fasta, new-samplex.fasta. _, corresponding to the samples N1, N2, sample1 and new-samplex. Note that we always drop .fasta, .fas and is not considered to be a part of the sample name, such as, N1.fasta corresponds to sample N1, N2.fasta to sample N2, sample1.fasta to sample sample1, etc.
 
-5. type  'source <metapathways-folder>/MetaPathways_Python2.x.x/MetaPathwaysrc'   to set the right module paths. 
-   <metapathways-folder> is the path where you have the MetaPathways_Python2.x.x, the Python code base for MetaPathways.
+4. type  
+>source <metapathways-folder>/MetaPathways_Python2.x.x/MetaPathwaysrc'   
+to set the right module paths. <metapathways-folder> is the path where you have the MetaPathways_Python2.x.x, the Python code base for MetaPathways.
  
-6  To execute and process the samples N1 (N1.fasta, but we always drop .fasta, .fas and is not considered to be a part of the sample name) and N2 (corresponding to N2.fasta) located in the input folder 
->   myproject/input/
-and put the output in the folder 
->   myproject/output/
-   using the run setting in the files temp_param.txt in your favourite, located in the folder 
-   <metapathways-folder>/MetaPathways_Python2.x.x/config/
-   Use the following command:
+5  Following are a few different scenarios of processing the samples where the input folder is  ** myproject/input/** and  output in the folder **myproject/output/**
 
-1. To process sample N1
-python   <metapathways-folder>/MetaPathways_Python2.5.1/MetaPathways.py -i myproject/input/ -o myproject/output/ -c template_config.txt -p template_param.txt -s N1 
+(a) process sample N1
+>python   <metapathways-folder>/MetaPathways_Python2.5.1/MetaPathways.py -i myproject/input/ -o myproject/output/ -c template_config.txt -p template_param.txt -s N1 
 
 Note you can add as many samples in the input folder as you want by using the -s option per sample.
 Also, "template_config.txt" does not need to be changed at all.
