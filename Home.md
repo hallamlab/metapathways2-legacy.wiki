@@ -551,8 +551,8 @@ Suppose you want to add a third new-sequence-file-3 (in FASTA format) containing
 
   2  The GUI component that can drive the python code base to process the samples to create the data products, and then view the results. There are few ways of doing this: 
 
-    *    One can process the samples, using the python code base,  on a remote machine while connected through a Linux/Unix shell and then move the data products to a another machine to view with the GUI component. For more information on how to run MetaPathways manually please refer to Questions 11 below. 
-    *    Install both the GUI and the python code base on a Linux machine and use the ssh -Y to do a X11 forwarding to run MetaPathways through the GUI. 
+*    One can process the samples, using the python code base,  on a remote machine while connected through a Linux/Unix shell and then move the data products to a another machine to view with the GUI component. For more information on how to run MetaPathways manually please refer to Questions 11 below. 
+*    Install both the GUI and the python code base on a Linux machine and use the ssh -Y to do a X11 forwarding to run MetaPathways through the GUI. 
 
 **Question 11:** I usually connect to my Linux/Unix machine through a ssh shell. How do I run MetaPathways from a command line.
 
