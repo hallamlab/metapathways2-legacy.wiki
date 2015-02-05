@@ -562,7 +562,11 @@ Suppose you want to add a third MyCustomDatabase (in FASTA format) containing yo
 
 **Answer:** Follow the the steps below 
 
-1. Type 'bash' to use the bash shell
+1. Type 
+
+>   $bash
+
+to use the bash shell
 
 2. To create the input/output folders, type the following commands
 
@@ -575,7 +579,7 @@ Suppose you want to add a third MyCustomDatabase (in FASTA format) containing yo
 3. Put the input files into _myproject/input_ folder. For this example, we will assume you have added sample files _N1.fasta, N2.fasta, sample1.fasta, new-samplex.fasta. _, corresponding to the samples N1, N2, sample1 and new-samplex. Note that we always drop .fasta, .fas and is not considered to be a part of the sample name, such as, N1.fasta corresponds to sample N1, N2.fasta to sample N2, sample1.fasta to sample sample1, etc.
 
 4. Type  
->source \<metapathways-folder\>/MetaPathways_Python2.x.x/MetaPathwaysrc
+>$source \<metapathways-folder\>/MetaPathways_Python2.x.x/MetaPathwaysrc
    
        This step sets the right module paths.  <metapathways-folder> is the path where you have the MetaPathways_Python2.x.x, the Python code base for MetaPathways.
 
@@ -588,10 +592,10 @@ Suppose you want to add a third MyCustomDatabase (in FASTA format) containing yo
       >$python \<metapathways-folder\>/MetaPathways_Python2.5.1/MetaPathways.py -i myproject/input/ -o myproject/output/ -c template_config.txt -p template_param.txt -s N1 
 
     (b) To process sample N1 and sample1, type
-     >python \<metapathways-folder\>/MetaPathways_Python2.5.1/MetaPathways.py -i myproject/input/ -o myproject/output/ -c template_config.txt -p template_param.txt -s N1 -s sample1
+     >$python \<metapathways-folder\>/MetaPathways_Python2.5.1/MetaPathways.py -i myproject/input/ -o myproject/output/ -c template_config.txt -p template_param.txt -s N1 -s sample1
 
      (c) To process all sample file in myproject/input, type
-      >python \<metapathways-folder\>/MetaPathways_Python2.5.1/MetaPathways.py -i myproject/input/ -o myproject/output/ -c template_config.txt -p template_param.txt
+      >$python \<metapathways-folder\>/MetaPathways_Python2.5.1/MetaPathways.py -i myproject/input/ -o myproject/output/ -c template_config.txt -p template_param.txt
 
      Note you can add as many samples as you want, in the input folder by using the -s option per sample. Also, "template_config.txt" does not need to be changed at all.
 
@@ -606,12 +610,12 @@ Suppose you want to add a third MyCustomDatabase (in FASTA format) containing yo
     You need to two executables to use it: **lastdb** and **lastal** .  The version of "lastal", distributed with MetaPathways has been modified to produce tabular format supported by BLAST (produced by the option "-m 8"), along with the inclusion of e-value  into the table. The process involves two steps
     The first step involves formatting the reference database. Note that this step takes substantially longer than BLAST, which actually builds the suffix arrays for the reference sequences. For example, in the case of NCBI Refseq protein database (>20 million sequences) it can take up to a day. Fortunately you do not need to keep reformatting this reference database unless the set of sequences changes
 
->    lastdb -s 4000M -p -c  \<reference-seq\>  \<query_sequence_file_fasta\>
+>    $lastdb -s 4000M -p -c  \<reference-seq\>  \<query_sequence_file_fasta\>
 
 -p is for protein sequences
 
 Next we can do a homology search of a set of query sequences in FASTA format by running the command
->    lastal -f 2 -o \<output\> \<reference_seq\> \<query_sequence_file_fasta\>
+>    $lastal -f 2 -o \<output\> \<reference_seq\> \<query_sequence_file_fasta\>
 
 The -f 2 is an option to produce BLAST like tabular format. This step if substantially faster than BLAST. Note that <reference_seq> is the same for both the steps. For examples, if reference sequences are in a file called
 reference.fasta then the formatted database gets identified as "reference.fasta". Note, if you want the name to be pretty, it is not required to have the ".fasta" extension as long as the sequences are in FASTA format.
@@ -646,7 +650,7 @@ SEED subsystems, KEGG category, COG category, MetaCyc pathways and CAZY hierarch
         These are essentially parts of the BLAST formatted databases (probably  made using **makeblastdb** tool).
 
      +    Decompress each one of these files as the command
-          > tar -zxvf refseq_protein.xx.tar.gz 
+          >$tar -zxvf refseq_protein.xx.tar.gz 
 
           which will extract a few files as
      
@@ -658,7 +662,7 @@ SEED subsystems, KEGG category, COG category, MetaCyc pathways and CAZY hierarch
 
      +    Extract the protein sequences in the formatted database using the NCBI tool fastacmd, as
 
-          >fastacmd -d refseq_protein -D 1 -o refseq-seq
+          >$fastacmd -d refseq_protein -D 1 -o refseq-seq
 
           which will output the protein sequences in a FASTA file called "refseq-seq" and this can be dropped in the "functional" folder (see FAQ item Question 8) for MetaPathways to format automatically.   
 
