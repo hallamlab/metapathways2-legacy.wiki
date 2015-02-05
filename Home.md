@@ -634,15 +634,15 @@ SEED subsystems, KEGG category, COG category, MetaCyc pathways and CAZY hierarch
 
      +   Download all the files 
 
->refseq_protein.01.tar.gz
+        >refseq_protein.01.tar.gz
 
->refseq_protein.02.tar.gz
+        >refseq_protein.02.tar.gz
 
->refseq_protein.03.tar.gz
+        >refseq_protein.03.tar.gz
 
->.........................
+        >.........................
 
-     These are essentially parts of the BLAST formatted databases (probably  made using **makeblastdb** tool).
+        These are essentially parts of the BLAST formatted databases (probably  made using **makeblastdb** tool).
 
      +    Decompress each one of these files as the command
 > tar -zxvf refseq_protein.xx.tar.gz 
