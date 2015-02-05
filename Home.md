@@ -630,20 +630,21 @@ reference.fasta then the formatted database gets identified as "reference.fasta"
 **Answer:** MetaPathways displays the functional potential of the sample ORFs by tallying the counts against the 
 SEED subsystems, KEGG category, COG category, MetaCyc pathways and CAZY hierarchy. Therefore, in order to produce these results correctly we need to provide the right databases associated to the functional categories. Normally, one is expected to use the KEGG, COG, CAZY, Refseq protein, MetaCyc and SEED protein sequence databases.
 
-*  **NCBI Refseq:** This protein database is among the large protein databases, but it is very essential. Using this reference database MetaPathways can determine both function and taxonomy (using LCA rule) for individual ORFs. However, the protein sequences for NCBI Refseq protein can be retrieved by following steps:
-+   Download all the files 
+*  **NCBI Refseq:** This protein database is among the large protein databases, but it is very essential. Using this reference database MetaPathways can determine both function and taxonomy (using LCA rule) for individual ORFs. To create the required protein sequence file you will need NCBI **fastacmd** tool that comes with the NCBI \+ executables (from ftp://ftp.ncbi.nlm.nih.gov/blast/executables/blast+/LATEST/). However, the protein sequences for NCBI Refseq protein can be retrieved by following the steps below:
+
++    Download all the files 
 >refseq_protein.01.tar.gz
 >refseq_protein.02.tar.gz
 >refseq_protein.03.tar.gz
 .........................
 
 These are essentially parts of the BLAST formatted databases (probably  made using **makeblastdb** tool).
-+ Decompress each one of these files as the command
++    Decompress each one of these files as the command
 > tar -zxvf >refseq_protein.xx.tar.gz 
 
 and you will get a few files like >refseq_protein.01.phr, >refseq_protein.01.psq, etc. All the files together constitute a formatted BLAST usable reference protein database.
 
-+ Extract the protein sequences in the formatted database using the NCBI tool fastacmd, as
++    Extract the protein sequences in the formatted database using the NCBI tool fastacmd, as
 >fastacmd -d refseq_protein -D 1 -o refseq-seq
 
 which will have the protein sequences in a FASTA file called refseq-seq and this can be dropped in the "functional" folder (see FAQ item Question 8) for MetaPathways to format automatically.   
