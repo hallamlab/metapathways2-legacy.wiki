@@ -561,7 +561,7 @@ Suppose you want to add a third new-sequence-file-3 (in FASTA format) containing
 4. Type  
 >source <metapathways-folder>/MetaPathways_Python2.x.x/MetaPathwaysrc
    
-This step sets the right module paths.  <metapathways-folder> is the path where you have the MetaPathways_Python2.x.x, the Python code base for MetaPathways.
+       This step sets the right module paths.  <metapathways-folder> is the path where you have the MetaPathways_Python2.x.x, the Python code base for MetaPathways.
 
 5. You can set the run parameters in **template_config.txt** and **template_param.txt** located under the folder
    **<metapathways-folder>/MetaPathways_Python2.5.1/config**. Usually, you need to configure **template_config.txt** only once during the installation. The parameter file **template_param.txt** has the setting for the run. You can copy these file into the current folder you are working in. This will save you from typing long file paths.
