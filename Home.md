@@ -635,12 +635,43 @@ to use the bash shell
        </tr>
     </table>
 
- 
+      + *X.KEGG.LASTout*  
 
-     + *X.KEGG.LASTout*  
+    <table>
+       <tr>
+          <td> queryId</td>   <td> subjectId </td>  <td> ..... </td> <td> evalue </td>  <td>  bitscore </td>
+       </tr>
+       <tr>
+          <td> orf1 </td>   <td> keggA </td>  <td> ..... </td> <td> 1e-9 </td>  <td>  75 </td>
+       </tr>
+       <tr>
+          <td> orf2 </td>   <td> keggB </td>  <td> ..... </td> <td> 1e-12 </td>  <td>  67 </td>
+       </tr>
+       <tr>
+          <td> orf3 </td>   <td> keggC </td>  <td> ..... </td> <td> 1e-16 </td>  <td>   90 </td>
+       </tr>
+       <tr>
+          <td> orf4 </td>   <td> keggD </td>  <td> ..... </td> <td> 1e-14 </td>  <td>  85 </td> 
+       </tr>
+    </table>
 
-     + *X.SEED.LASTout*      
+     + *X.SEED.LASTout*  
 
+    <table>
+       <tr>
+          <td> queryId</td>   <td> subjectId </td>  <td> ..... </td> <td> evalue </td>  <td>  bitscore </td>
+       </tr>
+       <tr>
+          <td> orf1 </td>   <td> seedA </td>  <td> ..... </td> <td> 1e-20 </td>  <td>  75 </td>
+       </tr>
+       <tr>
+          <td> orf2 </td>   <td> seedB </td>  <td> ..... </td> <td> 1e-8 </td>  <td>  30 </td>
+       </tr>
+       <tr>
+          <td> orf3 </td>   <td> seedC </td>  <td> ..... </td> <td> 1e-9 </td>  <td>  105 </td>
+       </tr>
+    </table>
+  
 
 +   PARSE FUNC SEARCH
 
