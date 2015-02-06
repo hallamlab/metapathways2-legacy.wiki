@@ -599,10 +599,21 @@ to use the bash shell
 
      Note you can add as many samples as you want, in the input folder by using the -s option per sample. Also, "template_config.txt" does not need to be changed at all.
 
-**Questions 12:** Where can I download the reference protein sequences from?
+**Questions 12:** How does MetaPathways annotate the ORFs (predicted genes)?
 
-**Answer:** TBA
+**Answer:** This involves several stages of the pipeline. Therefore, we provide below an explanation using an example that starts with four ORFs starting with the FILTER AMINOS step.
 
+>   FILTER AMINOS
+
+>   FUNC SEARCH 
+
+>   PARSE FUNC SEARCH
+
+>   ANNOTATE ORFS
+
+>   PATHOLOGIC INPUT
+
+>   CREATE ANNOT REPORTS
 **Question 13:** How do I manually run LAST or BLAST?
 
 **Answer:** 
