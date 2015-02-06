@@ -599,7 +599,7 @@ to use the bash shell
 
      Note you can add as many samples as you want, in the input folder by using the -s option per sample. Also, "template_config.txt" does not need to be changed at all.
 
-**Questions 12:** How does MetaPathways annotate the ORFs (predicted genes)?
+**Questions 12:** How does MetaPathways annotate the ORFs (predicted genes)? And how are the reported statistics calculated?
 
 **Answer:** This involves several stages of the pipeline. Therefore, we provide below an explanation using an example that starts with four ORFs starting with the FILTER AMINOS step. We assume that the name of the sample is X and we are using LAST for the functional search against the reference databases of proteins. 
 
@@ -720,6 +720,11 @@ to use the bash shell
 +   PATHOLOGIC INPUT
 
 +   CREATE ANNOT REPORTS
+
++   INTERPRETING THE ANNOTATION STATISTICS
+
+![statsdiagram1](http://i.imgur.com/ubli6Wh.png?1)
+
 **Question 13:** How do I manually run LAST or BLAST?
 
 **Answer:** 
