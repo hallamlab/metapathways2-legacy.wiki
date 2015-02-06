@@ -631,7 +631,7 @@ to use the bash shell
           <td> orf3 </td>   <td> cogC </td>  <td> ..... </td> <td> 1e-9 </td>  <td>  100 </td>
        </tr>
        <tr>
-          <td> orf4 </td>   <td> cogD </td>  <td> ..... </td> <td> 1e-5 </td>  <td>  85 </td> 
+          <td> orf4 </td>   <td> cogD </td>  <td> ..... </td> <td> 1e-5 (too big) </td>  <td>  85 </td> 
        </tr>
     </table>
 
@@ -665,7 +665,7 @@ to use the bash shell
           <td> orf1 </td>   <td> seedA </td>  <td> ..... </td> <td> 1e-20 </td>  <td>  75 </td>
        </tr>
        <tr>
-          <td> orf2 </td>   <td> seedB </td>  <td> ..... </td> <td> 1e-8 </td>  <td>  30 </td>
+          <td> orf2 </td>   <td> seedB </td>  <td> ..... </td> <td> 1e-8 </td>  <td>  30 (too low) </td>
        </tr>
        <tr>
           <td> orf3 </td>   <td> seedC </td>  <td> ..... </td> <td> 1e-9 </td>  <td>  105 </td>
