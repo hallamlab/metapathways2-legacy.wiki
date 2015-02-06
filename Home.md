@@ -721,7 +721,7 @@ to use the bash shell
           <td> queryId</td>   <td> subjectId </td>  <td> .... </td>  <td>  product/annotation </td>
        </tr>
        <tr>
-          <td> orf1 </td>   <td> cogA </td>  <td> ..... </td>  <td>  enzyme type V </td>
+          <td> orf1 </td>   <td> cogA </td>  <td> ..... </td>  <td>enzyme Y</td>
        </tr>
        <tr>
           <td> orf2 </td>   <td> cogB </td>  <td> ..... </td>   <td>  enzyme type B </td>
@@ -741,10 +741,10 @@ to use the bash shell
           <td> queryId</td>   <td> subjectId </td>  <td> .... </td>  <td>  product/annotation </td>
        </tr>
        <tr>
-          <td> orf1 </td>   <td> cogA </td>  <td> ..... </td>  <td>  enzyme type V </td>
+          <td> orf1 </td>   <td> cogA </td>  <td> ..... </td>  <td>enzyme V</td>
        </tr>
        <tr>
-          <td> orf3 </td>   <td> cogC </td>  <td> ..... </td>  <td>  enzyme type C </td>
+          <td> orf3 </td>   <td> cogC </td>  <td> ..... </td>  <td>enzyme C</td>
        </tr>
     </table>
 
@@ -752,9 +752,9 @@ to use the bash shell
   
   <table>
        <tr>
-          <td> ORFId</td>  <td>COG (annot)</td>  <td>COG (qual score) </td>
-          <td>KEGG (annot)</td>  <td>KEGG(score)</td>
-          <td>SEED (annot) </td>  <td>SEED(score)</td>
+          <td> ORFId</td>  <td>COG (annot)</td>  <td>COG (score)</td>
+          <td>KEGG (annot)</td>  <td>KEGG (score)</td>
+          <td>SEED (annot)</td>  <td>SEED (score)</td>
        </tr>
        <tr>
           <td> orf1</td> <td> enzyme  V </td> <td>  15  </td>
