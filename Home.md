@@ -748,13 +748,13 @@ to use the bash shell
        </tr>
     </table>
 
-+   ANNOTATE ORFS Now using the above parsed.txt tables, during this step all the annotations for each, from every database hits are aggregated in one table called "X.2.txt", it is located in the folder "X/results/annotation_table/" as 
++   ANNOTATE ORFS Now using the above parsed.txt tables, during this step all the annotations for each, from every database hits are aggregated in one table called "X.2.txt", it is located in the folder "X/results/annotation_table/". For each database there is an annotation column and a quality score column. The quality score for an annotation gives an indication how specific information is given for an enzyzme, for example, an EC number is given a high score.
   
   <table>
        <tr>
-          <td> ORFId</td>  <td> COG (annotation) </td>  <td> COG(qual score) </td>
-          <td> KEGG (annotation) </td>  <td> KEGG( score) </td>
-          <td> SEED (annotation) </td>  <td> SEED (score) </td>
+          <td> ORFId</td>  <td>COG (annot)</td>  <td>COG (qual score) </td>
+          <td>KEGG (annot)</td>  <td>KEGG(score)</td>
+          <td>SEED (annot) </td>  <td>SEED(score)</td>
        </tr>
     </table>
 
