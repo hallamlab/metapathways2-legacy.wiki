@@ -710,7 +710,7 @@ to use the bash shell
           <td> orf2 </td>   <td> cogB </td>  <td> ..... </td>   <td>  enzyme W </td>
        </tr>
        <tr>
-          <td> orf3 </td>   <td> cogC </td>  <td> ..... </td>  <td>  enzyme type C </td>
+          <td> orf3 </td>   <td> cogC </td>  <td> ..... </td>  <td>  enzyme S </td>
        </tr>
     </table>
 
@@ -730,7 +730,7 @@ to use the bash shell
           <td> orf3 </td>   <td> keggC </td>  <td> ..... </td>  <td>  enzyme Y</td>
        </tr>
        <tr>
-          <td> orf4 </td>   <td> keggD </td>  <td> ..... </td>  <td>  enzyme C </td>
+          <td> orf4 </td>   <td> keggD </td>  <td> ..... </td>  <td>  enzyme Z </td>
        </tr>
     </table>
 
