@@ -756,9 +756,26 @@ to use the bash shell
           <td>KEGG (annot)</td>  <td>KEGG(score)</td>
           <td>SEED (annot) </td>  <td>SEED(score)</td>
        </tr>
+       <tr>
+          <td> orf1</td> enzyme  V </td>  15  </td>
+          </td> enzyme V </td>  10  </td> <td> enzyme V </td>  12  </td>
+       </tr>
+       <tr>
+          <td> orf2</td> enzyme W </td>  15  </td>
+          </td> enzyme W </td>  15  </td> <td> - </td>  -  </td>
+       </tr>
+       <tr>
+          <td> orf3</td> enzyme Y </td>  9  </td>
+          </td> enzyme Y </td>  7  </td> <td> enzyme K </td>  8  </td>
+       </tr>
+       <tr>
+          <td> orf4</td> enzyme Z </td>  9  </td>
+          </td> - </td>  -  </td> <td> - </td>  -  </td>
+       </tr>
     </table>
 
-    From the above table, the ORFs with consistent annotations across different databases, i.e., the different annotations, if any,  coming from different databases are almost similar are used to create a synthetic annotations. This is done by removing redundant protein names, stop words, repeated words and then stitching all the annotations into one. The final annotations are available in the file "X/results/annotation_table /ORF_annotation_table.txt" 
+    From the above table, the ORFs with consistent annotations across different databases, i.e., the different annotations, if any,  coming from different databases are almost similar are used to create a synthetic annotations. This is done by removing redundant protein names, stop words, repeated words and then stitching all the annotations into one. 
+In the above example only orf1, orf2 and orf4 are considered to annotated and orf2 is considered to be a hypothetical protein, since it had contradictory annotations: according to COG and KEGG it is "enzyme Y" but it got annotation "enzyme K" from SEED. The final annotations are available in the file "X/results/annotation_table /ORF_annotation_table.txt" 
 
 +   PATHOLOGIC INPUT The annotations in the file are used to create the Pathologic input to build the ePGDBs, which predicts metabolic pathways in the MetaCyc pathway database.
 
