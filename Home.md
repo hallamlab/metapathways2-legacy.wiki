@@ -624,6 +624,15 @@ to use the bash shell
        <tr>
           <td> orf1 </td>   <td> cogA </td>  <td> ..... </td> <td> 1e-8 </td>  <td>  70 </td>
        </tr>
+       <tr>
+          <td> orf2 </td>   <td> cogB </td>  <td> ..... </td> <td> 1e-14 </td>  <td>  80 </td>
+       </tr>
+       <tr>
+          <td> orf3 </td>   <td> cogC </td>  <td> ..... </td> <td> 1e-9 </td>  <td>  100 </td>
+       </tr>
+       <tr>
+          <td> orf4 </td>   <td> cogD </td>  <td> ..... </td> <td> 1e-5 </td>  <td>  85 </td> 
+       </tr>
     </table>
 
  
