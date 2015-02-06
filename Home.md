@@ -616,13 +616,17 @@ to use the bash shell
 +   FUNC SEARCH Suppose we homoly search the about ORFs against COG, KEGG and SEED reference databases and the following output tables,  in the *X/blast_results/* folder, with the contents shown below
 
      + *X.COG.LASTout*  
+
     <table>
        <tr>
-          <td>Foo</td>    <td>Foo</td>
+          <td> queryId</td>   <td> subjectId </td>  <td> ..... </td> <td> evalue </td>  <td>  bitscore </td>
+       </tr>
+       <tr>
+          <td> orf1 </td>   <td> cogA </td>  <td> ..... </td> <td> 1e-8 </td>  <td>  70 </td>
        </tr>
     </table>
 
-     queryId  subjectId  ..... evalue  bitscore
+ 
 
      + *X.KEGG.LASTout*  
 
