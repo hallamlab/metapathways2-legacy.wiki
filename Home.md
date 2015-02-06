@@ -748,7 +748,15 @@ to use the bash shell
        </tr>
     </table>
 
-+   ANNOTATE ORFS
++   ANNOTATE ORFS Now using the above parsed.txt tables, during this step all the annotations for each, from every database hits are aggregated in one table called "X.2.txt", it is located in the folder "X/results/annotation_table/" as 
+  
+  <table>
+       <tr>
+          <td> ORFId</td>  <td> COG (annotation) </td>  <td> COG(qual score) </td>
+          <td> KEGG (annotation) </td>  <td> KEGG( score) </td>
+          <td> SEED (annotation) </td>  <td> SEED (score) </td>
+       </tr>
+    </table>
 
 +   PATHOLOGIC INPUT
 
