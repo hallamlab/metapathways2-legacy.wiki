@@ -721,16 +721,16 @@ to use the bash shell
           <td> queryId</td>   <td> subjectId </td>  <td> .... </td>  <td>  product/annotation </td>
        </tr>
        <tr>
-          <td> orf1 </td>   <td> cogA </td>  <td> ..... </td>  <td>enzyme Y</td>
+          <td> orf1 </td>   <td> keggA </td>  <td> ..... </td>  <td>enzyme V</td>
        </tr>
        <tr>
-          <td> orf2 </td>   <td> cogB </td>  <td> ..... </td>   <td>  enzyme type B </td>
+          <td> orf2 </td>   <td> keggB </td>  <td> ..... </td>   <td> enzyme W</td>
        </tr>
        <tr>
-          <td> orf3 </td>   <td> cogC </td>  <td> ..... </td>  <td>  enzyme type C </td>
+          <td> orf3 </td>   <td> keggC </td>  <td> ..... </td>  <td>  enzyme Y</td>
        </tr>
        <tr>
-          <td> orf4 </td>   <td> cogD </td>  <td> ..... </td>  <td>  enzyme type C </td>
+          <td> orf4 </td>   <td> keggD </td>  <td> ..... </td>  <td>  enzyme C </td>
        </tr>
     </table>
 
@@ -741,10 +741,10 @@ to use the bash shell
           <td> queryId</td>   <td> subjectId </td>  <td> .... </td>  <td>  product/annotation </td>
        </tr>
        <tr>
-          <td> orf1 </td>   <td> cogA </td>  <td> ..... </td>  <td>enzyme V</td>
+          <td> orf1 </td>   <td> seedA </td>  <td> ..... </td>  <td>enzyme V</td>
        </tr>
        <tr>
-          <td> orf3 </td>   <td> cogC </td>  <td> ..... </td>  <td>enzyme C</td>
+          <td> orf3 </td>   <td> seedC </td>  <td> ..... </td>  <td>enzyme K</td>
        </tr>
     </table>
 
@@ -757,12 +757,12 @@ to use the bash shell
           <td>SEED (annot)</td>  <td>SEED (score)</td>
        </tr>
        <tr>
-          <td> orf1</td> <td> enzyme  V </td> <td>  15  </td>
+          <td> orf1</td> <td> enzyme V</td> <td>15</td>
           <td> enzyme V </td> <td>  10  </td> <td> enzyme V </td>  <td> 12  </td>
        </tr>
        <tr>
-          <td> orf2</td> <td> enzyme W </td>  <td> 15  </td>
-          </td> enzyme W </td> <td>  15  </td> <td> - </td> <td> -  </td>
+          <td> orf2</td> <td>enzyme W</td> <td>15 </td>
+          <td> enzyme W</td> <td> 15</td> <td> - </td> <td> -  </td>
        </tr>
        <tr>
           <td> orf3</td> <td> enzyme Y </td> <td> 9 </td>
