@@ -601,19 +601,41 @@ to use the bash shell
 
 **Questions 12:** How does MetaPathways annotate the ORFs (predicted genes)?
 
-**Answer:** This involves several stages of the pipeline. Therefore, we provide below an explanation using an example that starts with four ORFs starting with the FILTER AMINOS step.
+**Answer:** This involves several stages of the pipeline. Therefore, we provide below an explanation using an example that starts with four ORFs starting with the FILTER AMINOS step. We assume that the name of the sample is X and we are using LAST for the functional search against the reference databases of proteins. 
 
->   FILTER AMINOS
++   FILTER AMINOS  After filtering out very short amio acid sequences, suppose we are left with four orfs
 
->   FUNC SEARCH 
+    + orf1
 
->   PARSE FUNC SEARCH
+    + orf2
 
->   ANNOTATE ORFS
+    + orf3
 
->   PATHOLOGIC INPUT
+    + orf4
 
->   CREATE ANNOT REPORTS
++   FUNC SEARCH Suppose we homoly search the about ORFs against COG, KEGG and SEED reference databases and the following output tables,  in the *X/blast_results/* folder, with the contents shown below
+
+     + *X.COG.LASTout*  
+    <table>
+       <tr>
+          <td>Foo</td>    <td>Foo</td>
+       </tr>
+    </table>
+
+     queryId  subjectId  ..... evalue  bitscore
+
+     + *X.KEGG.LASTout*  
+
+     + *X.SEED.LASTout*      
+
+
++   PARSE FUNC SEARCH
+
++   ANNOTATE ORFS
+
++   PATHOLOGIC INPUT
+
++   CREATE ANNOT REPORTS
 **Question 13:** How do I manually run LAST or BLAST?
 
 **Answer:** 
