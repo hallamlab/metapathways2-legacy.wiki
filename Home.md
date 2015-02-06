@@ -714,6 +714,39 @@ to use the bash shell
        </tr>
     </table>
 
+    + *X.KEGG.LASTout.parsed.txt*  
+
+    <table>
+       <tr>
+          <td> queryId</td>   <td> subjectId </td>  <td> .... </td>  <td>  product/annotation </td>
+       </tr>
+       <tr>
+          <td> orf1 </td>   <td> cogA </td>  <td> ..... </td>  <td>  enzyme type A </td>
+       </tr>
+       <tr>
+          <td> orf2 </td>   <td> cogB </td>  <td> ..... </td>   <td>  enzyme type B </td>
+       </tr>
+       <tr>
+          <td> orf3 </td>   <td> cogC </td>  <td> ..... </td>  <td>  enzyme type C </td>
+       </tr>
+       <tr>
+          <td> orf4 </td>   <td> cogD </td>  <td> ..... </td>  <td>  enzyme type C </td>
+       </tr>
+    </table>
+
+    + *X.SEED.LASTout.parsed.txt*  
+
+    <table>
+       <tr>
+          <td> queryId</td>   <td> subjectId </td>  <td> .... </td>  <td>  product/annotation </td>
+       </tr>
+       <tr>
+          <td> orf1 </td>   <td> cogA </td>  <td> ..... </td>  <td>  enzyme type A </td>
+       </tr>
+       <tr>
+          <td> orf3 </td>   <td> cogC </td>  <td> ..... </td>  <td>  enzyme type C </td>
+       </tr>
+    </table>
 
 +   ANNOTATE ORFS
 
@@ -733,7 +766,8 @@ to use the bash shell
     
     ![functional_stats](http://i.imgur.com/WxSM0Wq.png)
        
-        + D – Total number of hits meeting the user-defined thresholds in the database selected (in this example COG) AND for which all databases used provided the same annotation. Additionally, in the case that higher levels of the database hierarchy branched into 2 sub-categories and the annotation assigned to an ORF was classified under both subcategories, that ORF would be counted twice (one for each time it was counted in the sub category).  
+
+       + D – Total number of hits meeting the user-defined thresholds in the database selected (in this example COG) AND for which all databases used provided the same annotation. Additionally, in the case that higher levels of the database hierarchy branched into 2 sub-categories and the annotation assigned to an ORF was classified under both subcategories, that ORF would be counted twice (one for each time it was counted in the sub category).  
 
 **Question 13:** How do I manually run LAST or BLAST?
 
