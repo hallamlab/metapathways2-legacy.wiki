@@ -727,13 +727,13 @@ to use the bash shell
      
        + A – Total hits from the given database (in this example Metacyc and COG) regardless of the user-defined thresholds  (BSR, e-value or minimum score).
 
-      + B – Total hits from the given database (in this example Metacyc and COG) that met the user-defined thresholds (BSR, e-value and minimum score). These hits end up in the output/blast_results folder with the name SampleName.DatabaseName.(B)LASTout.parsed.txt
+       + B – Total hits from the given database (in this example Metacyc and COG) that met the user-defined thresholds (BSR, e-value and minimum score). These hits end up in the output/blast_results folder with the name SampleName.DatabaseName.(B)LASTout.parsed.txt
 
        + C – Total number of ORFs for which a protein annotation was assigned (across all databases after filtering hits using the user-defined thresholds). This number will not be the same as adding up the hits from all “Annotations meeting user defined thresholds from ‘Database’” columns (B), as a single ORF may have been successfully annotated by more than 1 database. Additionally, if an ORF had hits meeting the user-defined thresholds from two databases but the annotations were inconsistent, MetaPathways would annotate the ORF as a hypothetical protein and that ORF would not be counted in the value displayed in position C.
     
-       ![functional_stats](http://i.imgur.com/WxSM0Wq.png)
+    ![functional_stats](http://i.imgur.com/WxSM0Wq.png)
        
-        +D – Total number of hits meeting the user-defined thresholds in the database selected (in this example COG) AND for which all databases used provided the same annotation. Additionally, in the case that higher levels of the database hierarchy branched into 2 sub-categories and the annotation assigned to an ORF was classified under both subcategories, that ORF would be counted twice (one for each time it was counted in the sub category).  
+        + D – Total number of hits meeting the user-defined thresholds in the database selected (in this example COG) AND for which all databases used provided the same annotation. Additionally, in the case that higher levels of the database hierarchy branched into 2 sub-categories and the annotation assigned to an ORF was classified under both subcategories, that ORF would be counted twice (one for each time it was counted in the sub category).  
 
 **Question 13:** How do I manually run LAST or BLAST?
 
