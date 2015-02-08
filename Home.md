@@ -820,7 +820,7 @@ reference.fasta then the formatted database gets identified as "reference.fasta"
 
 **Question 15:** The last or blast executable does not work, are the binaries compatible?
 
-**Answer:** TBA
+**Answer:** The lastdb, lastal, etc and other binaries used by the pipeline are located under system specific folders, such as, macosx, ubuntu, etc under the *executables* folder in MetaPathways_Python.x.x.x. However, it is often necessary to compile the binaries when needed. The source code for the binaries are located in a folder called *sources* under the *executables* folder. For example, in order to compile *lastal* and *lastdb* please cd into the source folder; untar the LAST.tar ( tar -xvf LAST.tar) and then cd into folder LAST. Now, do a make clean *make clean* and then "make". You will notice that the executable lastal and lastdb are created in the folder. Now, copy lastal and lastdb into your systems specific executable folders, e.g., macosx, ubuntu, etc. Make sure you also give them execute permissions as chmod 711 lastal and chmod 711 lastdb.
 
 **Question 16:** Which reference protein databases should I use? Where do I get these databases from?
 
