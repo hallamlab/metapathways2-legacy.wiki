@@ -306,7 +306,8 @@ MetaPathways uses a custom 'Knowledge Engine' data structure to drive multi-samp
 The MetaPathways GUI actually is just a fancy way of firing the pipeline from the command line.  The basic structure of the command line looks like so
 
 ```{bash}
-$ MetaPathways.py -i input_folder/ -o output_folder/ -c template_config.txt -p tempate_param.txt [-v] [-r overlay] [-s samplename]
+$ source MetaPathwaysrc
+$ python MetaPathways.py -i input_folder/ -o output_folder/ -c template_config.txt -p tempate_param.txt [-v] [-r overlay] [-s samplename]
 ```
 
 where,
@@ -868,4 +869,3 @@ SEED subsystems, KEGG category, COG category, MetaCyc pathways and CAZY hierarch
 *   **SEED:** The SEED sequences with  peg IDs can be downloaded in a FASTA format from the [SEED Project](https://www.theseed.org/) website. More details TBA.
 
 *   **CAZY:** These are a database of Carbohydrate-Active Enzymes from the [CAZY] (http://www.cazy.org/). More details TBA. 
-
