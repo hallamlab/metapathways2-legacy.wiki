@@ -400,14 +400,12 @@ This is a master table listing all predicted ORFs and their final annotation (as
 * **ec**: Enzyme Commission annotation (if present)
 * **taxonomy**: LCA taxonomy of the ORF annotation
 * **product**: annotation for the ORF based on best functional annotation across all searched databases
-* **LCAStar**: information-theoretic method for contig taxonomy identification (experimental feature)
 
 The Functional and Taxonomic table also has a number of analytical features:
 
 * **‘Search’**: Similar to the search in the Functional Hierarchies, this button opens a window allowing basic boolean keyword search for subsetting annotations in particular columns.
 * **‘Export’**: Similar to the Functional Hierarchies, a custom tab- or column-separated text file can be exported for downstream analyses. Additionally, the underlying sequences for the reads/contigs and ORFs can be exported as fasta files.
 * **‘Function’**: Launches a Functional Hierarchy window, projecting ORFs currently in the Functional and Taxonomic table onto a functional hierarchy of choice. This is particularly useful for isolating function based on keyword searches of particular functional and taxonomic annotations.
-* LCAStar Parameters: The alpha-majority threshold and taxonomic tree depth thresholds of LCAStar can be changed here. *Currently an experimental feature.*
 
 #### rRNA Annotation Tables
 
