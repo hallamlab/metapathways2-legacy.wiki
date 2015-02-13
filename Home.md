@@ -588,13 +588,13 @@ to use the bash shell
 6. Following are a few different scenarios of processing the samples where the input folder is  **myproject/input/** and  output in the folder **myproject/output/**
 
     (a) To process sample N1, type
-      >$python \<metapathways-folder\>/MetaPathways_Python2.5.1/MetaPathways.py -i myproject/input/ -o myproject/output/ -c template_config.txt -p template_param.txt -s N1 
+      >$python \<metapathways-folder\>/MetaPathways_Python2.5.1/MetaPathways.py -i myproject/input/ -o myproject/output/ -c config/template_config.txt -p config/template_param.txt -s N1 
 
     (b) To process sample N1 and sample1, type
-     >$python \<metapathways-folder\>/MetaPathways_Python2.5.1/MetaPathways.py -i myproject/input/ -o myproject/output/ -c template_config.txt -p template_param.txt -s N1 -s sample1
+     >$python \<metapathways-folder\>/MetaPathways_Python2.5.1/MetaPathways.py -i myproject/input/ -o myproject/output/ -c config/template_config.txt -p config/template_param.txt -s N1 -s sample1
 
      (c) To process all sample file in myproject/input, type
-      >$python \<metapathways-folder\>/MetaPathways_Python2.5.1/MetaPathways.py -i myproject/input/ -o myproject/output/ -c template_config.txt -p template_param.txt
+      >$python \<metapathways-folder\>/MetaPathways_Python2.5.1/MetaPathways.py -i myproject/input/ -o myproject/output/ -c config/template_config.txt -p config/template_param.txt
 
      Note you can add as many samples as you want, in the input folder by using the -s option per sample. Also, "template_config.txt" does not need to be changed at all.
 
@@ -867,3 +867,7 @@ SEED subsystems, KEGG category, COG category, MetaCyc pathways and CAZY hierarch
 *   **SEED:** The SEED sequences with  peg IDs can be downloaded in a FASTA format from the [SEED Project](https://www.theseed.org/) website. More details TBA.
 
 *   **CAZY:** These are a database of Carbohydrate-Active Enzymes from the [CAZY] (http://www.cazy.org/). More details TBA. 
+
+**Question 17:** Is there a log file of the parameters used for ORF prediction and functional annotation?
+
+**Answer:** There is no permanent log for this, because during each run the logs are updated. However, the template_param.txt file in the config folder has these settings.
