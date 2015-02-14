@@ -875,7 +875,7 @@ SEED subsystems, KEGG category, COG category, MetaCyc pathways and CAZY hierarch
 
 **Questions 18:** Is the pgdb folder or the ptools folder, located under the output folder for a sample, the input for Metapatahways? And does that input represent ALL the annotations (SEED, KEGG , COG, etc) from Metapathways? 
 
-**Answer:** The input to the results displayed on the MetaPathways GUI comes from the folder and files highlighted (by shading) below
+**Answer:** The input to the results displayed on the MetaPathways GUI comes from the folder and files highlighted (by shading) below. The files in the results folder also contain the input to the GUI for SEED, KEGG, COG, etc.
 
 +   Folders/files under <sample_name> folder
 
