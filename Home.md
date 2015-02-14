@@ -877,9 +877,9 @@ SEED subsystems, KEGG category, COG category, MetaCyc pathways and CAZY hierarch
 
 **Answer:** The input to the results displayed on the MetaPathways GUI comes from the folder and files highlighted below
 
-+blast_results			
++     >blast_results			
 
-+genbank				
+      >genbank				
 
 +mltreemap_calculations		
 
