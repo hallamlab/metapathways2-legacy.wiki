@@ -891,7 +891,7 @@ SEED subsystems, KEGG category, COG category, MetaCyc pathways and CAZY hierarch
 	
       -  orf_prediction			
 
-      -  **results**
+      +  **results**
                   
                  **annotation_table/ORF_annotation_table.txt**
 
