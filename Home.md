@@ -883,25 +883,31 @@ SEED subsystems, KEGG category, COG category, MetaCyc pathways and CAZY hierarch
 
       >genbank				
 
-+mltreemap_calculations		
+      >mltreemap_calculations		
 
-+ptools
+      >ptools
 
-+bwa				
+      >bwa				
 	
-+orf_prediction			
+      >orf_prediction			
 
-+results
+      >results
+      
+      +
+            
+            >results/annotation_table/ORF_annotation_table.txt
 
-+preprocessed			
+            >results/annotation_table/functional_and_taxonomic_table.txt
 
-+run_statistics
+      >preprocessed			
 
-+errors_warnings_log.txt		
+      >run_statistics
 
-+metapathways_run_log.txt
+      >errors_warnings_log.txt		
 
-+metapathways_steps_log.txt
+      >metapathways_run_log.txt
+
+      >metapathways_steps_log.txt
   
 
 **Question 19:** We are visualizing the results of a Metapathways analysis on a different computer that has Pathways-Tools on it, so what is the proper way to load the output from Metapathways into Pathway-tools?
