@@ -871,3 +871,18 @@ SEED subsystems, KEGG category, COG category, MetaCyc pathways and CAZY hierarch
 **Question 17:** Is there a log file of the parameters used for ORF prediction and functional annotation?
 
 **Answer:** There is no permanent log for this, because during each run the logs are updated. However, the template_param.txt file in the config folder has these settings.
+
+
+**Questions 18:** Is the pgdb folder or the ptools folder, located under the output folder for a sample, the input for Metapatahways? And does that input represent ALL the annotations (SEED, KEGG , COG, etc) from Metapathways? 
+
+**Answer:**
+
+
+**Question 19:**We are visualizing the results of a Metapathways analysis on a different computer that has Pathways-Tools on it, so what is the proper way to load the output from Metapathways into Pathway-tools?
+
+
+**Question 20:**If I wanted to present the relative abundance of different reads in the KEGG/COG/SEED/ CAZY/MetaCyc output for instance, and I am looking at the RPKM display, can I use those read numbers or should they all still be normalized to the total reads for comparing the relative abundance between different data sets?
+
+**Answer:** Once you are looking at RPKM values they are already normalized for the input size as well as for the length of the individual ORFs. In other words, there is no need to further normalize it. However there might be other sophisticated statistical sampling techniques, but we are not supporting these for now and instead going with the mainstream methods.
+
+
