@@ -885,23 +885,23 @@ SEED subsystems, KEGG category, COG category, MetaCyc pathways and CAZY hierarch
 
       -  mltreemap_calculations		
 
-      >ptools
+      -  ptools
 
-      >bwa				
+      -  bwa				
 	
-      >orf_prediction			
+      -  orf_prediction			
 
-      >results
+      -  results
            
-            +  **annotation_table/ORF_annotation_table.txt**
+            -  **annotation_table/ORF_annotation_table.txt**
 
-            +  **annotation_table/functional_and_taxonomic_table.txt**
+            -  **annotation_table/functional_and_taxonomic_table.txt**
 
-      >preprocessed			
+      -  preprocessed			
 
-      >run_statistics
+      -  run_statistics
 
-      >errors_warnings_log.txt		
+      -  errors_warnings_log.txt		
 
       >metapathways_run_log.txt
 
