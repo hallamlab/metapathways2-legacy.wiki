@@ -600,199 +600,111 @@ to use the bash shell
 
 **Questions 12:** How does MetaPathways annotate the ORFs (predicted genes)? And how are the reported statistics calculated?
 
-**Answer:** This involves several stages of the pipeline. Therefore, provided below is an explanation using an example that starts with four ORFs starting with the FILTER AMINOS step. We assume that the name of the sample is X and we are using LAST for the functional search against the reference databases of proteins. 
+**Answer:** Because ORFs are annotated against multiple databases, MetaPathways comes at ORF annotation from three different perspectives: *(1)* annotation for  minimum thresholds, *(2)* annotation for individual databases, and *(3)* annotation for pathway prediction in Pathway Tools. In the first case MetaPathways wants to ensure that all annotations meet certain quality thresholds, and has default annotation parameters for (B)LAST that are fairly conservative (Length: 180 bp (60 aa), E-value: 1e-6, Bit-score: 20, Bit-score ratio >0.4). Next, as certain sequence databases often have specialized annotation criteria and functional hierarchies so annotations within a database are preserved, and these annotations are what are used to generate the counts in the functional hierarchy tables of the GUI (e.g., COG, KEGG, and SEED, etc.).  Finally, Pathway Tools maps to annotations to pathways during Pathway/Genome databases creation based on E.C. number mapping and keyword annotation. Thus in the annotation process, if ORFs have high-quality hits from different databases, MetaPathways will select annotations that have a preference for E.C. numbers and long descriptive annotation. It does this by an calculating an 'information-score' that gives points for informative words and extra points for successfully parsed E.C. numbers.
 
-+   FILTER AMINOS  After filtering out very short amio acid sequences, suppose we are left with four orfs
+This annotation involves several stages of the pipeline, so here's a simple example using for four ORFs starting with the FILTER AMINOS step. We assume that the name of the sample is X and we are using LAST for the functional annotation against the COG, KEGG, and SEED databases. 
 
-    + orf1
+**FUNC SEARCH**:
 
-    + orf2
+After filtering out very short amino acid sequences, suppose we are left with four orfs (orf1, orf2, orf3, orf4).
 
-    + orf3
+Suppose we do a homology search for the ORFs against COG, KEGG and SEED reference databases. This would result in the output tables in the *X/blast_results/* folder. The content of these tables are the hits for the ORFs in these databases (only relevant columns are shown):
 
-    + orf4
+* `X.COG.LASTout`:
 
-+   FUNC SEARCH Suppose we do a homology search for the ORFs against COG, KEGG and SEED reference databases. This would result in the output tables in the *X/blast_results/* folder. The content of these tables are the hits for the ORFs in these databases. In the following example table only relevant columns are shown.
+| queryId | subjectId | ... | evalue | bitscore |
+|:----:|:----:|:----:|:----:|:----:|
+| orf1 | cogA | ... | 1e-8 | 70 |
+| orf2 | cogB | ... | 1e-14 | 80 | 
+| orf3 | cogC | ... | 1e-9 | 100 |
+| orf4 | cogD | ... | 1e-5 (too big) | 85 |
 
-     + *X.COG.LASTout*  
+* `X.KEGG.LASTout`:
 
-    <table>
-       <tr>
-          <td> queryId</td>   <td> subjectId </td>  <td> ..... </td> <td> evalue </td>  <td>  bitscore </td>
-       </tr>
-       <tr>
-          <td> orf1 </td>   <td> cogA </td>  <td> ..... </td> <td> 1e-8 </td>  <td>  70 </td>
-       </tr>
-       <tr>
-          <td> orf2 </td>   <td> cogB </td>  <td> ..... </td> <td> 1e-14 </td>  <td>  80 </td>
-       </tr>
-       <tr>
-          <td> orf3 </td>   <td> cogC </td>  <td> ..... </td> <td> 1e-9 </td>  <td>  100 </td>
-       </tr>
-       <tr>
-          <td> orf4 </td>   <td> cogD </td>  <td> ..... </td> <td> 1e-5 (too big) </td>  <td>  85 </td> 
-       </tr>
-    </table>
+| queryId | subjectId | ... | evalue | bitscore |
+|:----:|:----:|:----:|:----:|:----:|
+| orf1 | keggA | ... | 1e-9 | 75 |
+| orf2 | keggB | ... | 1e-12 | 67 | 
+| orf3 | keggC | ... | 1e-16 | 90 |
+| orf4 | keggD | ... | 1e-14 | 85 |
 
-      + *X.KEGG.LASTout*  
+* `X.SEED.LASTout`
 
-    <table>
-       <tr>
-          <td> queryId</td>   <td> subjectId </td>  <td> ..... </td> <td> evalue </td>  <td>  bitscore </td>
-       </tr>
-       <tr>
-          <td> orf1 </td>   <td> keggA </td>  <td> ..... </td> <td> 1e-9 </td>  <td>  75 </td>
-       </tr>
-       <tr>
-          <td> orf2 </td>   <td> keggB </td>  <td> ..... </td> <td> 1e-12 </td>  <td>  67 </td>
-       </tr>
-       <tr>
-          <td> orf3 </td>   <td> keggC </td>  <td> ..... </td> <td> 1e-16 </td>  <td>   90 </td>
-       </tr>
-       <tr>
-          <td> orf4 </td>   <td> keggD </td>  <td> ..... </td> <td> 1e-14 </td>  <td>  85 </td> 
-       </tr>
-    </table>
+| queryId | subjectId | ... | evalue | bitscore |
+|:----:|:----:|:----:|:----:|:----:|
+| orf1 | seedA | ... | 1e-20 | 75 |
+| orf2 | seedB | ... | 1e-8 | 30 | 
+| orf3 | seedC | ... | 1e-9 | 105 |
 
-     + *X.SEED.LASTout*  
+**PARSE FUNC SEARCH**:
 
-    <table>
-       <tr>
-          <td> queryId</td>   <td> subjectId </td>  <td> ..... </td> <td> evalue </td>  <td>  bitscore </td>
-       </tr>
-       <tr>
-          <td> orf1 </td>   <td> seedA </td>  <td> ..... </td> <td> 1e-20 </td>  <td>  75 </td>
-       </tr>
-       <tr>
-          <td> orf2 </td>   <td> seedB </td>  <td> ..... </td> <td> 1e-8 </td>  <td>  30 (too low) </td>
-       </tr>
-       <tr>
-          <td> orf3 </td>   <td> seedC </td>  <td> ..... </td> <td> 1e-9 </td>  <td>  105 </td>
-       </tr>
-    </table>
+In this step the above tables are processed, but only hits that pass the maximum E-value, minimum bit score and minimum BSR (Bit-Score Ratio) cutoffs end up in the parsed file (stored in the same directory). For example, here we assume our maximum E-value is 10e-6, minimum bit score is 50, and minimum BSR is at 0.4. The BSR of a query sequence and target sequence alignment is computed by taking the ratio of the query-to-target bit-score and query-to-query bit-score (called refscores). Following table, in the folder `X/blast_results/` shows the refscores for the ORF sequences
   
+* `X.refscores.LAST`
 
-+   PARSE FUNC SEARCH  The above tables are analyzed in this step, but only the hits that pass the maximum evalue, minimum bit score and  minimum BSR (Blast Score Ratio) cutoffs end up in the parsed file (stored in the same directory). For example, here we assume our maximum evalue is 10e-6, minimum bit score is 50 and minimum BSR is at 0.4. The BSR of a query sequence and target sequence alignment is computed by taking the ratio of the query to target alignment bit score and the bit score of the alignment of the query to itself (called refscores). Following table, in the folder *X/blast_results/* shows the refscores for the ORF sequences
-  
-    + *X.refscores.LAST*  
-
-    <table>
-       <tr>
-          <td> queryId</td>  <td>  bitscore </td>
-       </tr>
-       <tr>
-          <td> orf1 </td>   <td>  80 </td>
-       </tr>
-       <tr>
-          <td> orf2 </td>   <td>  90 </td>
-       </tr>
-       <tr>
-          <td> orf3 </td>   <td>  120 </td>
-       </tr>
-       <tr>
-          <td> orf4 </td>   <td>  100 </td>
-       </tr>
-    </table>
+| queryId | bitscore |
+|:---:|:---:|
+| orf1 | 80 |
+| orf2 | 90 |
+| orf3 | 120 |
+| orf4 | 100 |
      
-    Now the resulting LASTout.parsed.txt files are generated by only retaining the hits, for each database, that pass the cutoffs
+Now the resulting `LASTout.parsed.txt` files are generated by only retaining the hits, for each database, that pass the cutoffs
     
-    + *X.COG.LASTout.parsed.txt*  
+* `X.COG.LASTout.parsed.txt` 
 
-    <table>
-       <tr>
-          <td> queryId</td>   <td> subjectId </td>  <td> .... </td>  <td>  product/annotation </td>
-       </tr>
-       <tr>
-          <td> orf1 </td>   <td> cogA </td>  <td> ..... </td>  <td>  enzyme V</td>
-       </tr>
-       <tr>
-          <td> orf2 </td>   <td> cogB </td>  <td> ..... </td>   <td>  enzyme W </td>
-       </tr>
-       <tr>
-          <td> orf3 </td>   <td> cogC </td>  <td> ..... </td>  <td>  enzyme S </td>
-       </tr>
-    </table>
+| queryId | subjectId | ... | product/annotation |
+|:---:|:---:|:---:|:---:|
+| orf1 | cogA | ... | enzyme V |
+| orf2 | cogB | ... | enzyme W |
+| orf3 | cogC | ... | enzyme S |
 
-    + *X.KEGG.LASTout.parsed.txt*  
+* `X.KEGG.LASTout.parsed.txt`:  
 
-    <table>
-       <tr>
-          <td> queryId</td>   <td> subjectId </td>  <td> .... </td>  <td>  product/annotation </td>
-       </tr>
-       <tr>
-          <td> orf1 </td>   <td> keggA </td>  <td> ..... </td>  <td>enzyme V</td>
-       </tr>
-       <tr>
-          <td> orf2 </td>   <td> keggB </td>  <td> ..... </td>   <td> enzyme W</td>
-       </tr>
-       <tr>
-          <td> orf3 </td>   <td> keggC </td>  <td> ..... </td>  <td> enzyme Y</td>
-       </tr>
-       <tr>
-          <td> orf4 </td>   <td> keggD </td>  <td> ..... </td>  <td> enzyme Z</td>
-       </tr>
-    </table>
+| queryId | subjectId | ... | product/annotation |
+|:---:|:---:|:---:|:---:|
+| orf1 | keggA | ... | enzyme V |
+| orf2 | keggB | ... | enzyme W |
+| orf3 | keggC | ... | enzyme Y |
+| orf4 | keggD | ... | enzyme Z |
 
-    + *X.SEED.LASTout.parsed.txt*  
+* `X.SEED.LASTout.parsed.txt`:  
 
-    <table>
-       <tr>
-          <td> queryId</td>   <td> subjectId </td>  <td> .... </td>  <td>  product/annotation </td>
-       </tr>
-       <tr>
-          <td> orf1 </td>   <td> seedA </td>  <td> ..... </td>  <td>enzyme V</td>
-       </tr>
-       <tr>
-          <td> orf3 </td>   <td> seedC </td>  <td> ..... </td>  <td>enzyme K</td>
-       </tr>
-    </table>
+| queryId | subjectId | ... | product/annotation |
+|:---:|:---:|:---:|:---:|
+| orf1 | seedA | ... | enzyme V |
+| orf3 | seedC | ... | enzyme K |
 
-+   ANNOTATE ORFS Now MetaPathways uses the above parsed.txt tables. During this step all the annotations for each ORF, from every database hits are aggregated in one table called "X.2.txt", it is located in the folder "X/results/annotation_table/". For each database there is an annotation column and a quality score column. The quality score for an annotation gives an indication how specific information is given for an enzyzme, for example, if an EC number appears in the annotation, the annotation is considered to be informative and thus is given a high score.
-  
-  <table>
-       <tr>
-          <td> ORFId</td>  <td>COG (annot)</td>  <td>COG (score)</td>
-          <td>KEGG (annot)</td>  <td>KEGG (score)</td>
-          <td>SEED (annot)</td>  <td>SEED (score)</td>
-       </tr>
-       <tr>
-          <td> orf1</td> <td> enzyme V</td> <td>15</td>
-          <td> enzyme V </td> <td>  10  </td> <td> enzyme V </td>  <td> 12  </td>
-       </tr>
-       <tr>
-          <td> orf2</td> <td>enzyme W</td> <td>15 </td>
-          <td> enzyme W</td> <td> 15</td> <td> - </td> <td> -  </td>
-       </tr>
-       <tr>
-          <td> orf3</td> <td> enzyme S </td> <td> 9 </td>
-          <td> enzyme Y </td> <td> 7 </td> <td> enzyme K </td> <td>  8  </td>
-       </tr>
-       <tr>
-          <td> orf4</td> 
-          <td> - </td> <td> enzyme Z </td>  <td> 9  </td> <td>  -  </td> <td> - </td> <td> -  </td>
-       </tr>
-    </table>
+**ANNOTATE ORFS** 
 
-    From the above table, the ORFs with consistent annotations across different databases are kept. i.e., if an ORF has multiple annotations coming from different databases that are similar or consistent then that annotation is conserved. In cases where several databases provide competing and inconsistent results the ORF is annotated as a hypothetical protein. This is done by removing redundant protein names, stop words, repeated words and then stitching all the annotations into one. 
-In the above example only orf1, orf2 and orf4 are considered to annotated and orf2 is considered to be a hypothetical protein, since it had contradictory annotations: according to COG and KEGG it is "enzyme Y" but it got annotation "enzyme K" from SEED. The final annotations are available in the file "X/results/annotation_table /ORF_annotation_table.txt" 
+Now all the annotations for each ORF in the `parsed.txt` from every database are aggregated in one table `X/results/annotation_table/X.2.txt`. For each database there is an annotation column and a 'information-score' column (score). This score estimates how specific an annotation is for a given enzyme by counting informative words (after removing uninformative [stop words](http://en.wikipedia.org/wiki/Stop_words) as well as 'protein' and 'enzyme') and giving a +10 bonus for E.C. This selects annotations that have more informative words or have E.C. numbers. 
 
-+   PATHOLOGIC INPUT The annotations in the file are used to create the Pathologic input to build the ePGDBs, which predicts metabolic pathways in the MetaCyc pathway database.
+| ORFId | COG (annot) | COG (score) | KEGG (annot) | KEGG (score) | SEED (annot) | SEED (score) |
+|:----:|:----:|:----:|:----:|:----:|:----:|:----:|
+| orf1 | enzyme V | 15 | enzyme V | 10 | enzyme V | 12 |
+| orf2 | enzyme W | 15 | enzyme W | 15 | - | - |
+| orf3 | enzyme S | 9 | enzyme Y | 7 | enzyme K | 8 |
+| orf4 | enzyme Z | 9 | - | - | - | - |
 
-+   INTERPRETING THE ANNOTATION STATISTICS
-     Below we explain meanings of the sample statistics generated by the pipeline.
+In the above example orf1, orf2, orf3, and orf4 will be annotated as 'enzyme V', 'enzyme W', 'enzyme S' and 'enzyme Z', which are the final annotations that end up in `X/results/annotation_table /ORF_annotation_table.txt`.
 
-    ![statsdiagram1](http://i.imgur.com/ubli6Wh.png?1)
+**PATHOLOGIC INPUT** 
+
+The annotations in the file `ORF_annotation_table.txt` are used to create the Pathologic input to build the ePGDBs, which predicts metabolic pathways in the MetaCyc pathway database.
+
+#### Interpreting Annotation Statistics
+
+Below we explain meanings of the sample statistics generated by the pipeline.
+
+![statsdiagram1](http://i.imgur.com/ubli6Wh.png?1)
      
-       + A – Total hits from the given database (in this example Metacyc and COG) regardless of the user-defined thresholds (BSR, e-value or minimum score).
-
-       + B – Total hits from the given database (in this example Metacyc and COG) that met the user-defined thresholds (BSR, e-value and minimum score). These hits end up in the output/blast_results folder with the name SampleName.DatabaseName.(B)LASTout.parsed.txt
-
-       + C – Total number of ORFs for which a protein annotation was assigned (across all databases after filtering hits using the user-defined thresholds). This number will not be the same as adding up the hits from all “Annotations meeting user defined thresholds from ‘Database’” columns (B), as a single ORF may have been successfully annotated by more than 1 database. Additionally, if an ORF had hits meeting the user-defined thresholds from two databases but the annotations were inconsistent, MetaPathways would annotate the ORF as a hypothetical protein and that ORF would not be counted in the value displayed in position C.
+* A - Total hits from the given database (in this example MetaCyc and COG) regardless of the user-defined thresholds (BSR, e-value or minimum score).
+* B - Total hits from the given database (in this example MetaCyc and COG) that met user-defined thresholds (BSR, E-value and minimum score). These hits end up in the `output/blast_results` folder with the name `SampleName.DatabaseName.(B)LASTout.parsed.txt`
+* C - Total number of ORFs for which a protein annotation was assigned (across all databases after filtering hits using the user-defined thresholds). This number will not be the same as adding up the hits from all `Annotations meeting user defined thresholds from Database' columns (B), as a single ORF may have been successfully annotated by more than one database.
     
-    ![functional_stats](http://i.imgur.com/WxSM0Wq.png)
+![functional_stats](http://i.imgur.com/WxSM0Wq.png)
        
-
-       + D – Total number of hits meeting the user-defined thresholds in the database selected (in this example COG) AND for which all databases used provided the same annotation. Additionally, in the case that higher levels of the database hierarchy branch into 2 sub-categories, and the annotation assigned to an ORF was classified under both subcategories, that ORF would be counted twice (one for each time it was counted in the sub category).  
+* D - Total number of hits meeting the user-defined thresholds in the database selected (in this example COG). Additionally, quite often annotations map to multiple places in the same hierarchy because of multifunctionality and the difficulty of functionally separating certain enzymatic functions to a particular metabolic task. This means that ORFs can be counted twice (one for each time it was counted in the sub category). This means that functional hierarchy tables are not guaranteed to sum to their respective total hits (B). We have thought about this double counting issue, but we have not settled on a method to correct for it or if correction is necessarily useful in all cases of multifunctional enzymes.
 
 **Question 13:** How do I manually run LAST or BLAST?
 
@@ -914,7 +826,6 @@ SEED subsystems, KEGG category, COG category, MetaCyc pathways and CAZY hierarch
 
 +    **Viewing the PGDB using Pathways-Tools:**  Pathway-Tools software, by default, looks for the processed PGDBs in the folder  \<your_home\>/ptools-local/pgdbs/user/.  The PGDBs are stored, on disk, in the form of a folder, which is named as sample name (in lowercase) suffixed by "cyc". For example, if the sample name is XYZ then the PGDB is stored in a sub-folder "xyzcyc" \<your_home\>/ptools-local/pgdbs/user/ and hence the full path would be  "\<your_home\>/ptools-local/pgdbs/user/xyzcyc". Given the above explanation, if you want to view some samples from one machine to another, simply copy these PGDB folders, for the samples you want, located under  "\<your_home\>/ptools-local/pgdbs/user/" to the corresponding folder in the other machine. You should carefully zip these folders (and recursively). For example, _zip -r xyzcyc.zip xyzcyc_, put the zip file under the other machine's "\<your_home\>/ptools-local/pgdbs/user/" and unzip as  _unzip xyzcyc.zip_. Once you are done with that, simply start/restart Pathways-Tools for the PGDBs to show up. 
 - **View the COG, KEGG, SEED, etc results in MetaPathways:** To do this simply copy the sample results folder into the new machine and view it with MetaPathways
-
 
 **Question 20:** If I wanted to present the relative abundance of different reads in the KEGG/COG/SEED/ CAZY/MetaCyc output for instance, and I am looking at the RPKM display, can I use those read numbers or should they all still be normalized to the total reads for comparing the relative abundance between different data sets?
 
