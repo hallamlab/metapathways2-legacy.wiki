@@ -60,7 +60,7 @@ We have endeavored to make the system prerequisites minimal, however, MetaPathwa
 
 Further, the MetaPathways v2.5 download has two parts:
 
-1. The [MetaPathways v2.5 GitHub Release](https://github.com/hallamlab/metapathways2/archive/v2.5.zip): containing the Python source code, as well as compiled binaries and GUI executables for Mac OSX and Ubuntu
+1. The [MetaPathways v2.5.1 GitHub Release](https://github.com/hallamlab/metapathways2/releases/tag/v2.5.1): containing the Python source code, as well as compiled binaries and GUI executables for Mac OSX and Ubuntu
 2. The [MetaPathwaysDBs.zip](https://www.dropbox.com/s/ye3kpve041e0r39/MetaPathways_DBs.zip?dl=0): contains the MetaCyc and COG sequence databases and support files for the various functional hierarcies (e.g., KEGG, COG, MetaCyc, CAZy, etc.)
 
 Download and extract the above, and **note the locations** you install the `metapathways2.5` and `MetaPathwaysDBs` directories on your system, as you’ll need them in a follow-up configuration step.
@@ -919,5 +919,4 @@ SEED subsystems, KEGG category, COG category, MetaCyc pathways and CAZY hierarch
 **Question 20:** If I wanted to present the relative abundance of different reads in the KEGG/COG/SEED/ CAZY/MetaCyc output for instance, and I am looking at the RPKM display, can I use those read numbers or should they all still be normalized to the total reads for comparing the relative abundance between different data sets?
 
 **Answer:** Once you are looking at RPKM values they are already normalized for the input size as well as for the length of the individual ORFs. In other words, there is no need to further normalize it. However there might be other sophisticated statistical sampling techniques, but we are not supporting these for now and instead going with the mainstream methods.
-
 
