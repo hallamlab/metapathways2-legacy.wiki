@@ -110,7 +110,7 @@ Sequence homology searches via BLAST or LAST require curated taxonomic or functi
 
 **Functional:**
 
-* [RefSeq](http://www.ncbi.nlm.nih.gov/refseq/) is a curated non-redundant set of genes from cultivated species maintained by the NCBI. RefSeq is available for free from ftp://ftp.ncbi.nlm.nih.gov/refseq/.
+* [RefSeq](http://www.ncbi.nlm.nih.gov/refseq/) is a curated non-redundant set of genes from cultivated species maintained by the NCBI. RefSeq is available for free from [ftp://ftp.ncbi.nlm.nih.gov/refseq/](ftp://ftp.ncbi.nlm.nih.gov/refseq/).
 * [Clusters of Orthologous Genes (COG) database](http://www.ncbi.nlm.nih.gov/COG/) [[13](#references-1)] is used for homology searches amongst orthologs and is available free from ftp://ftp.ncbi.nih.gov/pub/wolf/COGs/COG0303. 
 * MetaCyc is a collection of metabolic pathways, genes and proteins and is part of the BioCyc collection. MetaCyc can be obtained for free from http://metacyc.org/.
 * [KEGG (Kyoto Encyclopedia of Genes and Genomes)](http://www.genome.jp/kegg/pathway.html) [[14](#references-1)] since 2011 requires a licence to obtain, but is still considered one of the primary sequence databases for functional reconstruction.
@@ -830,4 +830,3 @@ SEED subsystems, KEGG category, COG category, MetaCyc pathways and CAZY hierarch
 **Question 20:** If I wanted to present the relative abundance of different reads in the KEGG/COG/SEED/ CAZY/MetaCyc output for instance, and I am looking at the RPKM display, can I use those read numbers or should they all still be normalized to the total reads for comparing the relative abundance between different data sets?
 
 **Answer:** Once you are looking at RPKM values they are already normalized for the input size as well as for the length of the individual ORFs. In other words, there is no need to further normalize it. However there might be other sophisticated statistical sampling techniques, but we are not supporting these for now and instead going with the mainstream methods.
-
