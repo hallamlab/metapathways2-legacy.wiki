@@ -244,7 +244,21 @@ We will now detail each of the pipeline steps and describe their activities in s
 * *BUILD ePGDB*: The pathway prediction algorithm Pathologic in the Pathway Tools software is run with the folder ptools as the input. The result of this step is an ePGDB (environmental pathway genome database). The resulting ePGDB is in the `~/ptools-local/pgdbs/user` folder. They can be viewed using the Pathway Tools software.
 * *COMPUTE RPKM*: Based on the availability of paired end fastq files (interleaved or separate forward and reverse read files) containing the original sequence reads MetaPathways will use [bwa](http://bio-bwa.sourceforge.net)) [[12](#references-1)] to recruit the short reads into the detect ORFs found in the input contigs using reads per kilobase per million mapped (RPKM) statistic. Alternatively, a SAM file can be supplied and MetaPathways will this result to create RPKM values for each ORF. The results are dropped in the `results/rpkm` folder are used by the tool for reporting RPKM values values. To use this feature:
     * create a subdirectory within your input file directory entitled `reads`
-    * place either `.fastq` (interleaved or separate forward and reverse files) or `.SAM` files with the same name as the corresponding samples within the newly created `reads` directory. For example, if my input config file is named `my_samples_contigs.fasta` the corresponding file in the `reads` directory would be named `my_samples_contigs.fastq` or `my_samples_contigs.SAM`. MetaPathways will automatically detect these fastq or SAM files and calculate RPKM on the appropriate samples.
+    * place either `.fastq` (interleaved or separate forward and reverse files) or `.SAM` files with the same name as the corresponding samples within the newly created `reads` directory. For example, if my input config file is named `my_samples_contigs.fasta` the corresponding file in the `reads` directory would be named `my_samples_contigs.fastq` or `my_samples_contigs.SAM`. MetaPathways will automatically detect these fastq or SAM files and calculate RPKM on the appropriate samples. It is also possible to include multiple fastq files.
+
+For example The input reads (in the form of fastq files)  for this step must be added to the subdirectory reads in the input folder (where the input fasta  files are located). The read files are identified by the name format of the files: For examples, if the sample name is "abcd" then the following read files in the "reads" folders associated with the samples abcd:
+               
+               1.   abcd.fastq : this means non-paired reads
+
+               2.   abcd.b1.fastq  : means only unpaired read from batch b1
+
+               3.   abcd_1.fastq  and abcd_2.fastq: this means paired reads for sample
+
+               4.   abcd_1.fastq or abcd_2.fastq: this means only one end of a paired read
+
+               5.   abcd_1.b2.fastq and  abcd_2.b2.fastq: this means paried reads from batch b2, note that batches are          identified as bn, where n is a number
+
+               6.   abcd_1.b3.fastq or abcd_2.b3.fastq: this means only one of a paried read from batch b1
 
 **Note:** 
 
