@@ -88,6 +88,7 @@ Download and extract the above, and **note the locations** you install the `meta
 * Many of the reference protein (e.g., RefSeq, KEGG, SEED, etc.) or taxonomic (e.g., Silva, GreenGenes) databases are not included in the MetaPathways downloads due to their ever-growing size. See the section [Obtaining Protein Sequence Databases](#obtaining-protein-sequence-databases) for tips on obtaining the latest copies of protein sequence databases, inlacing RefSeq [[11](#references-1)].
 * MetaPathways also requires a variety of executables in order to run. If you have a system other than Ubuntu or OSX, it is possible that these will not work for you. In this case you’ll have to compile these from source for your system. The source code of these binaries can be found in `executables/source` of the GitHub repo. See the section on Compiling Custom Executables for more details.
 
+
 ### Configuration
 
 The MetaPathways GUI will attempt to populate a machine-specific configuration file (`config/template_config.txt`) to inform itself of the location of the executables. Occasionally this automatic generation can fail, so it should be double-checked for accuracy if errors related to missing files or directories are thrown. See the section Running MetaPathways from the Command Line for more details.
@@ -133,6 +134,8 @@ The MetaPathways GUI enables the setup, management, and inquiry of MetaPathways 
 * **Run**: Starts and Monitors the completion of a MetaPathways run
 * **Results**: Allows for the interactive query and export of results for downstream analysis.
 
+Notes:
+* Ptools cannot be killed by the GUI - please ensure it does indeed stop using the top command in the command line if you want to ensure it is no longer running
 ### Setup
 
 MetaPathways needs to know the locations of certain resources and directories are in order to be properly configured to run **(Figure 2)**.
