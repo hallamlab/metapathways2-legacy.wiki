@@ -35,7 +35,7 @@ Technical details of the master-worker algorithm and Knowledge Engine data struc
 
 MetaPathways is composed of five general stages, encompassing a number of analytical or data handling steps **(Figure 1)**:
 
-1. **QC and ORF Prediction**: Here MetaPathways performs basic quality control (QC) including removing duplicate sequences and sequence trimming. Open Reading Frame (ORF) prediction is then performed on the QC'ed sequences using Prodigal [[2](#references-1)] or GeneMark [[3](#references-1)]. The final translated ORFs and now also trimmed according to a user-defined. 
+1. **QC and ORF Prediction**: Here MetaPathways performs basic quality control (QC) including removing duplicate sequences and sequence trimming. Open Reading Frame (ORF) prediction is then performed on the QC'ed sequences using Prodigal [[2](#references-1)] or GeneMark [[3](#references-1)]. The final translated ORFs are now also trimmed according to a user-defined setting. 
     * MetaPathways steps: `PREPROCESS INPUT`, `ORF PREDICTION`,  and `FILTER AMINOS`
 2. **Functional and Taxonomic Annotation**: Using seed-and-extend homology search algorithms (B)LAST [[4,5](#references-1)], MetaPathways can be used to conduct searches against functional and taxonomic databases. 
     * MetaPathways steps: `FUNC SEARCH`, `PARSE FUNC SEARCH`, `SCAN rRNA`, and `ANNOTATE ORFS`
